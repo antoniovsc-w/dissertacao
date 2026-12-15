@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.19)  15 DEC 2026 16:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.19)  15 DEC 2026 17:02
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1025,7 +1025,7 @@ Underfull \hbox (badness 10000) in alignment at lines 39--109
 
 ] [6] [7] [8{C:/Program Files/MiKTeX/fonts/enc/dvips/tex-gyre/q-ts1.enc}]
 [9]
-<modulos_md_rev.png, id=560, 2154.0475pt x 735.74875pt>
+<modulos_md_rev.png, id=561, 2154.0475pt x 735.74875pt>
 File: modulos_md_rev.png Graphic file (type png)
 <use modulos_md_rev.png>
 Package pdftex.def Info: modulos_md_rev.png  used on input line 165.
@@ -1045,7 +1045,7 @@ LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
 (Font)              scaled to size 14.4pt on input line 192.
 LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
 (Font)              scaled to size 14.4pt on input line 192.
-<Esquema agmd.png, id=621, 1379.1525pt x 1149.29375pt>
+<Esquema agmd.png, id=622, 1379.1525pt x 1149.29375pt>
 File: Esquema agmd.png Graphic file (type png)
 <use Esquema agmd.png>
 Package pdftex.def Info: Esquema agmd.png  used on input line 202.
@@ -1062,7 +1062,7 @@ has been already used, duplicate ignored
                                                   \__shipout_drop_firstpage_...
 l.224 
        <./Esquema agmd.png (PNG copy)>] [14]
-<Diagrama de kao_rev.png, id=678, 1326.9575pt x 1194.4625pt>
+<Diagrama de kao_rev.png, id=679, 1326.9575pt x 1194.4625pt>
 File: Diagrama de kao_rev.png Graphic file (type png)
 <use Diagrama de kao_rev.png>
 Package pdftex.def Info: Diagrama de kao_rev.png  used on input line 262.
@@ -1075,7 +1075,7 @@ has been already used, duplicate ignored
 l.279 O
         molhamento pode ser parcial ou completo, conforme a Figura~\ref{fig:...
  <./Diagrama de kao_rev.png (PNG copy)>]
-<molhamento_poro_rev.png, id=707, 1505.625pt x 1052.93375pt>
+<molhamento_poro_rev.png, id=708, 1505.625pt x 1052.93375pt>
 File: molhamento_poro_rev.png Graphic file (type png)
 <use molhamento_poro_rev.png>
 Package pdftex.def Info: molhamento_poro_rev.png  used on input line 287.
@@ -1089,7 +1089,7 @@ l.297
        <./molhamento_poro_rev.png (PNG copy)>] [18] [19] [20] [21] [22]
 [23]) (Chapters/003Methodology/Methodology.tex [24]
 Cap\'{\i }tulo 3.
-<bancadaevistaexplodida.png, id=893, 1149.29375pt x 605.26125pt>
+<bancadaevistaexplodida.png, id=894, 1149.29375pt x 605.26125pt>
 File: bancadaevistaexplodida.png Graphic file (type png)
 <use bancadaevistaexplodida.png>
 Package pdftex.def Info: bancadaevistaexplodida.png  used on input line 20.
@@ -1101,7 +1101,7 @@ Overfull \hbox (2.03067pt too wide) in paragraph at lines 43--43
 []|\T1/ntxtlf/m/n/12 Condutivímetro|  
  []
 
-<diagramabancada.png, id=915, 1541.76pt x 1027.84pt>
+<diagramabancada.png, id=916, 1541.76pt x 1027.84pt>
 File: diagramabancada.png Graphic file (type png)
 <use diagramabancada.png>
 Package pdftex.def Info: diagramabancada.png  used on input line 48.
@@ -1136,7 +1136,7 @@ as been already used, duplicate ignored
                                                   \__shipout_drop_firstpage_...
 l.93 
      ]
-<Porolux.jpeg, id=955, 462.97969pt x 694.09312pt>
+<Porolux.jpeg, id=956, 462.97969pt x 694.09312pt>
 File: Porolux.jpeg Graphic file (type jpg)
 <use Porolux.jpeg>
 Package pdftex.def Info: Porolux.jpeg  used on input line 96.
@@ -1148,7 +1148,7 @@ has been already used, duplicate ignored
                                                   \__shipout_drop_firstpage_...
 l.108 
        <./Porolux.jpeg>]
-<exemplocurvasporometer.png, id=976, 651.93562pt x 310.15875pt>
+<exemplocurvasporometer.png, id=977, 651.93562pt x 310.15875pt>
 File: exemplocurvasporometer.png Graphic file (type png)
 <use exemplocurvasporometer.png>
 Package pdftex.def Info: exemplocurvasporometer.png  used on input line 124.
@@ -1160,7 +1160,7 @@ has been already used, duplicate ignored
                                                   \__shipout_drop_firstpage_...
 l.134 
        <./exemplocurvasporometer.png>]
-<hirox.png, id=995, 455.45157pt x 190.46156pt>
+<hirox.png, id=996, 455.45157pt x 190.46156pt>
 File: hirox.png Graphic file (type png)
 <use hirox.png>
 Package pdftex.def Info: hirox.png  used on input line 152.
@@ -1332,12 +1332,12 @@ has been already used, duplicate ignored
 l.111 N
        estes experimentos, observou-se que as membranas M4 e M6 apresentaram...
  <./resultadohirox.png (PNG copy)>]
-<fluxoeijr.png, id=1142, 987.69pt x 345.54094pt>
+<fluxoeijr.png, id=1141, 987.69pt x 345.54094pt>
 File: fluxoeijr.png Graphic file (type png)
 <use fluxoeijr.png>
 Package pdftex.def Info: fluxoeijr.png  used on input line 121.
 (pdftex.def)             Requested size: 426.77821pt x 137.01295pt.
-<radares.png, id=1146, 1408.26125pt x 746.79pt>
+<radares.png, id=1145, 1408.26125pt x 746.79pt>
 File: radares.png Graphic file (type png)
 <use radares.png>
 Package pdftex.def Info: radares.png  used on input line 130.
@@ -1471,10 +1471,6 @@ enddocument/afterlastpage (AED): lastpage setting LastPage.
 LaTeX2e <2026-06-01>
 L3 programming layer <2020/03/25>
  ***********
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
 Package rerunfilecheck Info: File `dissertacao.out' has not changed.
 (rerunfilecheck)             Checksum: EEFC4000839238380D2171ADDD9C0F49;8132.
  ) 
@@ -1495,7 +1491,7 @@ TeX/fonts/type1/public/newtx/txmiaX.pfb><C:/Program Files/MiKTeX/fonts/type1/pu
 blic/newtx/txsys.pfb><C:/Program Files/MiKTeX/fonts/type1/public/newtx/ztmb.pfb
 ><C:/Program Files/MiKTeX/fonts/type1/public/newtx/ztmr.pfb><C:/Program Files/M
 iKTeX/fonts/type1/public/newtx/ztmri.pfb>
-Output written on dissertacao.pdf (74 pages, 13887511 bytes).
+Output written on dissertacao.pdf (74 pages, 13887683 bytes).
 PDF statistics:
  1510 PDF objects out of 1728 (max. 8388607)
  275 named destinations out of 1000 (max. 500000)
