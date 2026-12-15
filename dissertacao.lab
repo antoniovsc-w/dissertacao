@@ -2,31 +2,30 @@
 \begin{theglossary}
   \makeatletter
   \item [AGMD] Air gap membrane distillation, p. \hyperpage{2}
-  \item [CGMD] Conductive gap membrane distillation, p. \hyperpage{10}
   \item [COT] Carbono orgânico total, p. \hyperpage{35}
   \item [DCMD] Direct contact membrane distillation, p. \hyperpage{2}
-  \item [EDS] Energy dispersive X-ray spectroscopy, p. \hyperpage{29}
-  \item [EDTA] Ethylenediaminetetraacetic Acid, p. \hyperpage{23}
-  \item [GOR] Gain output ratio, p. \hyperpage{15}
+  \item [EDS] Energy dispersive X-ray spectroscopy, p. \hyperpage{28}
+  \item [EDTA] Ethylenediaminetetraacetic Acid, p. \hyperpage{19}
+  \item [GOR] Gain output ratio, p. \hyperpage{14}
   \item [HSP] Hansen solubility parameters, p. \hyperpage{33}
   \item [HVAC] Heating, ventilation and air conditioning, p. 
-		\hyperpage{26}
+		\hyperpage{25}
+  \item [IBC] Intermediate bulk container, p. \hyperpage{41}
   \item [IJR] Índice de rejeição instantânea de íons, p. 
 		\hyperpage{37}
   \item [LabMEMS] Laboratório de Nano e Microfluídica e Microssistemas, p. 
-		\hyperpage{43}
-  \item [MAD] Median absolute deviation, p. \hyperpage{40}
-  \item [MEV] Microscopia eletrônica de varredura, p. \hyperpage{29}
+		\hyperpage{44}
+  \item [MAD] Median absolute deviation, p. \hyperpage{41}
+  \item [MEV] Microscopia eletrônica de varredura, p. \hyperpage{28}
   \item [PE] Polyethylene, p. \hyperpage{20}
   \item [PGMD] Permeate gap membrane distillation, p. \hyperpage{10}
   \item [PTFE] Polytetrafluoroethylene, p. \hyperpage{16}
   \item [PVDF-co-HFP] Poly(vinylidene fluoride-co-hexafluoropropylene), p. 
-		\hyperpage{20}
-  \item [PVDF] Polyvinylidene Fluoride, p. \hyperpage{12}
+		\hyperpage{19}
+  \item [PVDF] Polyvinylidene Fluoride, p. \hyperpage{16}
   \item [SGMD] Sweeping gas membrane distillation, p. \hyperpage{10}
-  \item [TDS] Total Dissolved Solids, p. \hyperpage{21}
+  \item [TDS] Total Dissolved Solids, p. \hyperpage{20}
   \item [V-AGMD] Vacuum air gap membrane distillation, p. 
 		\hyperpage{10}
   \item [VMD] Vacuum membrane distillation, p. \hyperpage{10}
-  \item [VOCs] Volatile Organic Compounds, p. \hyperpage{23}
   \end{theglossary}

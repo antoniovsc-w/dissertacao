@@ -13,11 +13,6 @@ You're missing a field name---line 1985 of file Bibliography/references.bib
  :   year      = {2006},            
  :                                  % Se a sua edição for outra, ajuste ano/editora
 I'm skipping whatever remains of this entry
-Warning--I didn't find a database entry for "w15162980"
-Warning--I didn't find a database entry for "Ahmadun2009PWTechnologies"
-Warning--I didn't find a database entry for "Amakiri2022ProducedWaterReview"
-Warning--I didn't find a database entry for "Yan2021"
-Warning--I didn't find a database entry for "JUMO"
 Warning--empty address in Liang2018ProducedWater
 `address' is a missing field, not a string, for entry Devold2013
 while executing---line 1327 of file coppe-unsrt.bst
@@ -25,45 +20,46 @@ Warning--can't use both volume and number fields in Hoek2021
 `address' is a missing field, not a string, for entry Hoek2021
 while executing---line 1327 of file coppe-unsrt.bst
 Warning--empty publisher in Hoek2021
-You've used 113 entries,
+Warning--empty year in JUMO
+You've used 121 entries,
             2630 wiz_defined-function locations,
-            1482 strings with 36116 characters,
-and the built_in function-call counts, 50668 in all, are:
-= -- 4352
-> -- 2364
-< -- 80
-+ -- 1003
-- -- 775
-* -- 5191
-:= -- 7956
-add.period$ -- 567
-call.type$ -- 113
-change.case$ -- 118
-chr.to.int$ -- 111
-cite$ -- 116
-duplicate$ -- 2671
-empty$ -- 4691
-format.name$ -- 920
-if$ -- 10548
+            1536 strings with 37835 characters,
+and the built_in function-call counts, 54222 in all, are:
+= -- 4668
+> -- 2497
+< -- 90
++ -- 1062
+- -- 818
+* -- 5537
+:= -- 8483
+add.period$ -- 599
+call.type$ -- 121
+change.case$ -- 127
+chr.to.int$ -- 119
+cite$ -- 125
+duplicate$ -- 2874
+empty$ -- 5038
+format.name$ -- 973
+if$ -- 11300
 int.to.chr$ -- 3
-int.to.str$ -- 114
-missing$ -- 110
-newline$ -- 698
-num.names$ -- 341
-pop$ -- 731
+int.to.str$ -- 122
+missing$ -- 117
+newline$ -- 739
+num.names$ -- 367
+pop$ -- 789
 preamble$ -- 1
-purify$ -- 113
+purify$ -- 121
 quote$ -- 0
-skip$ -- 1169
+skip$ -- 1260
 stack$ -- 0
-substring$ -- 2042
-swap$ -- 794
-text.length$ -- 41
+substring$ -- 2228
+swap$ -- 859
+text.length$ -- 47
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 767
-warning$ -- 3
-while$ -- 354
+type$ -- 823
+warning$ -- 4
+while$ -- 385
 width$ -- 0
-write$ -- 1811
+write$ -- 1926
 (There were 3 error messages)

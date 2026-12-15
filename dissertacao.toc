@@ -10,22 +10,22 @@
 \contentsline {section}{\numberline {1.3}Objetivos específicos}{3}{section.1.3}%
 \contentsline {chapter}{\numberline {2}REVISÃO BIBLIOGRÁFICA}{5}{chapter.2}%
 \contentsline {section}{\numberline {2.1}Destilação por membranas}{10}{section.2.1}%
-\contentsline {subsection}{\numberline {2.1.1}Destilação por membranas com espaçamento de ar (AGMD)}{13}{subsection.2.1.1}%
-\contentsline {section}{\numberline {2.2}Mecanismos de falha em destilação por membranas}{15}{section.2.2}%
+\contentsline {subsection}{\numberline {2.1.1}Destilação por membranas com espaçamento de ar (AGMD)}{12}{subsection.2.1.1}%
+\contentsline {section}{\numberline {2.2}Mecanismos de falha em destilação por membranas}{14}{section.2.2}%
 \contentsline {section}{\numberline {2.3}Tratamento de água via destilação por membranas}{19}{section.2.3}%
 \contentsline {section}{\numberline {2.4}Tratamento de água de produção via destilação por membranas}{21}{section.2.4}%
-\contentsline {section}{\numberline {2.5}Lacunas na literatura}{24}{section.2.5}%
-\contentsline {chapter}{\numberline {3}MATERIAIS E MÉTODOS}{26}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Aparato experimental}{26}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Membranas avaliadas}{28}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Caracterização das membranas}{29}{section.3.3}%
+\contentsline {section}{\numberline {2.5}Lacunas na literatura}{23}{section.2.5}%
+\contentsline {chapter}{\numberline {3}MATERIAIS E MÉTODOS}{25}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Aparato experimental}{25}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Membranas avaliadas}{27}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Caracterização das membranas}{28}{section.3.3}%
 \contentsline {subsection}{\numberline {3.3.1}Porometria de fluxo capilar}{29}{subsection.3.3.1}%
-\contentsline {subsection}{\numberline {3.3.2}Ângulo de contato e microscopia digital}{31}{subsection.3.3.2}%
-\contentsline {subsection}{\numberline {3.3.3}Pressão de entrada de líquido (LEP)}{32}{subsection.3.3.3}%
-\contentsline {subsection}{\numberline {3.3.4}Microscopia eletrônica de varredura e EDS}{33}{subsection.3.3.4}%
-\contentsline {subsection}{\numberline {3.3.5}Compatibilidade química}{33}{subsection.3.3.5}%
-\contentsline {section}{\numberline {3.4}Águas de produção sintética e real}{34}{section.3.4}%
-\contentsline {section}{\numberline {3.5}Indicadores de desempenho e análise de incertezas}{36}{section.3.5}%
+\contentsline {subsection}{\numberline {3.3.2}Pressão de entrada de líquido (LEP)}{30}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Ângulo de contato e microscopia digital}{31}{subsection.3.3.3}%
+\contentsline {subsection}{\numberline {3.3.4}Microscopia eletrônica de varredura e EDS}{32}{subsection.3.3.4}%
+\contentsline {subsection}{\numberline {3.3.5}Compatibilidade química}{32}{subsection.3.3.5}%
+\contentsline {section}{\numberline {3.4}Águas de produção sintética e real}{33}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Indicadores de desempenho e análise de incertezas}{35}{section.3.5}%
 \contentsline {section}{\numberline {3.6}Protocolo de operação de longa duração}{39}{section.3.6}%
 \contentsline {section}{\numberline {3.7}Tratamento e análise dos dados}{40}{section.3.7}%
 \contentsline {chapter}{\numberline {4}RESULTADOS E ANÁLISES}{42}{chapter.4}%

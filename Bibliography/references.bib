@@ -1474,6 +1474,8 @@
   url     = {https://doi.org/10.5004/dwt.2010.1079}
 }
 
+% ---- Incerteza e bootstrap (Metodologia) ----
+
 @article{DePaoliMendes2026,
   author  = {de Paoli Mendes, Ramon and C{\'a}rdenas, Abdul Orlando and Correa, Antonio Victor de Souza and Naveira-Cotta, Carolina Palma},
   title   = {A screening framework for membrane selection in produced-water air gap membrane distillation},
@@ -1504,7 +1506,24 @@
   doi     = {10.1214/aos/1176347265}
 }
 
-@article{Politis2004,
+@techreport{JCGM101,
+  author      = {{Joint Committee for Guides in Metrology}},
+  title       = {Evaluation of measurement data -- Supplement 1 to the ``Guide to the expression of uncertainty in measurement'' -- Propagation of distributions using a Monte Carlo method},
+  institution = {JCGM},
+  number      = {JCGM 101:2008},
+  year        = {2008}
+}
+
+@manual{JUMO,
+  author       = {{JUMO GmbH \& Co. KG}},
+  title        = {{JUMO MIDAS S06} -- {OEM} pressure transmitter for low pressure: data sheet 401011},
+  organization = {JUMO GmbH \& Co. KG},
+  address      = {Fulda, Germany},
+  edition      = {V1.00},
+  note         = {Document 00554549}
+}
+
+@article{PolitisWhite2004,
   author  = {Politis, Dimitris N. and White, Halbert},
   title   = {Automatic block-length selection for the dependent bootstrap},
   journal = {Econometric Reviews},
@@ -1515,17 +1534,68 @@
   doi     = {10.1081/ETC-120028836}
 }
 
-@techreport{JCGM101,
-  author      = {{Joint Committee for Guides in Metrology}},
-  title       = {Evaluation of measurement data -- Supplement 1 to the ``Guide to the expression of uncertainty in measurement'' -- Propagation of distributions using a Monte Carlo method},
-  institution = {JCGM},
-  number      = {JCGM 101:2008},
-  year        = {2008}
+@article{Patton2009,
+  author  = {Patton, Andrew and Politis, Dimitris N. and White, Halbert},
+  title   = {Correction to ``{A}utomatic block-length selection for the dependent bootstrap'' by {D}. {P}olitis and {H}. {W}hite},
+  journal = {Econometric Reviews},
+  volume  = {28},
+  number  = {4},
+  pages   = {372--375},
+  year    = {2009},
+  doi     = {10.1080/07474930802459016}
 }
 
-@misc{JUMO,
-  author       = {{JUMO}},
-  title        = {Transmissor de pressão -- folha de dados [INSERIR MODELO]},
-  howpublished = {JUMO GmbH \& Co. KG},
-  note         = {[INSERIR URL e data de acesso]}
+@incollection{Andronov2020,
+  author    = {Andronov, Ivan L.},
+  title     = {Advanced time series analysis of generally irregularly spaced signals: beyond the oversimplified methods},
+  booktitle = {Knowledge Discovery in Big Data from Astronomy and Earth Observation},
+  editor    = {{\v{S}}koda, Petr and Adam, Fathalrahman},
+  publisher = {Elsevier},
+  address   = {Amsterdam},
+  pages     = {191--224},
+  year      = {2020},
+  isbn      = {978-0-12-819154-5}
+}
+
+@article{Bell2014CoolProp,
+  author  = {Bell, Ian H. and Wronski, Jorrit and Quoilin, Sylvain and Lemort, Vincent},
+  title   = {Pure and pseudo-pure fluid thermophysical property evaluation and the open-source thermophysical property library {CoolProp}},
+  journal = {Industrial \& Engineering Chemistry Research},
+  volume  = {53},
+  number  = {6},
+  pages   = {2498--2508},
+  year    = {2014},
+  doi     = {10.1021/ie4033999}
+}
+
+@article{Hampel1974,
+  author  = {Hampel, Frank R.},
+  title   = {The influence curve and its role in robust estimation},
+  journal = {Journal of the American Statistical Association},
+  volume  = {69},
+  number  = {346},
+  pages   = {383--393},
+  year    = {1974},
+  doi     = {10.1080/01621459.1974.10482962}
+}
+
+@article{Pearson2016Hampel,
+  author  = {Pearson, Ronald K. and Neuvo, Yrj{\"o} and Astola, Jaakko and Gabbouj, Moncef},
+  title   = {Generalized {Hampel} filters},
+  journal = {EURASIP Journal on Advances in Signal Processing},
+  volume  = {2016},
+  pages   = {87},
+  year    = {2016},
+  doi     = {10.1186/s13634-016-0383-6}
+}
+
+@article{Leys2013MAD,
+  author  = {Leys, Christophe and Ley, Christophe and Klein, Olivier and Bernard, Philippe and Licata, Laurent},
+  title   = {Detecting outliers: Do not use standard deviation around the mean, use absolute deviation around the median},
+  journal = {Journal of Experimental Social Psychology},
+  volume  = {49},
+  number  = {4},
+  pages   = {764--766},
+  year    = {2013},
+  doi     = {10.1016/j.jesp.2013.03.013}
 }

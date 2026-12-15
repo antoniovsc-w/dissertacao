@@ -1,4 +1,4 @@
-\begin{thebibliography}{113}
+\begin{thebibliography}{121}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -35,6 +35,16 @@
 \newblock  Boca Raton, Florida, CRC Press, 2000.
 \newblock ISBN: 9780849315252.
 
+\bibitem[\MakeUppercase{Ibrahim}\emph{ et~al.}(2023)Ibrahim, Nawaz, Rout, Lim,
+  Mainali, e Shahid]{Ibrahim2023}
+\MakeUppercase{Ibrahim, M., Nawaz, M.~H., Rout, P.~R., \MakeLowercase{et~al.}}
+\newblock \coppeenquote{Advances in Produced Water Treatment Technologies: An
+  In-Depth Exploration with an Emphasis on Membrane-Based Systems and Future
+  Perspectives}, \emph{Water}, v.~15, n.~16, \penalty0 pp.~2980, 2023.
+\newblock \doi{10.3390/w15162980}.
+\newblock Dispon{\' i}vel em:
+  \textless\url{https://doi.org/10.3390/w15162980}\textgreater .
+
 \bibitem[\MakeUppercase{Harkouss}\emph{ et~al.}(2024)Harkouss, Jaafar, e
   Ghannam]{MembranePW_JSDEWES_2024}
 \MakeUppercase{Harkouss, R., Jaafar, A., Ghannam, Z.}
@@ -45,16 +55,6 @@
 \newblock \doi{10.13044/j.sdewes.d12.0527}.
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.13044/j.sdewes.d12.0527}\textgreater .
-
-\bibitem[\MakeUppercase{Ibrahim}\emph{ et~al.}(2023)Ibrahim, Nawaz, Rout, Lim,
-  Mainali, e Shahid]{Ibrahim2023}
-\MakeUppercase{Ibrahim, M., Nawaz, M.~H., Rout, P.~R., \MakeLowercase{et~al.}}
-\newblock \coppeenquote{Advances in Produced Water Treatment Technologies: An
-  In-Depth Exploration with an Emphasis on Membrane-Based Systems and Future
-  Perspectives}, \emph{Water}, v.~15, n.~16, \penalty0 pp.~2980, 2023.
-\newblock \doi{10.3390/w15162980}.
-\newblock Dispon{\' i}vel em:
-  \textless\url{https://doi.org/10.3390/w15162980}\textgreater .
 
 \bibitem[\MakeUppercase{Al-Ghouti}\emph{ et~al.}(2019)Al-Ghouti, Al-Kaabi,
   Ashfaq, e Da'na]{ALGHOUTI2019222}
@@ -110,6 +110,17 @@
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.1016/j.aej.2022.12.013}\textgreater .
 \newblock Available online 22 December 2022.
+
+\bibitem[\MakeUppercase{Fakhru'l-Razi}\emph{ et~al.}(2009)Fakhru'l-Razi,
+  Pendashteh, Abdullah, Biak, Madaeni, e Abidin]{FakhrulRazi2009}
+\MakeUppercase{Fakhru'l-Razi, A., Pendashteh, A., Abdullah, L.~C.,
+  \MakeLowercase{et~al.}}
+\newblock \coppeenquote{Review of Technologies for Oil and Gas Produced Water
+  Treatment}, \emph{Journal of Hazardous Materials}, v.~170, n. 2--3, \penalty0
+  pp.~530--551, 2009.
+\newblock \doi{10.1016/j.jhazmat.2009.05.044}.
+\newblock Dispon{\' i}vel em:
+  \textless\url{https://doi.org/10.1016/j.jhazmat.2009.05.044}\textgreater .
 
 \bibitem[\MakeUppercase{Liang}\emph{ et~al.}(2018)Liang, Ning, Liao, e
   Yuan]{Liang2018ProducedWater}
@@ -187,6 +198,17 @@
 \newblock \doi{10.1016/j.jhydrol.2019.124011}.
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.1016/j.jhydrol.2019.124011}\textgreater .
+
+\bibitem[\MakeUppercase{Amakiri}\emph{ et~al.}(2022)Amakiri, Ramirez~Canon,
+  Molinari, e Angelis-Dimakis]{Amakiri2022}
+\MakeUppercase{Amakiri, K.~T., Ramirez~Canon, A., Molinari, M.,
+  \MakeLowercase{et~al.}}
+\newblock \coppeenquote{Review of oilfield produced water treatment
+  technologies}, \emph{Chemosphere}, v.~298, \penalty0 pp.~134064, 2022.
+\newblock \doi{10.1016/j.chemosphere.2022.134064}.
+\newblock Dispon{\' i}vel em:
+  \textless\url{https://doi.org/10.1016/j.chemosphere.2022.134064}\textgreater
+  .
 
 \bibitem[\MakeUppercase{Adepitan}\emph{ et~al.}(2026)Adepitan, Alabi, Deigh, e
   Gbadeyan]{Adepitan2026HybridPW}
@@ -327,28 +349,6 @@
 \newblock 2021.
 \newblock \doi{10.2200/S01003ED1V01Y202003SDE002}.
 
-\bibitem[\MakeUppercase{Amakiri}\emph{ et~al.}(2022)Amakiri, Ramirez~Canon,
-  Molinari, e Angelis-Dimakis]{Amakiri2022}
-\MakeUppercase{Amakiri, K.~T., Ramirez~Canon, A., Molinari, M.,
-  \MakeLowercase{et~al.}}
-\newblock \coppeenquote{Review of oilfield produced water treatment
-  technologies}, \emph{Chemosphere}, v.~298, \penalty0 pp.~134064, 2022.
-\newblock \doi{10.1016/j.chemosphere.2022.134064}.
-\newblock Dispon{\' i}vel em:
-  \textless\url{https://doi.org/10.1016/j.chemosphere.2022.134064}\textgreater
-  .
-
-\bibitem[\MakeUppercase{Fakhru'l-Razi}\emph{ et~al.}(2009)Fakhru'l-Razi,
-  Pendashteh, Abdullah, Biak, Madaeni, e Abidin]{FakhrulRazi2009}
-\MakeUppercase{Fakhru'l-Razi, A., Pendashteh, A., Abdullah, L.~C.,
-  \MakeLowercase{et~al.}}
-\newblock \coppeenquote{Review of Technologies for Oil and Gas Produced Water
-  Treatment}, \emph{Journal of Hazardous Materials}, v.~170, n. 2--3, \penalty0
-  pp.~530--551, 2009.
-\newblock \doi{10.1016/j.jhazmat.2009.05.044}.
-\newblock Dispon{\' i}vel em:
-  \textless\url{https://doi.org/10.1016/j.jhazmat.2009.05.044}\textgreater .
-
 \bibitem[\MakeUppercase{Alley}\emph{ et~al.}(2011)Alley, Beebe, Rodgers, e
   Castle]{ALLEY201174}
 \MakeUppercase{Alley, B., Beebe, A., Rodgers, J., \MakeLowercase{et~al.}}
@@ -394,17 +394,6 @@
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.1016/j.chemosphere.2017.10.139}\textgreater
   .
-
-\bibitem[\MakeUppercase{Hsieh}\emph{ et~al.}(2021)Hsieh, Thakur, e
-  Malmali]{Hsieh2021Pretreatments}
-\MakeUppercase{Hsieh, I.-M., Thakur, A.~K., Malmali, M.}
-\newblock \coppeenquote{Comparative Analysis of Various Pretreatments to
-  Mitigate Fouling and Scaling in Membrane Distillation}, \emph{Desalination},
-  v.~509, \penalty0 pp.~115046, 2021.
-\newblock ISSN: 0011-9164.
-\newblock \doi{10.1016/j.desal.2021.115046}.
-\newblock Dispon{\' i}vel em:
-  \textless\url{https://doi.org/10.1016/j.desal.2021.115046}\textgreater .
 
 \bibitem[\MakeUppercase{Parani} e \MakeUppercase{Oluwafemi}(2021)Parani e
   Oluwafemi]{Parani2021}
@@ -534,16 +523,6 @@
 \newblock \doi{10.5004/dwt.2017.21653}.
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.5004/dwt.2017.21653}\textgreater .
-
-\bibitem[\MakeUppercase{Suga}\emph{ et~al.}(2021)Suga, Takagi, e
-  Matsuyama]{Suga2021VMD}
-\MakeUppercase{Suga, Y., Takagi, R., Matsuyama, H.}
-\newblock \coppeenquote{Effect of the Characteristic Properties of Membrane on
-  Long-Term Stability in the Vacuum Membrane Distillation Process},
-  \emph{Membranes}, v.~11, n.~4, \penalty0 pp.~252, 2021.
-\newblock \doi{10.3390/membranes11040252}.
-\newblock Dispon{\' i}vel em:
-  \textless\url{https://doi.org/10.3390/membranes11040252}\textgreater .
 
 \bibitem[\MakeUppercase{Nguyen}\emph{ et~al.}(2025)Nguyen, Duong, Chen, Quang,
   Ngo, Cong, Nguyen, Nguyen, e Huynh]{Nguyen2025MDStability}
@@ -759,14 +738,6 @@
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.3390/membranes12040424}\textgreater .
 
-\bibitem[\MakeUppercase{Jang}\emph{ et~al.}(2022)Jang, Lee, Fortunato, Lee,
-  Lee, An, Ghaffour, Lee, e Jeong]{Jang2022SilicaFouling}
-\MakeUppercase{Jang, Y., Lee, J.-G., Fortunato, L., \MakeLowercase{et~al.}}
-\newblock \coppeenquote{Colloidal silica fouling mechanism in direct-contact
-  membrane distillation}, \emph{Desalination}, v.~527, \penalty0 pp.~115554,
-  2022.
-\newblock \doi{10.1016/j.desal.2022.115554}.
-
 \bibitem[\MakeUppercase{Hsieh} e \MakeUppercase{Malmali}(2024)Hsieh e
   Malmali]{Hsieh2024Biopolymers}
 \MakeUppercase{Hsieh, I.-M., Malmali, M.}
@@ -775,6 +746,25 @@
   pp.~121456, 2024.
 \newblock \doi{10.1016/j.watres.2024.121456}.
 
+\bibitem[\MakeUppercase{Jang}\emph{ et~al.}(2022)Jang, Lee, Fortunato, Lee,
+  Lee, An, Ghaffour, Lee, e Jeong]{Jang2022SilicaFouling}
+\MakeUppercase{Jang, Y., Lee, J.-G., Fortunato, L., \MakeLowercase{et~al.}}
+\newblock \coppeenquote{Colloidal silica fouling mechanism in direct-contact
+  membrane distillation}, \emph{Desalination}, v.~527, \penalty0 pp.~115554,
+  2022.
+\newblock \doi{10.1016/j.desal.2022.115554}.
+
+\bibitem[\MakeUppercase{Hsieh}\emph{ et~al.}(2021)Hsieh, Thakur, e
+  Malmali]{Hsieh2021Pretreatments}
+\MakeUppercase{Hsieh, I.-M., Thakur, A.~K., Malmali, M.}
+\newblock \coppeenquote{Comparative Analysis of Various Pretreatments to
+  Mitigate Fouling and Scaling in Membrane Distillation}, \emph{Desalination},
+  v.~509, \penalty0 pp.~115046, 2021.
+\newblock ISSN: 0011-9164.
+\newblock \doi{10.1016/j.desal.2021.115046}.
+\newblock Dispon{\' i}vel em:
+  \textless\url{https://doi.org/10.1016/j.desal.2021.115046}\textgreater .
+
 \bibitem[\MakeUppercase{Amin}\emph{ et~al.}(2023)Amin, Elcik, Alpatova,
   Gonzalez-Gil, Blankert, Farhat, Vrouwenvelder, e Ghaffour]{Amin2023Biofilm}
 \MakeUppercase{Amin, N.~A., Elcik, H., Alpatova, A., \MakeLowercase{et~al.}}
@@ -782,17 +772,6 @@
   in seawater membrane distillation without causing pore wetting}, \emph{npj
   Clean Water}, v.~6, \penalty0 pp.~61, 2023.
 \newblock \doi{10.1038/s41545-023-00278-2}.
-
-\bibitem[\MakeUppercase{Gueccia}\emph{ et~al.}(2021)Gueccia, Winter, Randazzo,
-  Cipollina, Koschikowski, e Micale]{Gueccia2021HClRecovery}
-\MakeUppercase{Gueccia, R., Winter, D., Randazzo, S., \MakeLowercase{et~al.}}
-\newblock \coppeenquote{An integrated approach for the {HCl} and metals
-  recovery from waste pickling solutions: pilot plant and design operations},
-  \emph{Chemical Engineering Research and Design}, v.~168, \penalty0
-  pp.~383--396, 2021.
-\newblock \doi{10.1016/j.cherd.2021.02.016}.
-\newblock Dispon{\' i}vel em:
-  \textless\url{https://doi.org/10.1016/j.cherd.2021.02.016}\textgreater .
 
 \bibitem[\MakeUppercase{Ruiz-Aguirre}\emph{ et~al.}(2019)Ruiz-Aguirre,
   Andrés-Mañas, e Zaragoza]{RuizAguirre2019PermeateQuality}
@@ -813,17 +792,6 @@
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.1007/s13201-023-02017-x}\textgreater .
 
-\bibitem[\MakeUppercase{Yao}\emph{ et~al.}(2018)Yao, Woo, Tijing, Choi, e
-  Shon]{Yao2018}
-\MakeUppercase{Yao, M., Woo, Y.~C., Tijing, L.~D., \MakeLowercase{et~al.}}
-\newblock \coppeenquote{Effects of Volatile Organic Compounds on Water Recovery
-  from Produced Water via Vacuum Membrane Distillation}, \emph{Desalination},
-  v.~440, \penalty0 pp.~146--155, 2018.
-\newblock ISSN: 0011-9164.
-\newblock \doi{10.1016/j.desal.2017.11.012}.
-\newblock Dispon{\' i}vel em:
-  \textless\url{https://doi.org/10.1016/j.desal.2017.11.012}\textgreater .
-
 \bibitem[\MakeUppercase{Woo}\emph{ et~al.}(2021)Woo, Yao, Shim, Kim, Tijing,
   Jung, Kim, e Shon]{Woo2021ElectrospunMD}
 \MakeUppercase{Woo, Y.~C., Yao, M., Shim, W.-G., \MakeLowercase{et~al.}}
@@ -834,6 +802,16 @@
 \newblock \doi{10.1016/j.memsci.2020.119028}.
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.1016/j.memsci.2020.119028}\textgreater .
+
+\bibitem[\MakeUppercase{Suga}\emph{ et~al.}(2021)Suga, Takagi, e
+  Matsuyama]{Suga2021VMD}
+\MakeUppercase{Suga, Y., Takagi, R., Matsuyama, H.}
+\newblock \coppeenquote{Effect of the Characteristic Properties of Membrane on
+  Long-Term Stability in the Vacuum Membrane Distillation Process},
+  \emph{Membranes}, v.~11, n.~4, \penalty0 pp.~252, 2021.
+\newblock \doi{10.3390/membranes11040252}.
+\newblock Dispon{\' i}vel em:
+  \textless\url{https://doi.org/10.3390/membranes11040252}\textgreater .
 
 \bibitem[\MakeUppercase{Requena}\emph{ et~al.}(2024)Requena,
   Andr{\'e}s-Ma{\~n}as, e Zaragoza]{Requena2024Design}
@@ -852,6 +830,17 @@
   Permeate Quality in Pilot-Scale Vacuum-Assisted Air Gap Membrane Distillation
   Operation}, \emph{Membranes}, v.~13, n.~11, \penalty0 pp.~857, 2023.
 \newblock \doi{10.3390/membranes13110857}.
+
+\bibitem[\MakeUppercase{Gueccia}\emph{ et~al.}(2021)Gueccia, Winter, Randazzo,
+  Cipollina, Koschikowski, e Micale]{Gueccia2021HClRecovery}
+\MakeUppercase{Gueccia, R., Winter, D., Randazzo, S., \MakeLowercase{et~al.}}
+\newblock \coppeenquote{An integrated approach for the {HCl} and metals
+  recovery from waste pickling solutions: pilot plant and design operations},
+  \emph{Chemical Engineering Research and Design}, v.~168, \penalty0
+  pp.~383--396, 2021.
+\newblock \doi{10.1016/j.cherd.2021.02.016}.
+\newblock Dispon{\' i}vel em:
+  \textless\url{https://doi.org/10.1016/j.cherd.2021.02.016}\textgreater .
 
 \bibitem[\MakeUppercase{Gryta}(2020)Gryta]{Gryta2020SalineOily}
 \MakeUppercase{Gryta, M.}
@@ -920,18 +909,6 @@
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.3390/membranes13010035}\textgreater .
 
-\bibitem[\MakeUppercase{Pawar}\emph{ et~al.}(2022{\natexlab{b}})Pawar, Zhang,
-  Rhoades, Blotevogel, e Vidic]{Pawar2022}
-\MakeUppercase{Pawar, R., Zhang, Z., Rhoades, A.~H., \MakeLowercase{et~al.}}
-\newblock \coppeenquote{Impact of Organic and Volatile Compounds in Produced
-  Water from Unconventional Reservoirs on Direct Contact Membrane Distillation
-  Permeate Quality}, \emph{ACS ES\&T Water}, v.~2, n.~6, \penalty0
-  pp.~1003--1012, 2022{\natexlab{b}}.
-\newblock ISSN: 2690-0637.
-\newblock \doi{10.1021/acsestwater.1c00496}.
-\newblock Dispon{\' i}vel em:
-  \textless\url{https://doi.org/10.1021/acsestwater.1c00496}\textgreater .
-
 \bibitem[\MakeUppercase{Zhang}\emph{ et~al.}(2019)Zhang, Du, Carlson, Robbins,
   e Tong]{Zhang2019PSWSF}
 \MakeUppercase{Zhang, Z., Du, X., Carlson, K.~H., \MakeLowercase{et~al.}}
@@ -950,6 +927,29 @@
 \newblock \doi{10.1016/j.cherd.2023.11.027}.
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.1016/j.cherd.2023.11.027}\textgreater .
+
+\bibitem[\MakeUppercase{Yao}\emph{ et~al.}(2018)Yao, Woo, Tijing, Choi, e
+  Shon]{Yao2018}
+\MakeUppercase{Yao, M., Woo, Y.~C., Tijing, L.~D., \MakeLowercase{et~al.}}
+\newblock \coppeenquote{Effects of Volatile Organic Compounds on Water Recovery
+  from Produced Water via Vacuum Membrane Distillation}, \emph{Desalination},
+  v.~440, \penalty0 pp.~146--155, 2018.
+\newblock ISSN: 0011-9164.
+\newblock \doi{10.1016/j.desal.2017.11.012}.
+\newblock Dispon{\' i}vel em:
+  \textless\url{https://doi.org/10.1016/j.desal.2017.11.012}\textgreater .
+
+\bibitem[\MakeUppercase{Pawar}\emph{ et~al.}(2022{\natexlab{b}})Pawar, Zhang,
+  Rhoades, Blotevogel, e Vidic]{Pawar2022}
+\MakeUppercase{Pawar, R., Zhang, Z., Rhoades, A.~H., \MakeLowercase{et~al.}}
+\newblock \coppeenquote{Impact of Organic and Volatile Compounds in Produced
+  Water from Unconventional Reservoirs on Direct Contact Membrane Distillation
+  Permeate Quality}, \emph{ACS ES\&T Water}, v.~2, n.~6, \penalty0
+  pp.~1003--1012, 2022{\natexlab{b}}.
+\newblock ISSN: 2690-0637.
+\newblock \doi{10.1021/acsestwater.1c00496}.
+\newblock Dispon{\' i}vel em:
+  \textless\url{https://doi.org/10.1021/acsestwater.1c00496}\textgreater .
 
 \bibitem[\MakeUppercase{{OMEGA Engineering}}(2025){OMEGA Engineering}]{Omega}
 \MakeUppercase{{OMEGA Engineering}}.
@@ -975,6 +975,13 @@
 \newblock Dispon{\' i}vel em:
   \textless\url{https://www.burkert.com/en/type/8323}\textgreater .
 \newblock Acesso em: 09 abr. 2026.
+
+\bibitem[\MakeUppercase{{JUMO GmbH \& Co. KG}}(){JUMO GmbH \& Co. KG}]{JUMO}
+\MakeUppercase{{JUMO GmbH \& Co. KG}}.
+\newblock \emph{{JUMO MIDAS S06} -- {OEM} pressure transmitter for low
+  pressure: data sheet 401011}, v1.00 ed.
+\newblock JUMO GmbH \& Co. KG, Fulda, Germany.
+\newblock Document 00554549.
 
 \bibitem[\MakeUppercase{{Bürkert Fluid Control
   Systems}}(2025{\natexlab{b}}){Bürkert Fluid Control Systems}]{Burkert2}
@@ -1099,6 +1106,15 @@
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.5004/dwt.2010.1079}\textgreater .
 
+\bibitem[\MakeUppercase{Bell}\emph{ et~al.}(2014)Bell, Wronski, Quoilin, e
+  Lemort]{Bell2014CoolProp}
+\MakeUppercase{Bell, I.~H., Wronski, J., Quoilin, S., \MakeLowercase{et~al.}}
+\newblock \coppeenquote{Pure and pseudo-pure fluid thermophysical property
+  evaluation and the open-source thermophysical property library {CoolProp}},
+  \emph{Industrial \& Engineering Chemistry Research}, v.~53, n.~6, \penalty0
+  pp.~2498--2508, 2014.
+\newblock \doi{10.1021/ie4033999}.
+
 \bibitem[\MakeUppercase{{INMETRO}}(2012){INMETRO}]{INMETRO_GUM2012}
 \MakeUppercase{{INMETRO}}.
 \newblock \emph{Avaliação de dados de medição: Guia para a expressão de
@@ -1125,5 +1141,51 @@
   observations}, \emph{The Annals of Statistics}, v.~17, n.~3, \penalty0
   pp.~1217--1241, 1989.
 \newblock \doi{10.1214/aos/1176347265}.
+
+\bibitem[\MakeUppercase{Politis} e \MakeUppercase{White}(2004)Politis e
+  White]{PolitisWhite2004}
+\MakeUppercase{Politis, D.~N., White, H.}
+\newblock \coppeenquote{Automatic block-length selection for the dependent
+  bootstrap}, \emph{Econometric Reviews}, v.~23, n.~1, \penalty0 pp.~53--70,
+  2004.
+\newblock \doi{10.1081/ETC-120028836}.
+
+\bibitem[\MakeUppercase{Patton}\emph{ et~al.}(2009)Patton, Politis, e
+  White]{Patton2009}
+\MakeUppercase{Patton, A., Politis, D.~N., White, H.}
+\newblock \coppeenquote{Correction to ``{A}utomatic block-length selection for
+  the dependent bootstrap'' by {D}. {P}olitis and {H}. {W}hite},
+  \emph{Econometric Reviews}, v.~28, n.~4, \penalty0 pp.~372--375, 2009.
+\newblock \doi{10.1080/07474930802459016}.
+
+\bibitem[\MakeUppercase{Andronov}(2020)Andronov]{Andronov2020}
+\MakeUppercase{Andronov, I.~L.}
+\newblock \coppeenquote{Advanced time series analysis of generally irregularly
+  spaced signals: beyond the oversimplified methods}. In: {\v{S}}koda, P.,
+  Adam, F. (Eds.), \emph{Knowledge Discovery in Big Data from Astronomy and
+  Earth Observation}, Elsevier, pp. 191--224, Amsterdam, 2020.
+\newblock ISBN: 978-0-12-819154-5.
+
+\bibitem[\MakeUppercase{Hampel}(1974)Hampel]{Hampel1974}
+\MakeUppercase{Hampel, F.~R.}
+\newblock \coppeenquote{The influence curve and its role in robust estimation},
+  \emph{Journal of the American Statistical Association}, v.~69, n. 346,
+  \penalty0 pp.~383--393, 1974.
+\newblock \doi{10.1080/01621459.1974.10482962}.
+
+\bibitem[\MakeUppercase{Pearson}\emph{ et~al.}(2016)Pearson, Neuvo, Astola, e
+  Gabbouj]{Pearson2016Hampel}
+\MakeUppercase{Pearson, R.~K., Neuvo, Y., Astola, J., \MakeLowercase{et~al.}}
+\newblock \coppeenquote{Generalized {Hampel} filters}, \emph{EURASIP Journal on
+  Advances in Signal Processing}, v.~2016, \penalty0 pp.~87, 2016.
+\newblock \doi{10.1186/s13634-016-0383-6}.
+
+\bibitem[\MakeUppercase{Leys}\emph{ et~al.}(2013)Leys, Ley, Klein, Bernard, e
+  Licata]{Leys2013MAD}
+\MakeUppercase{Leys, C., Ley, C., Klein, O., \MakeLowercase{et~al.}}
+\newblock \coppeenquote{Detecting outliers: Do not use standard deviation
+  around the mean, use absolute deviation around the median}, \emph{Journal of
+  Experimental Social Psychology}, v.~49, n.~4, \penalty0 pp.~764--766, 2013.
+\newblock \doi{10.1016/j.jesp.2013.03.013}.
 
 \end{thebibliography}
