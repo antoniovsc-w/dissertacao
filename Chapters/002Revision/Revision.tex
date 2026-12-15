@@ -9,10 +9,25 @@
 
 %\section{Água de produção: composição, gestão e tratamento}
 
-\begin{longtable}{p{7.5cm}>{\raggedleft\arraybackslash}p{3.3cm}>{\centering\arraybackslash}p{1.8cm}}
+
+
+A água de produção é a água que chega à superfície junto com o óleo e o gás durante a produção. Ela é composta pela água de formação, naturalmente presente no reservatório, e pela água de injeção, empregada na manutenção da pressão e no deslocamento do óleo. Suas características dependem da localização geográfica, da geologia, da idade do poço e das técnicas de recuperação empregadas, de modo que a composição varia de forma expressiva entre campos~\cite{Rajbongshi2024ProducedWaterReview, w15234088}.
+
+A composição também varia ao longo da planta de processamento, pois cada etapa de tratamento remove apenas uma classe de contaminantes~\cite{Devold2013, Hoek2021, Amakiri2022, FakhrulRazi2009}. A Tabela~\ref{tab:composicao_AP} reúne as faixas de concentração reportadas na literatura para a água de produção de campos de óleo e gás~\cite{Rajbongshi2024ProducedWaterReview, ALLEY201174, ALGHOUTI2019222, Mansi2022ProducedWater, FakhrulRazi2009, Igunnu2014}. Como nem todos os estudos informam o ponto do processo em que a amostra foi coletada, as faixas devem ser lidas como ordens de grandeza, e não como a composição de uma etapa específica da planta.
+
+Na água preparada para reinjeção, por sua vez, o TSS deve ser inferior a 10~$mgL^{-1}$ e os óleos e graxas inferiores a 42~$mgL^{-1}$~\cite{Ghafoori2022ProducedWater, Jimenez2018ProducedWater}, valores próximos ao limite inferior das faixas da tabela. Já a salinidade e os íons dissolvidos não são removidos pelas etapas que antecedem a dessalinização, como a microfiltração e a ultrafiltração~\cite{Igunnu2014}, embora parte de metais como o ferro possa ser reduzida na filtração~\cite{Hsieh2021Pretreatments, Nawaz2021FO_MD}.
+
+\begingroup
+\setlength{\LTcapwidth}{\textwidth}% legenda com a largura total do texto
+\setlength{\LTleft}{0pt}%
+\setlength{\LTright}{0pt}%
+\begin{longtable}{@{}
+  p{\dimexpr0.58\textwidth-4\tabcolsep\relax}
+  >{\raggedleft\arraybackslash}p{0.27\textwidth}
+  >{\centering\arraybackslash}p{0.15\textwidth}@{}}
 \caption[Principais contaminantes presentes na água de produção]
 {Principais contaminantes presentes na água de produção
-\cite{Rajbongshi2024ProducedWaterReview,w15234088,ALLEY201174,ALGHOUTI2019222}}
+\cite{Rajbongshi2024ProducedWaterReview,ALLEY201174,ALGHOUTI2019222,Mansi2022ProducedWater,FakhrulRazi2009,Igunnu2014}}
 \label{tab:composicao_AP}\\
 \toprule
 \textbf{Parâmetro} & \textbf{Faixa de concentração} & \textbf{Unidade}\\
@@ -26,117 +41,140 @@
 \bottomrule
 \endfoot
 \multicolumn{3}{l}{\textbf{Parâmetros físico-químicos}}\\
-pH & 3,1 - 8,9 & -\\
-Condutividade elétrica & 838 - 586.000 & $\mu Scm^{-1}$\\
-Alcalinidade & 0 - 380 & ~$mgL^{-1}$\\
-Sólidos dissolvidos totais (TDS) & 100 - 400.000 & ~$mgL^{-1}$\\
-Sólidos suspensos totais (TSS) & 1,2 - 1.000 & ~$mgL^{-1}$\\
-Demanda química de oxigênio (DQO) & 1.220 - 2.600 & ~$mgL^{-1}$\\
-Carbono orgânico total (COT) & 0 - 11.000 & ~$mgL^{-1}$\\
-Salinidade & 5.000 - 300.000 & ~$mgL^{-1}$\\
-Óleos e graxas totais & 2 - 560 & ~$mgL^{-1}$\\
-Radioatividade ($^{226}$Ra) & 0,1 - 9,7 & $pCiL^{-1}$\\
+pH & 3,1--8,9 & --\\
+Condutividade elétrica & 838--58.600 & $\mu Scm^{-1}$\\
+Alcalinidade & 0--380 & ~$mgL^{-1}$\\
+Sólidos dissolvidos totais (TDS) & 100--400.000 & ~$mgL^{-1}$\\
+Sólidos suspensos totais (TSS) & 1,2--1.000 & ~$mgL^{-1}$\\
+Demanda química de oxigênio (DQO) & 1.220--2.600 & ~$mgL^{-1}$\\
+Carbono orgânico total (COT) & 0--11.000 & ~$mgL^{-1}$\\
+Salinidade & 5.000--300.000 & ~$mgL^{-1}$\\
+Óleos e graxas totais & 2--560 & ~$mgL^{-1}$\\
+Radioatividade ($^{226}$Ra) & 0,1--9,7 & $BqL^{-1}$\\
 \midrule
 \multicolumn{3}{l}{\textbf{Compostos orgânicos}}\\
-Ácidos orgânicos totais & 0,001 - 10.000 & ~$mgL^{-1}$\\
-Hidrocarbonetos alifáticos & 0 - 30 & ~$mgL^{-1}$\\
-Hidrocarbonetos saturados & 17 - 30 & ~$mgL^{-1}$\\
-Hidrocarbonetos aromáticos policíclicos (HPA) & 0,01 - 3 & ~$mgL^{-1}$\\
-Fenóis & 0 - 10.000 & ~$mgL^{-1}$\\
-Cetonas & 1 - 2 & ~$mgL^{-1}$\\
-Benzeno & 0,032 - 778,51 & ~$mgL^{-1}$\\
-Tolueno & 0,058 - 5,86 & ~$mgL^{-1}$\\
-Etilbenzeno & 0,026 - 399,84 & ~$mgL^{-1}$\\
-Xileno & 0,01 - 1,29 & ~$mgL^{-1}$\\
-Naftaleno & 0 - 4 & ~$mgL^{-1}$\\
-Ácidos graxos & 30 - 800 & ~$mgL^{-1}$\\
-Compostos orgânicos voláteis totais & 0,39 - 35 & ~$mgL^{-1}$\\
-Compostos polares totais & 9,7 - 600 & ~$mgL^{-1}$\\
-Compostos orgânicos totais & 0 - 10.000 & ~$mgL^{-1}$\\
-Esteranos e triterpanos totais & 0,14 - 0,175 & ~$mgL^{-1}$\\
-Naftalenos, fenantrenos e dibenzotiofenos (NPD) & 0,9 - 10 & ~$mgL^{-1}$\\
-Cloreto de metileno & 1,41 - 1,71 & ~$mgL^{-1}$\\
+Ácidos orgânicos totais & 0,001--10.000 & ~$mgL^{-1}$\\
+Hidrocarbonetos alifáticos & 0--30 & ~$mgL^{-1}$\\
+Hidrocarbonetos saturados & 17--30 & ~$mgL^{-1}$\\
+Hidrocarbonetos aromáticos policíclicos (HPA) & 0,01--3 & ~$mgL^{-1}$\\
+Fenóis & 0--10.000 & ~$mgL^{-1}$\\
+Cetonas & 1--2 & ~$mgL^{-1}$\\
+Benzeno & 0,032--778,51 & ~$mgL^{-1}$\\
+Tolueno & 0,058--5,86 & ~$mgL^{-1}$\\
+Etilbenzeno & 0,026--399,84 & ~$mgL^{-1}$\\
+Xileno & 0,01--1,29 & ~$mgL^{-1}$\\
+Naftaleno & 0--4 & ~$mgL^{-1}$\\
+Ácidos graxos & 30--800 & ~$mgL^{-1}$\\
+Compostos orgânicos voláteis totais & 0,39--35 & ~$mgL^{-1}$\\
+Compostos polares totais & 9,7--600 & ~$mgL^{-1}$\\
+Esteranos e triterpanos totais & 0,14--0,175 & ~$mgL^{-1}$\\
+Naftalenos, fenantrenos e dibenzotiofenos (NPD) & 0,9--10 & ~$mgL^{-1}$\\
+Cloreto de metileno & 1,41--1,71 & ~$mgL^{-1}$\\
 \midrule
 \multicolumn{3}{l}{\textbf{Íons e espécies inorgânicas}}\\
-Sódio (Na$^+$) & 0 - 150.000 & ~$mgL^{-1}$\\
-Cloreto (Cl$^-$) & 0 - 270.000 & ~$mgL^{-1}$\\
-Cálcio (Ca$^{2+}$) & 0 - 74.000 & ~$mgL^{-1}$\\
-Potássio (K$^+$) & 0,458 - 4.300 & ~$mgL^{-1}$\\
-Magnésio (Mg$^{2+}$) & 0,9 - 6.000 & ~$mgL^{-1}$\\
-Sulfato (SO$_4^{2-}$) & 0 - 15.000 & ~$mgL^{-1}$\\
-Bicarbonato (HCO$_3^-$) & 0 - 15.000 & ~$mgL^{-1}$\\
+Sódio (Na$^+$) & 0--150.000 & ~$mgL^{-1}$\\
+Cloreto (Cl$^-$) & 0--270.000 & ~$mgL^{-1}$\\
+Cálcio (Ca$^{2+}$) & 0--74.000 & ~$mgL^{-1}$\\
+Potássio (K$^+$) & 0,458--4.300 & ~$mgL^{-1}$\\
+Magnésio (Mg$^{2+}$) & 0,9--6.000 & ~$mgL^{-1}$\\
+Sulfato (SO$_4^{2-}$) & 0--15.000 & ~$mgL^{-1}$\\
+Bicarbonato (HCO$_3^-$) & 0--15.000 & ~$mgL^{-1}$\\
 Sulfito (SO$_3^{2-}$) & 10 & ~$mgL^{-1}$\\
-Nitrato (NO$_3^-$) & 1 - 2 & ~$mgL^{-1}$\\
-Fosfato  & 0 - 5,3 & ~$mgL^{-1}$\\
-Amônio-N (nitrogênio amoniacal) & 1,05 - 59 & ~$mgL^{-1}$\\
-Fluoreto (F$^-$) & 0 - 333 & ~$mgL^{-1}$\\
-Brometo (Br$^-$) & 0,038 - 349 & ~$mgL^{-1}$\\
+Nitrato (NO$_3^-$) & 1--2 & ~$mgL^{-1}$\\
+Fosfato (PO$_4^{3-}$) & 0--5,3 & ~$mgL^{-1}$\\
+Amônio-N (nitrogênio amoniacal) & 1,05--59 & ~$mgL^{-1}$\\
+Fluoreto (F$^-$) & 0--33 & ~$mgL^{-1}$\\
+Brometo (Br$^-$) & 0,038--349 & ~$mgL^{-1}$\\
 \midrule
 \multicolumn{3}{l}{\textbf{Metais, metaloides e outros elementos}}\\
-Alumínio (Al) & 0 - 410 & ~$mgL^{-1}$\\
-Arsênio (As) & 0,002 - 11 & ~$mgL^{-1}$\\
-Boro (B) & 0 - 95 & ~$mgL^{-1}$\\
-Bário (Ba) & 0 - 850 & ~$mgL^{-1}$\\
-Cádmio (Cd) & 0,001 - 0,2 & ~$mgL^{-1}$\\
-Cromo (Cr) & 0,02 - 1,1 & ~$mgL^{-1}$\\
-Cobre (Cu) & 0,1 - 2,68 & ~$mgL^{-1}$\\
-Ferro (Fe) & 0,1 - 1.100 & ~$mgL^{-1}$\\
-Lítio (Li) & 0,038 - 64 & ~$mgL^{-1}$\\
-Manganês (Mn) & 0,004 - 175 & ~$mgL^{-1}$\\
-Níquel (Ni) & 0,003 - 0,2 & ~$mgL^{-1}$\\
-Estrôncio (Sr) & 0 - 6.250 & ~$mgL^{-1}$\\
-Zinco (Zn) & 0,01 - 35 & ~$mgL^{-1}$\\
-Chumbo (Pb) & 0,008 - 8,8 & ~$mgL^{-1}$\\
-Titânio (Ti) & 0,01 - 0,7 & ~$mgL^{-1}$\\
-Mercúrio (Hg) & 0,001 - 0,002 & ~$mgL^{-1}$\\
-Paládio (Pd) & 0,008 - 0,88 & ~$mgL^{-1}$\\
+Alumínio (Al) & 0--410 & ~$mgL^{-1}$\\
+Arsênio (As) & 0,002--11 & ~$mgL^{-1}$\\
+Boro (B) & 0--95 & ~$mgL^{-1}$\\
+Bário (Ba) & 0--850 & ~$mgL^{-1}$\\
+Cádmio (Cd) & 0,005--1,21 & ~$mgL^{-1}$\\
+Cromo (Cr) & 0,02--1,1 & ~$mgL^{-1}$\\
+Cobre (Cu) & 0,002--5 & ~$mgL^{-1}$\\
+Ferro (Fe) & 0,1--1.100 & ~$mgL^{-1}$\\
+Lítio (Li) & 0,038--64 & ~$mgL^{-1}$\\
+Manganês (Mn) & 0,004--175 & ~$mgL^{-1}$\\
+Níquel (Ni) & 0,002--0,303 & ~$mgL^{-1}$\\
+Estrôncio (Sr) & 0--6.250 & ~$mgL^{-1}$\\
+Zinco (Zn) & 0,01--35 & ~$mgL^{-1}$\\
+Chumbo (Pb) & 0,008--8,8 & ~$mgL^{-1}$\\
+Titânio (Ti) & 0,01--0,7 & ~$mgL^{-1}$\\
+Mercúrio (Hg) & 0,001--0,002 & ~$mgL^{-1}$\\
+Paládio (Pd) & 0,008--0,88 & ~$mgL^{-1}$\\
 \midrule
 \multicolumn{3}{l}{\textbf{Produtos químicos de produção}}\\
-Glicol & 7,7 - 2.000 & ~$mgL^{-1}$\\
-Inibidores de corrosão & 0,3 - 10 & ~$mgL^{-1}$\\
-Inibidores de incrustação & 0,2 - 30 & ~$mgL^{-1}$\\
+Glicol & 7,7--2.000 & ~$mgL^{-1}$\\
+Inibidores de corrosão & 0,3--10 & ~$mgL^{-1}$\\
+Inibidores de incrustação & 0,2--30 & ~$mgL^{-1}$\\
 \end{longtable}
+\endgroup
 
-A água de produção é composta pela água de formação e pela água de injeção, e suas características dependem da localização geográfica, geologia, idade do poço e técnicas de recuperação empregadas~\cite{Rajbongshi2024ProducedWaterReview, w15234088}.  A tabela~\ref{tab:composicao_AP} apresenta faixas de concentrações dos principais contaminantes observados. 
+Entre os contaminantes orgânicos da água bruta, destacam-se os óleos e graxas livres, dispersos e emulsionados, os hidrocarbonetos aromáticos voláteis, como os BTEX (benzeno, tolueno, etilbenzeno e xilenos), os hidrocarbonetos policíclicos aromáticos (HPA), os compostos fenólicos e os ácidos orgânicos solúveis, como os ácidos acético e fórmico~\cite{Rajbongshi2024ProducedWaterReview, w15234088, ALLEY201174, ALGHOUTI2019222}. As concentrações variam em várias ordens de grandeza, como nos fenóis, que vão de valores próximos de zero a 10.000~$mgL^{-1}$.
 
-Quanto aos contaminantes orgânicos, destacam-se os óleos e graxas livres, dispersos e emulsificados, além de hidrocarbonetos aromáticos voláteis como BTEX (benzeno, tolueno, etilbenzeno e xilenos), hidrocarbonetos policíclicos aromáticos (PAHs), compostos fenólicos e ácidos orgânicos solúveis (como acético e fórmico)~\cite{Rajbongshi2024ProducedWaterReview, w15234088,ALLEY201174,ALGHOUTI2019222}.
+Entre os inorgânicos, o principal parâmetro é a salinidade, que varia de águas pouco salinas a salmouras hipersalinas, com até 300.000~$mgL^{-1}$, dominadas por íons sódio (Na$^+$) e cloreto (Cl$^-$). A água também contém sólidos suspensos totais (TSS), metais e materiais radioativos de ocorrência natural (NORM), além de resíduos dos aditivos químicos empregados nas etapas de perfuração, fraturamento e produção do poço~\cite{Rajbongshi2024ProducedWaterReview, w15234088, ALLEY201174, ALGHOUTI2019222}.
 
-O principal parâmetro inorgânico é a salinidade, cujas concentrações variam desde águas com baixa salinidade até salmouras hipersalinas, as quais são amplamente dominadas por íons de sódio ($\text{Na}^+$) e cloreto ($\text{Cl}^-$). A solução também apresenta sólidos em suspensão (TSS), metais pesados, materiais radioativos de ocorrência natural (NORMs) e resíduos de aditivos químicos industriais injetados nas etapas de perfuração, fraturamento e produção~\cite{Rajbongshi2024ProducedWaterReview, w15234088,ALLEY201174,ALGHOUTI2019222}. 
+Essa carga iônica confere à água de produção um elevado potencial de incrustação. Quando a concentração dos íons se aproxima da saturação, variações de temperatura, pressão e pH podem desencadear a precipitação de sais de baixa solubilidade, favorecida pela presença simultânea de cátions bivalentes, como cálcio (Ca$^{2+}$), magnésio (Mg$^{2+}$), estrôncio (Sr$^{2+}$) e bário (Ba$^{2+}$), e de ânions reativos, principalmente bicarbonato (HCO$_3^-$) e sulfato (SO$_4^{2-}$)~\cite{AKSTINAT2019124011, Rajbongshi2024ProducedWaterReview, Ghafoori2022ProducedWater}.
 
-A presença dos contaminantes inorgânicos, principalmente em concentrações próximas a saturação, propiciam precipitação de sais minerais inorgânicos de baixa solubilidade, desencadeada por variações de temperatura, pressão e pH. Tal processo é impulsionado pela presença concomitante de cátions bivalentes ou multivalentes, como cálcio ($\text{Ca}^{2+}$), magnésio ($\text{Mg}^{2+}$), estrôncio ($\text{Sr}^{2+}$) e bário ($\text{Ba}^{2+}$), e de ânions reativos, principalmente bicarbonato ($\text{HCO}_3^-$) e sulfato ($\text{SO}_4^{2-}$)~\cite{AKSTINAT2019124011,Rajbongshi2024ProducedWaterReview,Ghafoori2022ProducedWater}.
+O risco aumenta quando a água de formação, rica em bário e estrôncio, se mistura à água do mar injetada sem tratamento, rica em sulfato. Essa mistura forma incrustações insolúveis e de difícil remoção, como sulfato de bário (BaSO$_4$), sulfato de estrôncio (SrSO$_4$) e sulfato de cálcio (CaSO$_4$), além de compostos de ferro (FeS, FeCO$_3$) e silicatos~\cite{AKSTINAT2019124011, Rajbongshi2024ProducedWaterReview}. As mesmas espécies podem precipitar sobre membranas durante a dessalinização, como será discutido na Seção~\ref{sec:fouling_scaling}.
 
-A utilização de água do mar sem tratamento, rica em sulfatos, pode promover a geração  de incrustações insolúveis e de difícil remoção, como sulfato de bário ($\text{BaSO}_4$), sulfato de estrôncio ($\text{SrSO}_4$) e sulfato de cálcio ($\text{CaSO}_4$), além de compostos de ferro ($\text{FeS}$, $\text{FeCO}_3$) e silicatos~\cite{AKSTINAT2019124011,Rajbongshi2024ProducedWaterReview}.
+Por reunir óleo, sólidos, compostos orgânicos e sais com potencial de incrustação, a água de produção não pode ser descartada ou reaproveitada sem tratamento. Sua gestão é feita principalmente por descarte no mar, por reinjeção em poços destinados ao descarte ou por reinjeção no próprio reservatório produtor, por meio de poços injetores que mantêm a pressão do reservatório e deslocam o óleo remanescente em direção aos poços produtores~\cite{Ghafoori2022ProducedWater, Jimenez2018ProducedWater}.
 
-A gestão da água de produção pode ser realizada principalmente através do descarte no mar, da reinjeção em poços específicos para descarte ou no próprio reservatório onde ocorre a exploração, através de um poço de injeção, o qual é resposável pela manutenção da pressão no reservatório e direcionamento do óleo remanescente ao poço produtor~\cite{Ghafoori2022ProducedWater,Jimenez2018ProducedWater}. 
+Cada destino impõe requisitos próprios. Para o descarte no mar, a Recomendação 2001/1 da Convenção OSPAR limita o óleo em água a 30~$mgL^{-1}$~\cite{OSPAR2001}, enquanto a Agência de Proteção Ambiental dos Estados Unidos (USEPA) e a Resolução CONAMA nº~393/2007 estabelecem média mensal inferior a 29~$mgL^{-1}$ de óleos e graxas e máximo diário de 42~$mgL^{-1}$~\cite{EPA435, CONAMA3932007}. Para a reinjeção, os limites de TSS e de óleos e graxas citados anteriormente evitam o entupimento dos poros do reservatório e o desgaste dos equipamentos~\cite{Ghafoori2022ProducedWater, Jimenez2018ProducedWater}.
 
-O descarte no mar exige o atendimento as regulamentações ambientais do local de extração, como a recomendação 2001/1 da convenção Oslo Paris, que determina uma concentração de 30~$mgL^{-1}$ de óleo em água~\cite{OSPAR2001}; a agência de proteção ambiental dos Estados Unidos (USEPA) e a resolução número 393/2007 do Conselho Nacional do Meio Ambiente (CONAMA) determinam uma concentração média mensal inferior a 29~$mgL^{-1}$ para óleos e graxas e um valor diário máximo de 42~$mgL^{-1}$~\cite{EPA435,CONAMA3932007}.  
+Para atingir esses requisitos, o tratamento é dividido em etapas primária, secundária, terciária e quaternária, cada uma atuando por um mecanismo diferente sobre uma classe de contaminantes, com auxílio de tratamentos químicos e biológicos quando necessário~\cite{Devold2013, Hoek2021, Amakiri2022, FakhrulRazi2009}. Como consequência, as características da água de produção depende do ponto do trem de filtração em que ela é coletada~\cite{Nawaz2021FO_MD}.
 
-Para a reinjeção, é necessário garantir TSS abaixo de 10~$mgL^{-1}$ e óleos e graxas abaixo de 42~$mgL^{-1}$, de modo a evitar entupimento dos poros do reservatório e o desgaste de equipamentos~\cite{Ghafoori2022ProducedWater,Jimenez2018ProducedWater}. Deste modo, independente da técnica de gestão a ser aplicada, é necessário o tratamento da água de produção.
+As etapas primária e secundária atuam sobre a fase não dissolvida, isto é, sobre o óleo e os sólidos na forma de gotas e partículas, e nenhuma delas remove sais ou compostos orgânicos dissolvidos~\cite{FakhrulRazi2009, Igunnu2014, Amakiri2022}. A diferença entre elas está no tamanho das gotas e partículas que cada uma consegue separar e, consequentemente, na força empregada: a etapa primária utiliza apenas a gravidade, enquanto a secundária intensifica a separação ou promove a coalescência.
 
-O tratamento é realizado através de diferentes etapas, as quais funcionam mediante diferentes mecanismos, onde cada um visa tipos específicos de contaminantes~\cite{Devold2013,Hoek2021}. O tratamento pode ser dividido entre primário, secundário, terciário e quaternário, em que cada etapa pode ser auxiliada através de tratamentos químicos e biológicos~\cite{Amakiri2022,FakhrulRazi2009}. 
+Na etapa primária, a água permanece em repouso ou em escoamento lento por tempo suficiente para que o óleo livre, formado por gotas grandes e menos densas que a água, suba à superfície, e para que sedimentos e detritos se depositem no fundo~\cite{Devold2013, Hoek2021}. Os equipamentos são o separador trifásico, que separa o fluido produzido em óleo, gás e água, e os separadores API (\textit{American Petroleum Institute}) e tanques desnatadores, que removem o óleo livre remanescente~\cite{Devold2013, FakhrulRazi2009, Amakiri2022}.
 
-Os tratamentos primários e secundários apresentam como mecanismos separação gravitacional e aceleração induzida, respectivamente, de modo a promover a remoção de sedimentos, detritos, óleos e graxas livres, dispersos ou emulsionados e sólidos suspensos~\cite{Devold2013,Hoek2021}. Como principais equipamentos empregados, pode-se citar separadores trifásicos e API (\textit{American Petroleum Institute}) para o tratamento primário e interceptadores de placa corrugada, flotadores, hidrociclones e centrífugas para o tratamento secundário~\cite{FakhrulRazi2009,Amakiri2022}.
+A água que deixa essa etapa corresponde à Tabela~\ref{tab:composicao_AP}, pois as gotas pequenas de óleo sobem lentamente demais para serem removidas apenas por gravidade. Assim, ela ainda contém óleo disperso e emulsionado, sólidos finos, toda a carga de sais e os compostos orgânicos dissolvidos. Em um sistema híbrido de osmose direta e DCMD, a água do separador trifásico apresentou de quatro a seis vezes mais óleo e graxa do que correntes de etapas posteriores, o que reduziu o fluxo de permeado~\cite{Nawaz2021FO_MD}.
 
-O tratamento terciário tem como princípio a adsorção e filtração, focado na remoção de hidrocarbonetos solúveis e sólidos suspensos~\cite{Amakiri2022,Hoek2021} através da aplicação de meios filtrantes como casca de noz, areia, carvão antracito ou ativado, zeolitas ou argilas~\cite{Hoek2021,Ibrahim2023}, assim como microfiltração, ultrafiltração e trocadores iônicos~\cite{Igunnu2014,Hoek2021}.
+A etapa secundária remove essas gotas e partículas menores~\cite{FakhrulRazi2009, Amakiri2022}. Nos interceptadores de placas corrugadas (CPI), placas inclinadas reduzem a distância que cada gota precisa percorrer e promovem sua coalescência em gotas maiores, separadas por gravidade. Na flotação, bolhas de gás aderem às gotas de óleo e às partículas e as arrastam até a superfície, o que permite remover partículas a partir de 25~$\mu m$~\cite{Igunnu2014}.
 
-O tratamento quaternário tem como objetivo a dessalinização, através da aplicação de osmose reversa, evaporadores, eletrodiálise e destilação por membranas~\cite{FakhrulRazi2009,Igunnu2014,Ibrahim2023}. Nesta etapa, a destilação por membranas destaca-se pela possibilidade de aproveitamento de calor residual do processo de extração e pelo potencial de tratamento de águas com elevada salinidade.
+Nos hidrociclones e centrífugas, a gravidade é substituída pela força centrífuga, muitas vezes superior. Os hidrociclones removem partículas entre 5 e 15~$\mu m$ e podem reduzir os óleos e graxas a cerca de 10~$mgL^{-1}$~\cite{Igunnu2014}, de modo que a água passa a atender aos limites de descarte. Ainda assim, BTEX, fenóis, ácidos orgânicos, sais e metais dissolvidos permanecem na água~\cite{Igunnu2014, Amakiri2022}.
+
+%\begin{table}[H]
+%\centering
+%\caption{Equipamentos e mecanismos das etapas primária e secundária de tratamento da água de produção~\cite{Devold2013, FakhrulRazi2009, Igunnu2014, Amakiri2022}.}
+%\label{tab:etapas_trat}
+%\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+%\toprule
+%\textbf{Etapa} & \textbf{Equipamentos} & \textbf{Mecanismo e contaminantes removidos}\\
+%\midrule
+%Primária & Separador trifásico, separador API, tanque desnatador & Gravidade; óleo livre (gotas grandes), sedimentos e detritos\\
+%\midrule
+%Secundária & Interceptador de placas corrugadas (CPI) & Gravidade com coalescência em placas; óleo disperso\\
+% & Flotadores (gás induzido ou dissolvido) & Adesão a bolhas de gás; óleo disperso e sólidos a partir de 25~$\mu m$\\
+% & Hidrociclones e centrífugas & Força centrífuga; óleo disperso e sólidos de 5 a 15~$\mu m$ (hidrociclones)\\
+%\bottomrule
+%\end{tabularx}
+%\end{table}
+
+Parte desses compostos dissolvidos é removida na etapa terciária, que faz o polimento da água por adsorção e filtração~\cite{Amakiri2022, Hoek2021}. São empregados meios filtrantes como casca de noz, areia, antracito, carvão ativado, zeólitas e argilas~\cite{Hoek2021, Ibrahim2023}, além de trocadores iônicos e membranas de microfiltração (MF) e ultrafiltração (UF), com poros entre 0,1 e 3~$\mu m$ e entre 0,01 e 0,1~$\mu m$, respectivamente. A água obtida é adequada à reinjeção e ao pré-tratamento para dessalinização, mas mantém os sais dissolvidos~\cite{Igunnu2014}.
+
+A remoção dos sais ocorre apenas na etapa quaternária, por osmose reversa, evaporadores, eletrodiálise ou destilação por membranas~\cite{FakhrulRazi2009, Igunnu2014, Ibrahim2023}. A água que chega a essa etapa mantém a salinidade e os cátions bivalentes da saída do separador, além de parte dos orgânicos dissolvidos e voláteis, e são esses contaminantes que interagem com a membrana e determinam a incrustação, o molhamento e a qualidade do permeado.
+
+Nesse contexto, a destilação por membranas destaca-se por tolerar alimentações de elevada salinidade, faixa em que a osmose reversa é limitada pela pressão osmótica, e por poder operar com calor residual disponível no próprio processo de produção~\cite{FakhrulRazi2009, Igunnu2014, Ibrahim2023}. Esses aspectos motivam a avaliação da tecnologia para o tratamento da água de produção, cujos fundamentos, membranas e mecanismos de falha são discutidos nas próximas seções.
+
+
 
 \section{Destilação por membranas}
 
-%\subsection{Fundamentos e configurações}
+A destilação por membranas (MD) é um processo de separação no qual uma membrana microporosa e hidrofóbica impede a passagem da fase líquida e permite o transporte de vapor através dos poros. A força motriz é a diferença de pressão parcial de vapor entre os dois lados da membrana, gerada principalmente pela diferença de temperatura entre a alimentação e o lado do permeado. Como o processo opera à pressão próxima da atmosférica e com temperaturas de alimentação inferiores à de ebulição, ele pode ser acionado por calor de baixa qualidade~\cite{Parani2021,Olatunji2018MDModeling,Gonzalez2017}.
 
-A destilação por membranas é um processo de separação no qual uma membrana hidrofóbica e microporosa atua como barreira à passagem da fase líquida e permite o transporte de vapor através dos poros. A força motriz do processo é a diferença de pressão de vapor parcial entre os dois lados da membrana, decorrente principalmente do gradiente de temperatura entre a alimentação e o lado do permeado~\cite{Parani2021,Olatunji2018MDModeling}
+A pressão de vapor da água pura cresce exponencialmente com a temperatura e pode ser estimada pela equação de Antoine~\cite{wisniak2001historical}. Em soluções salinas, os solutos não voláteis reduzem a atividade da água e, portanto, sua pressão de vapor em relação à água pura na mesma temperatura~\cite{Olatunji2018MDModeling, Nayar2016}. Para a água de produção, essa redução pode ser estimada por correlações em função da salinidade, como as desenvolvidas para a água do mar~\cite{Nayar2016,Olatunji2018MDModeling}. Esse efeito é relevante porque a salinidade reduz a força motriz em uma fração aproximadamente fixa da pressão de vapor~\cite{Eykens2016}.
 
-A pressão de vapor parcial no lado do permeado pode ser estimada através da equação de Antoine~\cite{wisniak2001historical}, a qual aumenta exponencialmente em função do aumento da temperatura. Entretanto, para soluções salinas, a presença de solutos não voláteis reduz a atividade da água e, consequentemente, sua pressão de vapor em relação à água pura na mesma temperatura. A pressão de vapor parcial na água de produção pode ser estimada através de correlações em função da salinidade da solução~\cite{Nayar2016,Olatunji2018MDModeling}.
-
-O fluxo através da membrana pode ser quantificado com a equação \ref{eq:fluxo_geral}, onde $J_i$ corresponde ao fluxo, $B$ o fator de proporcionalidade e $\Delta p_i$ é a diferença de pressão de vapor parcial. O subscrito i corresponde ao composto i presente no fluido, enquanto o parâmetro $B$ é dependente das características morfológicas da membrana e do mecanismo de transferência de massa adotado nos poros da membrana, o qual pode ser difusão de Knudsen, molecular ou um conjunto de ambos~\cite{mulder1996,Olatunji2018MDModeling,Chen2020}.
+O fluxo de permeado pode ser descrito pela Equação~\ref{eq:fluxo_geral}, em que $J_i$ é o fluxo do componente $i$, $B$ é o coeficiente de permeabilidade da membrana e $\Delta p_i$ é a diferença de pressão parcial de vapor. O coeficiente $B$ depende da morfologia da membrana, como porosidade, tortuosidade, espessura e tamanho de poro, e do mecanismo de transporte nos poros, que pode ser a difusão de Knudsen, a difusão molecular ou a combinação de ambas~\cite{mulder1996,Olatunji2018MDModeling,Chen2020}.
 
 \begin{equation}
 J_{i} = B \cdot \Delta p_{i}
 \label{eq:fluxo_geral}
 \end{equation}
 
-O processo de destilação por membranas pode ser realizado através de quatro configurações principais, as quais são contato direto, com espaçamento de ar, a vácuo e com gás de varregura. Além das configurações principais existem variações como espaçamento de permeado e espaçamento de ar assistido por vácuo~\cite{Olatunji2018MDModeling,Parani2021}. A figura~\ref{fig:config_md} apresenta as configurações DCMD, VMD e SGMD.
+O processo pode ser conduzido em quatro configurações principais: contato direto (DCMD), espaçamento de ar (AGMD), vácuo (VMD)\abbrev{VMD}{Vacuum membrane distillation} e gás de varredura (SGMD)\abbrev{SGMD}{Sweeping gas membrane distillation}. Elas diferem na forma como o vapor é removido e condensado no lado do permeado, o que altera as resistências à transferência de calor e massa. Além delas, há variações como o espaçamento de permeado (PGMD)\abbrev{PGMD}{Permeate gap membrane distillation}, o espaçamento condutivo (CGMD)\abbrev{CGMD}{Conductive gap membrane distillation} e o AGMD assistido por vácuo (V-AGMD)\abbrev{V-AGMD}{Vacuum air gap membrane distillation}~\cite{Olatunji2018MDModeling,Parani2021}. A Figura~\ref{fig:config_md} apresenta as configurações DCMD, VMD e SGMD.
 
 \begin{figure}[H]
     \centering
@@ -145,34 +183,35 @@ O processo de destilação por membranas pode ser realizado através de quatro c
         height=\textheight,
         keepaspectratio
     ]{modulos_md_rev.png}
-    \caption{Configurações de módulos de destilação por memebrana}
+    \caption{Configurações de módulos de destilação por membranas.}
     \label{fig:config_md}
 \end{figure}
 
-O desempenho do processo de destilação por membranas é determinado pela interação entre as condições operacionais, as características da alimentação, as propriedades da membrana e a configuração do módulo~\cite{Gonzalez2017,Swaminathan2018}. Esses fatores influenciam diretamente os mecanismos de transferência de calor e massa, de modo a determinar a força motriz efetiva para o transporte de vapor e, consequentemente, o fluxo de permeado produzido~\cite{Eykens2016}. 
+O desempenho do processo resulta da interação entre as condições de operação, as características da alimentação, as propriedades da membrana e a configuração do módulo~\cite{Gonzalez2017,Swaminathan2018}. Esses fatores determinam a força motriz efetiva disponível na interface da membrana e, portanto, o fluxo de permeado. Dois fenômenos se destacam nesse balanço: a polarização de temperatura e a polarização de concentração, ambas originadas nas camadas limites próximas à superfície da membrana~\cite{Eykens2016,Chen2020}.
 
-Entre os fenômenos associados ao transporte de calor e massa, destacam-se a polarização de temperatura e a polarização de concentração. A primeira decorre da diferença entre as temperaturas das superfícies da membrana e as temperaturas médias dos fluidos, o que reduz o gradiente térmico efetivo disponível para a evaporação e o transporte de vapor. A segunda está associada ao acúmulo de solutos não voláteis nas proximidades da superfície da membrana, o que provoca uma redução local da pressão de vapor da água~\cite{Eykens2016,Hijaz2023,Dong2021}
+A polarização de temperatura decorre da diferença entre a temperatura na superfície da membrana e a temperatura média do escoamento, o que reduz a diferença de temperatura efetiva disponível para a evaporação~\cite{Dong2021,Eykens2016}. Medições com termopares próximos à membrana mostram que essa diferença varia ao longo do canal e depende da vazão e da temperatura de alimentação~\cite{Hijaz2023}. Já a polarização de concentração resulta do acúmulo de solutos não voláteis junto à superfície, o que reduz localmente a pressão de vapor da água~\cite{Dong2021,Eykens2016}.
 
-A intensidade dos fenômenos de polarização dependem tanto das caracteristicas hidrodinâmicas quanto das características do processo, onde membranas finas com maior permeabilidade e condutividade térmica mostraram-se mais suscetíveis à polarização de temperatura e aos efeitos decorrentes do aumento da salinidade~\cite{Eykens2016,Chen2020}.
+A intensidade da polarização depende tanto da hidrodinâmica do canal quanto das propriedades da membrana. Membranas finas e mais permeáveis produzem fluxos maiores e, por isso, são mais sensíveis à polarização de temperatura e ao aumento da salinidade, enquanto em membranas espessas a resistência da própria membrana passa a dominar o desempenho~\cite{Eykens2016,Chen2020}. Em alimentações muito salinas, a combinação de polarização de temperatura e de concentração pode reduzir de forma expressiva a força motriz, sobretudo em canais com baixo número de Reynolds~\cite{Eykens2016,Chen2020}.
 
-Em contrapartida, para membranas espessas as características morfológicas apresentam maior influência sobre o desempenho. Outro ponto focal é a interação entre a temperatura de operação em conjunto com elevada salinidade, onde a polarização de temperatura pode promover uma pressão de vapor desfavorável ao transporte de vapor, em especial para módulos que operam com baixo número de reynolds no canal de alimentação~\cite{Eykens2016,Chen2020}. 
+A configuração do módulo também determina as perdas de calor e a eficiência energética. Em DCMD e PGMD, a eficiência depende da resistência térmica do trocador de calor externo ou do espaçamento de permeado, que limitam o preaquecimento da alimentação. O AGMD, por sua vez, apresenta maior resistência à condução de calor pelo espaçamento de ar, o que reduz as perdas e mantém um desempenho energético competitivo em alimentações de alta salinidade~\cite{Swaminathan2018,Gonzalez2017}.
 
-A configuração do módulo é outro fator determinante para a ocorrência dos fenômenos de polarização, assim como para o desempenho térmico e energético do processo, os quais variam em função da resistência a transferência de calor e massa inerente da configuração~\cite{Gonzalez2017,Swaminathan2018}.
+As membranas empregadas no processo devem favorecer o transporte de vapor e, ao mesmo tempo, impedir a penetração da fase líquida em seus poros, de modo que a escolha do material e da morfologia envolve um compromisso entre fluxo e estabilidade. Entre as propriedades desejáveis estão a elevada hidrofobicidade, a alta porosidade, a baixa tortuosidade, a resistência química aos compostos da alimentação e uma espessura que equilibre a permeabilidade e as perdas de calor por condução~\cite{Yeszhanov2021,mulder1996,habert_psm,Parani2021}.
 
-%A comparação entre módulos DCMD e módulos com espaçamento com permeado (PGMD)\abbrev{PGMD}{Permeate gap membrane distillation} pode apresentar valores de \textit{gain output ratio} (GOR)\abbrev{GOR}{Gain output ratio} superiores aos obtidos em módulos AGMD quando aplicados ao tratamento de soluções com baixa salinidade. Entretanto, essa diferença de desempenho decai consideravelmente com o aumento da salinidade, de modo a tornar o AGMD mais favorável para o tratamento de soluções com soluções mais concentradas~\cite{Swaminathan2018,Ali2024ModuleDesign}.
+O tamanho de poro deve equilibrar fluxo e resistência ao molhamento. São mais empregadas membranas com poros entre 0,1 e 1~$\mu m$ e distribuição estreita, pois poros maiores elevam o fluxo, mas reduzem a pressão de entrada de líquido (LEP), recomendada acima de 2,5~bar~\cite{Yeszhanov2021,Park2017LEP}. Em fibras ocas de fluoreto de polivinilideno (PVDF)\abbrev{PVDF}{Polyvinylidene Fluoride} operadas em VMD com NaCl a 3,5~\%, a LEP foi o parâmetro que mais influenciou a estabilidade, e a membrana com LEP de 0,37~MPa operou de forma estável por 300~h~\cite{Suga2021VMD}.
+
+Quanto à estrutura, as membranas podem ser simétricas, com morfologia relativamente uniforme ao longo da espessura, ou assimétricas, com camadas de estruturas distintas. Nas membranas compostas, comuns entre as comerciais, uma camada ativa fina e hidrofóbica controla o transporte de vapor e a resistência à penetração do líquido, enquanto um suporte mais aberto, como o de polipropileno (PP), confere resistência mecânica~\cite{mulder1996,habert_psm,Parani2021}.
+
+O método de fabricação também afeta a estabilidade da membrana, o que é relevante em ensaios longos a temperaturas próximas de 70~$^\circ$C. Na inversão de fases, o não solvente empregado como coagulante pode ficar retido na estrutura. Quando a membrana opera acima da temperatura de ebulição desse coagulante, podem ocorrer inchamento e alterações estruturais. Membranas coaguladas em etanol, por exemplo, incharam e perderam fluxo, o que não ocorreu com as coaguladas em álcool isoamílico~\cite{Nguyen2025MDStability}.
+
+As propriedades superficiais definem a interação da membrana com a alimentação, pois é na superfície que ocorrem a adsorção de contaminantes e o início do molhamento~\cite{Yao2020WettabilityMD,Samadi2023Antiwetting}. Por isso, diversas modificações têm sido propostas para aumentar a hidrofobicidade e reduzir a adesão de contaminantes~\cite{Yang2021Antiwetting,Du2023Antifouling}. A incorporação de nanopartículas de sílica ou de nanocornos de carbono, por exemplo, cria rugosidade hierárquica e pode tornar a superfície super-hidrofóbica, com ângulo de contato próximo de 152$^\circ$ no caso da sílica~\cite{Su2017,Kujawa_PVDF_SWCNH,Gong2019}.
+
+Quanto à molhabilidade, as membranas são classificadas como hidrofóbicas quando o ângulo de contato com a água supera 90$^\circ$ e como super-hidrofóbicas quando ele supera 150$^\circ$~\cite{Khan2025Fluoropolymer,Yeszhanov2021}. Essa classificação, porém, se refere à água pura e não garante o mesmo comportamento diante de soluções com orgânicos. As membranas Janus combinam uma face hidrofóbica e outra hidrofílica, enquanto as omnifóbicas resistem também a líquidos de baixa tensão superficial, como óleos, solventes e soluções com surfactantes~\cite{Khan2025Fluoropolymer,Prasanna2023Omniphobic}.
+
+%Apesar do potencial das membranas omnifóbicas, a resistência delas ao molhamento tem sido demonstrada principalmente com soluções de um surfactante aniônico, o dodecilsulfato de sódio, e raramente com efluentes reais oleosos~\cite{Prasanna2023Omniphobic}. Por isso, para o tratamento de água de produção, as membranas comerciais de politetrafluoretileno (PTFE)\abbrev{PTFE}{Polytetrafluoroethylene}, polietileno (PE)\abbrev{PE}{Polyethylene} e PP continuam sendo a referência, e seu comportamento em operação prolongada ainda precisa ser avaliado~\cite{Khan2025Fluoropolymer,Tomczak2021OilSurfactants}.
 
 \subsection{Destilação por membranas com espaçamento de ar (AGMD)}
 
-Na destilação por membrana com espaçamento de ar, fig.(\ref{fig:esquema_agmd}), a membrana não fica em contato com o fluido de resfriamento, apenas com o de alimentação. Neste módulo o fluxo de vapor d'água atravessa a membrana e o espaçamento de ar, onde entra em contato com a superfície de resfriamento e ocorre a condensação. 
-
-Para realizar o balanço de energia é necessário calcular a quantidade de calor transferida entre a superfície da membrana até o filme condensado, eq.~\ref{eq: memb para film}, entre o filme de condensado e a superfície de resfriamento, eq.~\ref{eq: film para placa}, através da superfície de resfriamento, eq.~\ref{eq: atrav placa} e no fluido de resfriamento, eq.~\ref{eq: atrav resf}.
-
-As temperaturas na superfície da membrana no lado da alimentação e do filme condensado são obtidas através das equações~\ref{eq: temp sup alim} e~\ref{eq: temp film}, respectivamente~\cite{Olatunji2018MDModeling}. O simbolo $\delta$ representa  a espessura do espaçamento de ar, $k_g$ a condutividade térmica no gás, $h_{cd}$ o coeficiente de transferência de calor no condensado, $k_c$ a condutividade térmica na superfície de resfriamento, $\delta_c$ a espessura da superfície de resfriamento, $T_{p1}$ e $T_{p2}$ temperaturas da placa no lado do condensado e no lado do fluido de resfriamento.
-
-
-O desempenho do módulo AGMD é dependente da espessura do espaçamento de ar e sua condutividade térmica, de modo que a redução da espessura e aumento da condutividade favorecem a produção de permeado. Entretanto, o aumento da condutividade do espaçamento não deve estar atrelado ao aumento da condutividade da membrana, a qual intesifica as perdas de calor por condução~\cite{Swaminathan2018}. 
-
-Outro ponto importante, é o cuidado quanto a redução excessiva do espaçamento, o que pode transformar o módulo AGMD em PGMD, em função do possível acúmulo de permeado entre a membrana e a superfície de condensação~\cite{Swaminathan2018}. 
+No AGMD, a membrana fica em contato apenas com a alimentação, e um espaçamento de ar a separa de uma placa resfriada, conforme a Figura~\ref{fig:esquema_agmd}, onde ocorre a condensação do permeado. Como o ar estagnado tem baixa condutividade térmica, o espaçamento reduz a perda de calor por condução através da membrana, embora acrescente uma resistência à transferência de massa que diminui o fluxo. Além disso, como o vapor condensa sobre a placa, o permeado é coletado separadamente e não se mistura ao fluido de resfriamento, como ocorre no DCMD~\cite{Olatunji2018MDModeling,Swaminathan2018}.
 
 \begin{figure}[H]
     \centering
@@ -181,16 +220,18 @@ Outro ponto importante, é o cuidado quanto a redução excessiva do espaçament
         height=0.5\textheight,
         keepaspectratio
     ]{Esquema agmd.png}
-    \caption{Diagrama do módulo de destilação por membranas AGMD}
+    \caption{Diagrama do módulo de destilação por membranas AGMD.}
     \label{fig:esquema_agmd}
 \end{figure}
+
+O balanço de energia no módulo considera o calor transferido da superfície da membrana até o filme de condensado através do espaçamento de ar (Equação~\ref{eq: memb para film}), do filme de condensado para a placa de resfriamento (Equação~\ref{eq: film para placa}), através da placa (Equação~\ref{eq: atrav placa}) e da placa para o fluido de resfriamento (Equação~\ref{eq: atrav resf})~\cite{Olatunji2018MDModeling}.
 
 \begin{subequations}
 \noindent
 \begin{minipage}{0.46\textwidth}
     \begin{equation}
         Q_{ag} = \dfrac{k_g}{\delta}
-        \left( T_{rm} - T_f \right)
+        \left( T_{pm} - T_{cd} \right)
         + J \Delta H_v
         \label{eq: memb para film}
     \end{equation}
@@ -198,14 +239,12 @@ Outro ponto importante, é o cuidado quanto a redução excessiva do espaçament
 \hfill
 \begin{minipage}{0.46\textwidth}
     \begin{equation}
-        Q_f = h_f (T_f - T_{p1})
+        Q_{cd} = h_{cd} (T_{cd} - T_{p1})
         \label{eq: film para placa}
     \end{equation}
 \end{minipage}
 \end{subequations}
-
 \vspace{3pt}
-
 \begin{subequations}
 \noindent
 \begin{minipage}{0.46\textwidth}
@@ -218,102 +257,44 @@ Outro ponto importante, é o cuidado quanto a redução excessiva do espaçament
 \hfill
 \begin{minipage}{0.46\textwidth}
     \begin{equation}
-        Q_r = h_r (T_{p2} - T_{cf})
+        Q_{cf} = h_{cf} (T_{p2} - T_{cf})
         \label{eq: atrav resf}
     \end{equation}
 \end{minipage}
 \end{subequations}
-\vspace{3pt}
+
+A temperatura na superfície da membrana do lado da alimentação e a temperatura do filme de condensado são obtidas pelas Equações~\ref{eq: temp sup alim} e~\ref{eq: temp film}~\cite{Olatunji2018MDModeling}. Nelas, $T_{bf}$ e $T_{cf}$ são as temperaturas médias da alimentação e do fluido de resfriamento, $T_{fm}$ e $T_{pm}$ as temperaturas das superfícies da membrana do lado da alimentação e do lado do espaçamento de ar, $T_{cd}$ a temperatura do filme de condensado, $T_{p1}$ e $T_{p2}$ as temperaturas das faces da placa, $\delta$ e $\delta_c$ as espessuras do espaçamento de ar e da placa, e $k_g$ e $k_c$ as condutividades térmicas do ar e da placa.
 
 \begin{equation}
-    T_{am} = T_{a} - \dfrac{(T_{a} - T_{cf}) + J \Delta H_v \left( h_m + \tfrac{\delta}{k_g} \right)}
-    {h_f \left( h_m + \tfrac{\delta}{k_g} + \tfrac{1}{h_p} + \tfrac{1}{h_f} \right)}
+    T_{fm} = T_{bf} - \dfrac{(T_{bf} - T_{cf}) + J \Delta H_v \left( \tfrac{1}{h_m} + \tfrac{\delta}{k_g} \right)}
+    {h_f \left( \tfrac{1}{h_m} + \tfrac{\delta}{k_g} + \tfrac{1}{h_p} + \tfrac{1}{h_f} \right)}
     \label{eq: temp sup alim}
 \end{equation}
 
-\vspace{3pt}
-
 \begin{equation}
-     T_{f} = T_{r} + \dfrac{(T_{a} - T_{r}) + J \Delta H_v \left( h_m + \tfrac{\delta}{k_g} \right)}
-     {h_p \left( h_m + \tfrac{\delta}{k_g} + \tfrac{1}{h_p} + \tfrac{1}{h_f} \right)}
+     T_{cd} = T_{cf} + \dfrac{(T_{bf} - T_{cf}) + J \Delta H_v \left( \tfrac{1}{h_m} + \tfrac{\delta}{k_g} \right)}
+     {h_p \left( \tfrac{1}{h_m} + \tfrac{\delta}{k_g} + \tfrac{1}{h_p} + \tfrac{1}{h_f} \right)}
     \label{eq: temp film}
-\end{equation} 
-
-\section{Membranas para destilação por membranas}
-
-%As membranas utilizadas em módulos de destilação por membrana devem apresentar como característica hidrofobicidade, elevada porosidade (80-85\%), baixa espessura, baixa tortuosidade e resistência química aos contaminantes da solução a ser tratada.
-
-As membranas empregadas em processos de destilação por membranas devem apresentar características que favoreçam o transporte de vapor e, simultaneamente, impeçam a penetração da fase líquida em seus poros. 
-
-Entre as propriedades desejáveis, destacam-se a elevada hidrofobicidade, a alta porosidade, a baixa espessura, a reduzida tortuosidade e a resistência química aos compostos presentes na solução de alimentação. Também é desejável que a membrana apresente diâmetros de poro entre 0,1 e 0,6~$\mu m$ e uma distribuição de poro estreita~\cite{Yeszhanov2021,mulder1996,habert_psm,Parani2021}.
-
-A combinação dessas características influencia diretamente no desempenho e na estabilidade do processo através da permeabilidade ao vapor, a resistência à transferência de calor e a suscetibilidade ao molhamento~\cite{mulder1996,habert_psm,Parani2021}.
-
-As membranas microporosas podem ser classificadas de acordo com sua estrutura morfológica e composição. Quanto à morfologia, distinguem-se membranas simétricas, caracterizadas por uma estrutura relativamente uniforme ao longo de sua espessura, e assimétricas, que apresentam variações estruturais entre suas camadas~\cite{mulder1996,habert_psm,Parani2021}.
-
-O uso de diferentes materiais na estrutura da membrana tem o objetivo de proporcionar maior resistência mecânica, enquanto as características da camada ativa influenciam o transporte de vapor e a resistência à penetração da fase líquida~\cite{mulder1996,habert_psm,Parani2021}. 
-
-Outro ponto de atenção é qual o não-solvente primário utilizado no processo de fabricação de membranas por inversão de fases, uma vez que coagulantes voláteis podem permanecer retidos na membrana, de mo a apresentar alterações estruturais quando as mesmas são submetidas a temperaturas superiores ao ponto de ebulição do coagulante~\cite{Nguyen2025MDStability}.
-
-Além das características estruturais, as propriedades superficiais das membranas exercem influência significativa sobre sua interação com a solução de alimentação. Nesse contexto, diferentes estratégias de modificação superficial têm sido investigadas com o objetivo de aumentar a hidrofobicidade e reduzir a adesão de contaminantes~\cite{mulder1996,habert_psm,Parani2021}.
-
-Entre essas estratégias, destaca-se a incorporação de nanopartículas de sílica ou carbono, capazes de promover a formação de estruturas com rugosidade hierárquica e modificar as propriedades de molhabilidade da superfície~\cite{Laqbaqbi2017,Gong2019}. 
-
-Quanto a hidrofobicidade, as membranas podem ser classificadas de acordo com suas características de molhabilidade, em hidrofóbicas e super-hidrofóbicas, com ângulos de contato superiores a 90~$^\circ$, 150~$^\circ$ respectivamente~\cite{Khan2025Fluoropolymer,Yeszhanov2021}. 
-
-Outra configuração corresponde às membranas Janus, caracterizadas pela presença de superfícies com propriedades de molhabilidade distintas, geralmente uma face hidrofóbica e outra hidrofílica~\cite{Yeszhanov2021,Khan2025Fluoropolymer}. 
-
-Por fim, as membranas omnifóbicas são desenvolvidas para resistir ao molhamento tanto por líquidos polares quanto por líquidos de baixa tensão superficial, como óleos, solventes orgânicos e soluções que contém surfactantes~\cite{Prasanna2023Omniphobic,Khan2025Fluoropolymer}.
-
-
-\subsection{Técnicas de caracterização}
-
-Uma vez que a exposição da membrana a água de produção pode modificar permanentemente suas caracteristicas superficiais e morfológicas, a caracterização da membrana, antes e após o uso, é uma etapa crucial para indentificar se a membrana escolhida possui as propriedades necessárias para o processo~\cite{Laqbaqbi2017}.
-
-Entre as técnicas empregadas na caracterização, destacam-se a porosimetria de fluxo capilar, a determinação da pressão de entrada de líquido (LEP), a medição do ângulo de contato e as técnicas de microscopia~\cite{Jena2010Porometry,Alqaheem2020}. Essas análises fornecem informações sobre a distribuição de tamanho dos poros, a resistência à penetração de líquido nos poros, a molhabilidade e a morfologia superficial das membranas~\cite{Yao2020WettabilityMD,Laqbaqbi2017}.
-
-A porosimetria de fluxo capilar avalia características da membrana como a porosidade aberta, o diâmentro e a distribuição de poro. O ensaio consiste em submergir a membrana em um líquido de molhamento, o qual possui baixa tensão superficial, de modo a preencher os poros~\cite{TanisKanbur2021,Jena2010Porometry}.
-
-Posteriormente ao molhamento, a superfície hidrofóbica da membrana é submetida a pressão crescente de um gás. O maior diâmetro de poro é então registrado a partir do momento em que observa-se bolhas na superfície posterior da membrana (\textit(bubble point)), ou quando ocorre uma queda de pressão~\cite{TanisKanbur2021,Jena2010Porometry}. A pressão é aumentada até que o líquido de molhamento seja removido de todos os poros~\cite{TanisKanbur2021,Jena2010Porometry}.
-
-Entretanto os resultados devem ser avaliados com cautela, uma vez que para o calculo do diâmetro de poro é considerado um fator de forma que correlaciona o formato do poro com um cilindro~\cite{TanisKanbur2021,Jena2010Porometry}.
-
-A molhabilidade superficial pode ser avaliada por meio da medição do ângulo de contato entre uma gota de líquido e a superfície da membrana. A análise com o goniômetro é realizada através do método da gota séssil, no qual uma gota d'água é depositada sobre a superfície da membrana e registrada por um sistema de aquisição de imagens de alta resolução~\cite{Park2017LEP}.
-
-Os dados obtidos com a porosimetria de fluxo capilar e medição de ângulo de contato permitem estimar a pressão de entrada de líquido. Este parâmetro é fundamental para avaliar a resistência da membrana à penetração da fase líquida, calculado através da equação \ref{eq:LEP_rev}, 
-
-\begin{equation}
-    LEP = -\frac{2 \cdot K \cdot \gamma_L \cdot \cos\theta}{r_{\max}},
-    \label{eq:LEP_rev}
 \end{equation}
 
-onde $\gamma_L$ é a tensão superficial do líquido, $\theta$ é o ângulo de contato entre o líquido e a superfície da membrana, $r_{\max}$ é o maior raio de poro da membrana e $K$ o fator de forma atribuído ao poro~\cite{Park2017LEP,Eykens2016}.
+Os coeficientes $h_f$, $h_{cd}$ e $h_{cf}$ são os coeficientes convectivos da alimentação, do condensado e do fluido de resfriamento, $h_p$ é o coeficiente global do lado frio, que reúne o filme de condensado, a placa e o fluido de resfriamento ($1/h_p = 1/h_{cd} + \delta_c/k_c + 1/h_{cf}$), $h_m$ é o coeficiente de transferência de calor da membrana, $J$ é o fluxo de permeado e $\Delta H_v$ é a entalpia de vaporização. Esses coeficientes podem ser obtidos por correlações de número de Nusselt para escoamento laminar ou turbulento, e o fluxo resulta da solução simultânea desse balanço de energia com a Equação~\ref{eq:fluxo_geral}~\cite{Olatunji2018MDModeling}.
 
-As técnicas de microscopia, como a microscopia eletrônica de varredura (MEV) e a microscopia de força atômica (AFM), permitem investigar características morfológicas e topográficas das membranas. 
+O desempenho do AGMD depende sobretudo da espessura e da condutividade térmica do espaçamento de ar, que concentra a maior parte da resistência à transferência de massa. Reduzir o espaçamento ou aumentar sua condutividade favorece a produção de permeado, desde que a condutividade da própria membrana não aumente, o que intensificaria as perdas de calor por condução~\cite{Swaminathan2018}. Espaçadores que promovem turbulência no canal de alimentação reduzem a polarização de temperatura em todas as configurações, mas, como o espaçamento de ar continua limitando a transferência de massa, o ganho de fluxo no AGMD é menor, de até 17~\%, contra até 57~\% no DCMD~\cite{Thomas2021Spacers}.
 
-A MEV possibilita observar a estrutura superficial e transversal, enquanto a AFM fornece informações sobre a topografia e a rugosidade da superfície. Essas análises podem complementar os resultados obtidos por porosimetria e contribuir para a identificação de alterações estruturais e da presença de depósitos após a exposição à solução de alimentação~\cite{Alqaheem2020}.
+A redução excessiva do espaçamento, por outro lado, pode levar ao acúmulo de condensado entre a membrana e a placa, o que transforma o AGMD, na prática, em PGMD~\cite{Swaminathan2018}. Essa transição altera o balanço de energia e pode colocar o permeado em contato com a membrana. Em um módulo multiestágio testado com espaçamento de ar e de água nas mesmas condições, o espaçamento de água produziu até 137~\% mais permeado, enquanto o de ar apresentou menor consumo de energia e maior razão de ganho de saída (GOR)\abbrev{GOR}{Gain output ratio}~\cite{Alawad2021Multistage}.
 
-Adicionalmente, a caracterização química dos depósitos pode ser realizada por meio de técnicas como a espectroscopia por dispersão de energia (EDS). Essa técnica fornece informações sobre a composição química dos materiais presentes na superfície, de modo a auxiliar na investigação dos fenômenos de deposição e incrustação~\cite{Alqaheem2020}.
+\section{Mecanismos de falha em destilação por membranas}
+\label{sec:fouling_scaling}
 
+A estabilidade da destilação por membranas depende de que os poros permaneçam secos e livres durante toda a operação. Os principais mecanismos que comprometem essa condição são o molhamento, o \textit{fouling} e o \textit{scaling}. Embora sejam descritos separadamente, eles atuam de forma acoplada em alimentações complexas, pois depósitos podem alterar a molhabilidade da superfície e o molhamento parcial pode favorecer a precipitação no interior dos poros~\cite{Yao2020WettabilityMD,AbdelKarim2021,Tomczak2021OilSurfactants}.
 
+O molhamento (\textit{wetting}) é a penetração da fase líquida nos poros da membrana, o que compromete a seletividade do processo e altera o fluxo de permeado. A suscetibilidade a esse fenômeno depende das propriedades da membrana, como tamanho de poro, rugosidade, molhabilidade e carga superficial, das condições hidrodinâmicas, como velocidade, temperatura e gradientes de pressão, e da alimentação, como tensão superficial, pH e composição iônica~\cite{Yao2020WettabilityMD,Yang2021Antiwetting}.
 
-\section{Molhamento de membranas}
+A molhabilidade de uma superfície é caracterizada pelo ângulo de contato entre a interface líquido-vapor e o sólido. O modelo de Young descreve o equilíbrio das tensões interfaciais em uma superfície lisa, homogênea e rígida. Membranas microporosas, porém, apresentam irregularidades que alteram essa interação, a qual é descrita pelos modelos de Wenzel e de Cassie-Baxter, que correspondem a estados distintos de molhamento~\cite{Yao2020WettabilityMD,Samadi2023Antiwetting}.
 
-O molhamento (\textit{wetting}) de membranas é caracterizado pela penetração da fase líquida nos poros da membrana, de modo a comprometer a seletividade do processo e reduzir o fluxo de permeado. A suscetibilidade a esse fenômeno depende da interação entre as propriedades morfológicas e superficiais da membrana, as condições hidrodinâmicas e as características físico-químicas da solução de alimentação~\cite{Yao2020WettabilityMD, Yang2021Antiwetting}.
+No estado de Wenzel, o líquido acompanha as irregularidades da superfície e o molhamento é homogêneo. No estado de Cassie-Baxter, o ar fica aprisionado nas irregularidades, o que reduz a área de contato entre o líquido e o sólido e sustenta a interface líquido-vapor. Por isso, a rugosidade intensifica o caráter intrínseco da superfície: em materiais hidrofóbicos, a combinação de rugosidade e ar aprisionado pode produzir ângulos de contato aparentes elevados e estados super-hidrofóbicos~\cite{Yao2020WettabilityMD,Samadi2023Antiwetting}.
 
-Entre as propriedades da membrana, destacam-se o tamanho dos poros, a rugosidade, a molhabilidade e a carga superficial. As condições hidrodinâmicas incluem a velocidade e a direção do escoamento, a temperatura e os gradientes de pressão, enquanto as características da alimentação abrangem a concentração e a natureza dos contaminantes, a tensão superficial, o pH e a composição iônica da solução~\cite{Yao2020WettabilityMD}. 
-
-A molhabilidade de uma superfície pode ser caracterizada pelo ângulo de contato formado entre a interface líquido-vapor e a superfície sólida. O modelo de Young descreve o equilíbrio entre as tensões interfaciais para uma superfície idealmente lisa, homogênea e rígida~\cite{Yao2020WettabilityMD,Samadi2023Antiwetting}. 
-
-Entretanto, membranas microporosas apresentam irregularidades superficiais que modificam a interação entre o líquido e o material, a qual pode ser descrita através dos modelos de Wenzel e Cassie - Baxter para diferentes estados de molhamento~\cite{Yao2020WettabilityMD,Samadi2023Antiwetting}.
-
-O modelo de Wenzel representa um estado de molhamento homogêneo, no qual o líquido acompanha as irregularidades da superfície, enquanto o modelo de Cassie - Baxter descreve um estado heterogêneo, caracterizado pelo aprisionamento de ar nas irregularidades superficiais, de modo a reduzir o quanto da superfície de fato está em contato com o líquido. Nesse estado, a presença de ar contribui para a sustentação da interface líquido-vapor e pode favorecer a resistência à penetração do líquido na estrutura porosa~\cite{Yao2020WettabilityMD,Samadi2023Antiwetting}.
-
-A rugosidade superficial intensifica o caráter hidrofóbico ou hidrofílico de uma superfície, o qual depende de sua molhabilidade intrínseca. Em superfícies hidrofóbicas, a combinação entre rugosidade e aprisionamento de ar pode proporcionar elevados ângulos de contato aparentes, de modo a favorecer a formação de estados super-hidrofóbicos~\cite{Yao2020WettabilityMD,Samadi2023Antiwetting}.
-
-Entretanto, a rugosidade, isoladamente, não garante maior resistência ao molhamento, uma vez que seu efeito depende da geometria das irregularidades e das propriedades químicas da superfície. Nesse contexto, estruturas hierárquicas e reentrantes podem favorecer a manutenção de interfaces líquido-vapor estáveis, inclusive na presença de líquidos com baixa tensão superficial~\cite{Yao2020WettabilityMD,Samadi2023Antiwetting,Zhang2023Antiwetting}.
-
-A Figura~\ref{fig:diagrama de kao_rev} apresenta o diagrama de Kao, que relaciona o cosseno do ângulo de contato de Young, associado à molhabilidade intrínseca do material, ao cosseno do ângulo de contato aparente sobre uma superfície rugosa, onde $\theta_r$ representa o ângulo de contato aparente e $\theta_s$ o ângulo de contato de Young, o qual é obtido através da tensão superficial do fluido~\cite{Yao2020WettabilityMD,Samadi2023Antiwetting}.
+A rugosidade, porém, não garante sozinha a resistência ao molhamento, pois seu efeito depende da geometria das irregularidades e da química da superfície. Estruturas hierárquicas e reentrantes favorecem interfaces estáveis mesmo com líquidos de baixa tensão superficial~\cite{Yao2020WettabilityMD,Samadi2023Antiwetting,Zhang2023Antiwetting}. A Figura~\ref{fig:diagrama de kao_rev} apresenta o diagrama de Kao, que relaciona o cosseno do ângulo de contato de Young ($\theta_s$), definido pela química do material, ao cosseno do ângulo aparente ($\theta_r$) sobre uma superfície rugosa.
 
 \begin{figure}
     \centering
@@ -326,17 +307,15 @@ A Figura~\ref{fig:diagrama de kao_rev} apresenta o diagrama de Kao, que relacion
     \label{fig:diagrama de kao_rev}
 \end{figure}
 
-O diagrama evidencia que, para determinada rugosidade, alterações nas propriedades interfaciais podem produzir variações amplificadas no ângulo de contato aparente, particularmente na região de transição entre os estados de Cassie - Baxter e Wenzel~\cite{Yao2020WettabilityMD,Samadi2023Antiwetting}. 
+O diagrama mostra que, para uma rugosidade fixa, pequenas variações nas propriedades interfaciais podem produzir grandes variações no ângulo aparente, sobretudo na transição entre os estados de Cassie-Baxter e de Wenzel~\cite{Yao2020WettabilityMD,Samadi2023Antiwetting}. Assim, mudanças na composição da alimentação podem levar a membrana a molhar mesmo que sua morfologia permaneça inalterada, o que torna a química da alimentação tão importante quanto as propriedades iniciais da membrana~\cite{Yao2020WettabilityMD,Coolidge2024Surfactants,Yang2021Antiwetting}.
 
-Dessa forma, modificações na composição química da alimentação podem alterar o comportamento de molhamento da membrana, mesmo quando suas características morfológicas permanecem constantes~\cite{Yao2020WettabilityMD,Coolidge2024Surfactants,Yang2021Antiwetting}.
+Entre os componentes da alimentação, os surfactantes e certos orgânicos são os mais críticos, e ambos estão presentes na água de produção, seja como constituintes naturais, seja como aditivos de processo. Os surfactantes reduzem a tensão superficial da solução e adsorvem na superfície da membrana, o que diminui o ângulo de contato e a resistência capilar à penetração do líquido. Em ensaios com diferentes surfactantes, o tempo até o molhamento acompanhou o ângulo de contato aparente da solução, medido tanto à temperatura ambiente quanto a 60~$^\circ$C, temperatura de operação da MD~\cite{Yao2020WettabilityMD,Coolidge2024Surfactants}.
 
-Além da rugosidade, a composição química da alimentação exerce influência significativa sobre a estabilidade da interface líquido-vapor nos poros da membrana. A presença de surfactantes e determinados contaminantes orgânicos, pode favorecer o molhamento por meio de mecanismos simultâneos~\cite{Yao2020WettabilityMD,Coolidge2024Surfactants,Yang2021Antiwetting}.
+O mesmo vale para orgânicos voláteis e de baixa tensão superficial. Em AGMD, membranas de politetrafluoretileno (PTFE)\abbrev{PTFE}{Polytetrafluoroethylene} e de PP molharam com butanol acima de 2,5 e 1~\% em massa, respectivamente, a 63~$^\circ$C~\cite{Kujawska2016VOC}. Já o PP, cuja energia livre de superfície é de 28 a 35~$mJm^{-2}$, não molha com líquidos de tensão superficial acima de cerca de 30~$mNm^{-1}$, de modo que a resistência ao molhamento depende da combinação entre o material e os compostos presentes~\cite{Tomczak2021OilSurfactants}.
 
-Os surfactantes podem reduzir a tensão superficial da solução e adsorver na superfície da membrana, de modo a modificar as propriedades interfaciais e promover a redução do ângulo de contato. Essas alterações diminuem a resistência capilar à penetração de líquido, de modo a tornar a membrana mais suscetível ao molhamento durante a operação~\cite{Yao2020WettabilityMD,Coolidge2024Surfactants}.
+Em salmouras oleosas, membranas capilares de PP operadas continuamente em DCMD não molharam durante 500~h com NaCl e, na sequência, com 25~$mgL^{-1}$ de óleo, tiveram queda de cerca de 30~\% no fluxo. Em um segundo conjunto de módulos, operado por 2.400~h com 50 a 100~$mgL^{-1}$ de óleo e até 50~$gL^{-1}$ de NaCl, a condutividade do destilado permaneceu entre 10 e 40~$\mu Scm^{-1}$. Compostos com grupos carbonila formados na superfície favoreceram a adsorção de água e limitaram a deposição de óleo~\cite{Gryta2021OilFouling}. Em outro estudo, a adição de 1,5 a 2,5~$mgL^{-1}$ do surfactante dodecilsulfato de sódio a salmouras com óleo acelerou o molhamento, e o molhamento parcial dos poros intensificou o \textit{scaling} interno~\cite{Tomczak2021OilSurfactants}.
 
-O molhamento dos poros pode ocorrer de maneira parcial ou completa, conforme ilustrado na Figura~\ref{fig:molhamento_rev}. No molhamento parcial, a penetração do líquido ocorre apenas em parte da estrutura porosa, de modo a reduzir a região disponível para o transporte de vapor de modo à provocar diminuição do fluxo de permeado~\cite{Yao2020WettabilityMD}.
-
-No molhamento completo, o líquido atravessa integralmente determinados poros, de modo a conectar a alimentação ao permeado através da memebrana. Nessa condição, pode ocorrer aumento do fluxo total de permeado devido à contribuição do transporte de líquido, acompanhado de redução da rejeição de sais e comprometimento da qualidade do permeado~\cite{Yao2020WettabilityMD,Yang2021Antiwetting}.
+O molhamento pode ser parcial ou completo, conforme a Figura~\ref{fig:molhamento_rev}. No molhamento parcial, o líquido ocupa apenas parte da espessura dos poros, sem atravessá-la, e a seletividade da membrana se mantém. O efeito sobre o fluxo depende da configuração e da profundidade da penetração: a área efetiva e a força motriz podem diminuir, mas em DCMD a interface de evaporação deslocada para dentro da membrana pode até aumentar o fluxo de vapor~\cite{Yao2020WettabilityMD,Jin2023PartialWetting}.
 
 \begin{figure}
     \centering
@@ -349,199 +328,116 @@ No molhamento completo, o líquido atravessa integralmente determinados poros, d
     \label{fig:molhamento_rev}
 \end{figure}
 
-A resistência ao molhamento também está associada à natureza química da superfície da membrana. Materiais hidrofóbicos, como politetrafluoretileno (PTFE), polipropileno (PP) e fluoreto de polivinilideno (PVDF), são amplamente empregados em destilação por membranas devido à sua capacidade de restringir a penetração de água líquida~\cite{Yao2020WettabilityMD,Yang2021Antiwetting,Zhang2023Antiwetting}.
+No molhamento completo, o líquido atravessa alguns poros e conecta a alimentação ao permeado. O fluxo total pode aumentar pela passagem de líquido, mas a rejeição de sais cai e a qualidade do permeado é comprometida~\cite{Yao2020WettabilityMD,Yang2021Antiwetting}. A transição entre os dois estados nem sempre é detectável pela condutividade: em membranas comerciais de PTFE, a frente de molhamento avançou a grandes profundidades mesmo com pressões bem inferiores à LEP e sem ruptura do poro~\cite{Joshi2025WettingFront}.
 
-Entretanto, a hidrofobicidade não garante resistência a soluções que contém compostos de baixa tensão superficial. Nesse contexto, superfícies super-hidrofóbicas e omnifóbicas têm sido investigadas como alternativas para aumentar a estabilidade operacional, onde as últimas são caracterizadas pela capacidade de repelir líquidos com diferentes polaridades e tensões superficiais~\cite{Yao2020WettabilityMD,Yang2021Antiwetting,Zhang2023Antiwetting}.
+As condições de operação também influenciam o molhamento. A LEP diminui com o aumento da temperatura, de modo que a margem de segurança medida à temperatura ambiente é menor durante a operação~\cite{Park2017LEP}. Além disso, interromper o escoamento da alimentação com o sistema ainda quente agravou o molhamento em DCMD, pois aumentou a pressão e a concentração junto à membrana~\cite{GuillenBurrieza2016Wetting}. Por isso, paradas e retomadas da operação devem ser registradas e consideradas na análise.
 
-Dessa forma, a resistência ao molhamento não depende exclusivamente das propriedades iniciais da membrana, mas também das alterações nas interações entre a superfície e os componentes da alimentação durante a operação~\cite{Yao2020WettabilityMD,Yang2021Antiwetting,Zhang2023Antiwetting}.
+Materiais hidrofóbicos como o PTFE, o PP e o PVDF são os mais empregados por restringirem a penetração da água líquida~\cite{Yao2020WettabilityMD,Yang2021Antiwetting,Zhang2023Antiwetting}. A hidrofobicidade, no entanto, não assegura resistência a soluções com compostos de baixa tensão superficial, e a resistência ao molhamento depende também da evolução da interação entre a superfície e a alimentação durante a operação~\cite{Yao2020WettabilityMD,Zhang2023Antiwetting}.
 
+Além do molhamento, a formação de depósitos sobre a superfície e no interior dos poros deteriora o desempenho. O \textit{fouling} corresponde ao acúmulo de compostos orgânicos, partículas coloidais e material biológico, enquanto o \textit{scaling} corresponde à precipitação de compostos inorgânicos pouco solúveis. Ambos aumentam a resistência à transferência de calor e massa, reduzem a área disponível para a evaporação e podem favorecer o molhamento~\cite{AbdelKarim2021,Hsieh2024ScalingWetting,Du2023Antifouling}.
 
-\section{Fouling e scaling em destilação por membranas}
+No \textit{fouling} orgânico, compostos como ácidos húmicos e polissacarídeos adsorvem e formam camadas sobre a membrana, que dificultam o transporte de vapor e modificam as propriedades interfaciais do material. Soluções mimetizadas, porém, não representam bem efluentes reais. Com ácido húmico e alginato, o fluxo caiu de 5 a 60~\% apenas no início da operação, enquanto o efluente real provocou queda contínua de até 90~\%, com camadas de composição e hidrofobicidade distintas~\cite{Habib2024MembraneDistillation}.
 
-Além do molhamento, a formação e o acúmulo de depósitos sobre a superfície e no interior dos poros das membranas constituem mecanismos importantes de deterioração do desempenho em processos de destilação por membranas~\cite{AbdelKarim2021,Hsieh2024ScalingWetting,Du2023Antifouling}. 
+A interação entre orgânicos e sais também altera a deposição. Em salmouras sintéticas, o ácido húmico favoreceu a deposição de carbonato de cálcio e reduziu o fluxo em até 51~\%, embora a lavagem com água tenha recuperado até 95~\% dele~\cite{Abdelrazeq2022DCMD}. No \textit{fouling} coloidal, a sílica não causou incrustação em água deionizada, mas formou tortas espessas na presença de NaCl, efeito agravado por partículas menores e por maior temperatura e salinidade~\cite{Jang2022SilicaFouling}.
 
-Esses fenômenos, denominados \textit{fouling} e \textit{scaling}, podem aumentar a resistência à transferência de calor e massa, reduzir a área efetiva disponível para a evaporação e favorecer a penetração da fase líquida na estrutura porosa, de modo a comprometer o fluxo e a qualidade do permeado produzido~\cite{AbdelKarim2021,Hsieh2024ScalingWetting,Du2023Antifouling}.
+O \textit{scaling} decorre da supersaturação de espécies inorgânicas e tende a se intensificar à medida que a alimentação é concentrada ao longo da operação. Como o vapor deixa a alimentação, os solutos não voláteis se concentram junto à membrana por polarização de concentração. Quando a concentração local supera a solubilidade, ocorrem nucleação e crescimento de cristais, seja diretamente sobre a membrana, por nucleação heterogênea, seja no volume da solução, com posterior deposição~\cite{AbdelKarim2021,Hsieh2024ScalingWetting}.
 
-O fouling corresponde ao acúmulo de materiais sobre a superfície ou no interior dos poros da membrana, o qual pode envolver compostos orgânicos, partículas coloidais e materiais biológicos. Por sua vez, o scaling está associado à precipitação e à cristalização de compostos inorgânicos pouco solúveis, de modo a originar depósitos minerais sobre a superfície da membrana~\cite{AbdelKarim2021,Hsieh2024ScalingWetting,Du2023Antifouling}. 
+A morfologia dos cristais influencia a relação entre \textit{scaling} e molhamento. Em ensaios com imagens em tempo real, a gipsita formou grandes cristais em forma de agulha na fase de nucleação heterogênea, seguidos por cristais menores na cristalização em volume, e o molhamento mostrou forte correlação com o tamanho dos cristais e o padrão de incrustação~\cite{Hsieh2024ScalingWetting}. A matéria orgânica também alterou a incrustação por gipsita, e antiescalantes reduziram o \textit{scaling}~\cite{Hsieh2024Biopolymers}.
 
-Embora apresentem mecanismos de formação distintos, ambos os fenômenos podem ocorrer simultaneamente, especialmente no tratamento de soluções com elevada concentração e diversidade de contaminantes. A formação de depósitos orgânicos pode ocorrer por meio da adsorção de compostos presentes na alimentação e de sua acumulação progressiva sobre a superfície da membrana~\cite{AbdelKarim2021,Hsieh2024ScalingWetting,Du2023Antifouling}.
+A prevenção desses fenômenos passa pelo pré-tratamento da alimentação, que reduz a concentração dos contaminantes mais incrustantes antes que cheguem à membrana. Com água de produção real, a ultrafiltração e a coagulação foram as mais eficazes contra \textit{fouling} e \textit{scaling}, e a oxidação reduziu o ferro para menos de 5~ppm. Filtração, flotação por ar e aeração também foram avaliadas, e a escolha depende dos contaminantes que causam cada modo de falha~\cite{Hsieh2021Pretreatments,AbdelKarim2021}.
 
-Substâncias como ácidos húmicos e polissacarídeos podem formar camadas que dificultam o transporte de vapor e modificam as propriedades interfaciais do material. A intensidade desse processo depende das interações entre os contaminantes, a superfície da membrana e as condições físico-químicas da solução. Adicionalmente, a presença simultânea de diferentes espécies químicas pode modificar o comportamento de deposição~\cite{AbdelKarim2021,Hsieh2024ScalingWetting,Du2023Antifouling}.
+Quando há depósitos, a limpeza pode recuperar parte ou todo o fluxo, a depender da natureza e da aderência do material~\cite{AbdelKarim2021}. Os agentes de limpeza também devem ser compatíveis com a membrana. EDTA, hipoclorito de sódio e ácido cítrico removeram biofilme de membranas de PTFE sem molhamento, enquanto o dodecilsulfato de sódio, usado em membranas de osmose inversa, molhou a membrana e interrompeu a operação~\cite{Amin2023Biofilm}.
 
-A interação entre compostos orgânicos e sais dissolvidos, como observado em soluções que contém ácido húmico e cloreto de sódio, pode favorecer a formação de depósitos e alterar os mecanismos de adsorção e dessorção na superfície da membrana. Essas alterações podem contribuir para a redução da resistência ao molhamento e, consequentemente, para o comprometimento da qualidade do permeado~\cite{AbdelKarim2021,Hsieh2024ScalingWetting,Du2023Antifouling}.
-
-O scaling, por sua vez, está diretamente relacionado às condições de supersaturação de espécies inorgânicas presentes na alimentação. Durante a destilação por membranas, a transferência de vapor promove o aumento da concentração de solutos não voláteis nas proximidades da superfície da membrana, fenômeno associado à polarização de concentração~\cite{AbdelKarim2021,Hsieh2024ScalingWetting}.
-
-Quando a concentração local de determinadas espécies ultrapassa seu limite de solubilidade, podem ocorrer processos de nucleação e crescimento cristalino, de modo a favorecer a formação de depósitos minerais~\cite{AbdelKarim2021,Hsieh2024ScalingWetting}.
-
-A cristalização pode ocorrer diretamente sobre a superfície da membrana ou no volume da solução de alimentação. No primeiro caso, os cristais formam-se e crescem sobre o material, enquanto, no segundo, partículas cristalinas formadas no escoamento podem ser transportadas e posteriormente depositadas sobre a superfície~\cite{AbdelKarim2021,Hsieh2024ScalingWetting}. 
-
-A morfologia dos cristais também influencia os mecanismos de deposição, uma vez que estruturas alongadas ou em formato de agulha podem favorecer a formação de pontos localizados de incrustação e aumentar a suscetibilidade ao molhamento. A formação desses depósitos modifica as condições locais de transferência de calor e massa, de modo a reduzir a área disponível para o transporte de vapor~\cite{AbdelKarim2021,Hsieh2024ScalingWetting}.
-
-Além disso, a presença de materiais depositados pode alterar a molhabilidade aparente da superfície, especialmente quando os depósitos apresentam características hidrofílicas. Dessa forma, o fouling e o scaling podem atuar não apenas como mecanismos de redução do fluxo de permeado, mas também como fatores que favorecem a ocorrência de molhamento~\cite{AbdelKarim2021,Hsieh2024ScalingWetting}.
-
-Essa interação é particularmente relevante em processos de longa duração, nos quais o acúmulo progressivo de contaminantes pode modificar as características superficiais da membrana~\cite{AbdelKarim2021,Hsieh2024ScalingWetting}. 
-
-A prevenção desses fenômenos pode envolver a aplicação de etapas de pré-tratamento destinadas à redução da concentração de contaminantes potencialmente incrustantes. Entre as alternativas empregadas, destacam-se processos de coagulação, flotação, filtração por membranas e tratamentos oxidativos, cuja seleção depende das características da alimentação e dos contaminantes que se pretende remover~\cite{AbdelKarim2021,Hsieh2021Pretreatments}.
-
-Quando ocorre a formação de depósitos, procedimentos de limpeza podem proporcionar a recuperação parcial ou total do fluxo de permeado. Entretanto, a efetividade desses procedimentos depende da natureza e da aderência dos materiais depositados~\cite{AbdelKarim2021,Hsieh2021Pretreatments}. 
-
-Além disso, a utilização de agentes químicos incompatíveis com o material da membrana pode provocar alterações em suas propriedades superficiais ou comprometer sua integridade estrutural~\cite{AbdelKarim2021,Hsieh2021Pretreatments}.
-
-Mesmo após a limpeza, a permanência de depósitos residuais pode favorecer novos processos de acumulação e atuar como regiões preferenciais para a penetração da fase líquida. Esse comportamento evidencia que a recuperação do fluxo de permeado não implica necessariamente o restabelecimento integral das propriedades originais da membrana ou de sua resistência ao molhamento~\cite{AbdelKarim2021,Hsieh2021Pretreatments}.
-
-No tratamento de água de produção, a presença simultânea de compostos orgânicos, sais dissolvidos e partículas suspensas torna especialmente importante a investigação desses mecanismos.~\cite{AbdelKarim2021,Hsieh2021Pretreatments}.
-
-Dessa forma, a avaliação da estabilidade de membranas submetidas à operação prolongada deve considerar não apenas a evolução do fluxo e da qualidade do permeado, mas também as alterações morfológicas e superficiais decorrentes da exposição aos contaminantes, de modo a permitir investigar possíveis correlações entre a formação de depósitos, o molhamento e a deterioração do desempenho do processo.
-
-
-
-\section{Compatibilidade química e parâmetros de solubilidade de Hansen}
-
-A compatibilidade química entre as membranas empregadas no processo MD e os compostos orgânicos presentes na água de produção representa um fator relevante para a estabilidade do processo durante operações prolongadas. Materiais como PTFE, PP, PE e fluoreto de polivinilideno PVDF são amplamente empregados em MD devido às suas propriedades hidrofóbicas e à capacidade de manter a interface líquido - vapor na entrada dos poros~\cite{Tomczak2022}. 
-
-Entretanto, a resistência química desses materiais não implica necessariamente ausência de interações com os compostos orgânicos presentes na água de produção~\cite{Kass2017Hansen}. A compatibilidade entre polímeros e solventes pode ser relacionada através da afinidade termodinâmica entre as substâncias, que influencia a incorporação de moléculas do solvente à matriz polimérica~\cite{Yushkin2018Hansen,Hansen2000}.
-
-Desse modo, a avaliação da interação entre os contaminantes presentes na água de produção e os materiais constituintes das membranas é relevante, uma vez que a estabilidade química do polímero e a manutenção de suas propriedades físicas são aspectos distintos~\cite{Hansen2000}.
-
-A interação entre solventes orgânicos como os BTEX e materiais poliméricos pode promover fenômenos de sorção, difusão e inchamento (swelling), cuja intensidade depende da afinidade entre as substâncias e das características estruturais do polímero~\cite{Hansen2000,Yushkin2018Hansen,Kass2017Hansen}.
-
-A sorção corresponde à incorporação de moléculas do solvente à matriz polimérica, de modo a provocar o inchamento, alterações na morfologia da membrana e na resistência a transferência de massa e consequentemente o desempenho e estabilidade operacional~\cite{Hansen2000,Yushkin2018Hansen,Kass2017Hansen}.
-
-Para polimeros de microporosidade intrínseca (PIMs) como poli-benzodioxano, observa-se inchamento de 147 a 192~\% na presença de benzeno, tolueno e xilenos, o que demonstra a influência da natureza do solvente sobre a sorção e a permeabilidade do material~\cite{Yushkin2018Hansen}. 
- 
-Um modo de quantificar a interação entre os materiais poliméricos das membranas e os BTEX é através da distância de Hansen, $R_a$, o qual considera que a interação entre o polímero e o solvente é dependente das forças intermoleculares de ambos, de modo que quanto maior a afinidade entre as substâncias, menor é a distância de Hansen e maior é a tendência à ocorrência de inchamento, sorção ou solubilização~\cite{Hansen2000}.
-
-Para o cálculo da distância de Hansen através da equação \ref{eq:distancia_hansen}, utilizam-se os parâmetros de Hansen, os quais representam as forças dispersivas, $\delta_D$, as interações polares, $\delta_P$ e as ligações de hidrogênio, $\delta_H$. Os valores dos três parâmetros são definidos experimentalmente e os subscritos $p$ e $s$ referem-se a polímero e solvente, respectivamente~\cite{Hansen2000}.
-
-\begin{equation}
-    R_a = \sqrt{
-        4(\delta_{D,p} - \delta_{D,s})^2
-        + (\delta_{P,p} - \delta_{P,s})^2
-        + (\delta_{H,p} - \delta_{H,s})^2
-    }
-    \label{eq:distancia_hansen}
-\end{equation}
-
-Deste modo, é importante que ao selecionar membranas para o tratamento de água de produção através de destilação por membranas, verifique-se a interação entre os materias que compõe a membrana e os contaminantes, afim de evitar a ocorrência dos fenômenos de sorção e inchamento.
+Mesmo após a limpeza, depósitos residuais podem servir de núcleo para nova incrustação e de caminho preferencial para o líquido. A recuperação do fluxo, portanto, não implica o restabelecimento das propriedades originais da membrana. Na água de produção, em que orgânicos, sais e partículas coexistem, a avaliação da estabilidade deve acompanhar o fluxo, a qualidade do permeado e as alterações morfológicas e superficiais da membrana após a operação~\cite{AbdelKarim2021,Hsieh2021Pretreatments}.
 
 \section{Tratamento de água via destilação por membranas}
 
-A aplicação da destilação por membranas ao tratamento de diferentes matrizes aquosas tem sido avaliada através de estudos com diversos efluentes industriais, os quais avaliam a influência da composição da água a ser tratada na performance do processo~\cite{Gueccia2021HClRecovery,Su2017,RuizAguirre2019PermeateQuality,Woo2021ElectrospunMD,Suga2021VMD,Kujawa_PVDF_SWCNH,Abdelrazeq2022DCMD,Adham2023}. 
+A destilação por membranas tem sido aplicada a diversas matrizes aquosas, como salmouras de dessalinização, efluentes têxteis, radioativos, oleosos e lixiviados de aterro~\cite{Yan2021MDWastewater}. Os estudos com esses efluentes mostram que o desempenho depende tanto das propriedades da membrana quanto da composição da alimentação e da forma de operação do módulo, e permitem separar a influência de cada um desses fatores antes de avaliar alimentações tão complexas quanto a água de produção~\cite{Gueccia2021HClRecovery,Su2017,RuizAguirre2019PermeateQuality,Abdelrazeq2022DCMD,Adham2023}.
 
-O uso de um módulo AGMD para a concentração de ácido clorídrico oriundo do processo de decapagem associado à galvanização a quente ilustra a capacidade do processo de lidar com efluentes industriais complexos. Utilizou-se no estudo uma unidade piloto associada a etapas de pré-tratamento, durante oito horas, com temperaturas de 60~$^\circ$C e 25~$^\circ$C nos lados quente e frio, respectivamente. Através do processo obteve-se a recuperação de 15 a 26~\% da água presente na solução de ácido clorídrico tratada, o que evidencia a capacidade do processo de tratar soluções complexas~\cite{Gueccia2021HClRecovery}.
+Um exemplo de efluente industrial complexo é a solução ácida de decapagem da galvanização a quente. Em uma planta piloto que integra diálise por difusão, destilação por membranas com módulo de espaçamento de ar e precipitação, o módulo concentrou o ácido clorídrico recuperado. Operou-se com 60~$^\circ$C e 300~$Lh^{-1}$ no lado quente, pois temperaturas maiores melhoravam a eficiência energética, mas aumentavam a passagem de ácido para o permeado~\cite{Gueccia2021HClRecovery}.
 
-Embora esses resultados demonstrem a aplicabilidade da destilação por membranas ao tratamento de efluentes industriais, o desempenho e a estabilidade do processo também dependem das características da membrana empregada.
+Esse resultado mostra que compostos voláteis atravessam a membrana junto com o vapor d'água, como ocorre com o ácido clorídrico, e que essa passagem cresce com a temperatura. A mesma limitação se aplica à água de produção, que contém compostos orgânicos voláteis e amônia. Além disso, o desempenho e a estabilidade do processo dependem diretamente das características da membrana, como evidenciam os estudos com membranas modificadas~\cite{Gueccia2021HClRecovery,Yao2018}.
 
-A avaliação da influência de caracteristicas da membrana empregada na qualidade e estabilidade do processo pode ser realizada mediante a comparação entre membranas virgens e modificadas. Para o tratamento de uma solução com 35~$gL^{-1}$ em um módulo DCMD, empregou-se membranas de Fluoreto de Polivinilideno (PVDF)\abbrev{PVDF}{Polyvinylidene Fluoride} com e sem nanopartículas de sílica, onde as membranas com modificadas apresentaram fluxo de permeado e rejeição de sal superiores aos da membrana virgem~\cite{Su2017}.
+A comparação entre membranas virgens e modificadas, testadas nas mesmas condições, permite isolar o efeito das propriedades da membrana sobre o fluxo e a estabilidade. Em DCMD com NaCl a 35~$gL^{-1}$, a membrana de PVDF eletrofiada virgem começou a perder fluxo em menos de 8~h, e a condutividade do permeado subiu de 2 para 37~$\mu Scm^{-1}$. Já a membrana com 7,47~\% de nanopartículas de sílica manteve cerca de 25~$kgm^{-2}h^{-1}$ e condutividade inferior a 5~$\mu Scm^{-1}$ por 100~h~\cite{Su2017}.
 
-A influência das caracteristicas da membrana também pode ser observada em experimentos de longo prazo. O emprego de uma membrana de Poli(fluoreto de vinilideno-co-hexafluoropropileno) (PVDF-co-HFP)\abbrev{PVDF-co-HFP}{Poly(vinylidene fluoride-co-hexafluoropropylene)} que contém aerogel de sílica em um módulo AGMD apresentou fluxo constante de 10~$Lm^{-2}h^{-1}$ e rejeição de sal de 99,9~\% para o tratamento de uma solução de 35~$gL^{-1}$ durante um período de 31 dias~\cite{Woo2021ElectrospunMD}. A estabilidade do processo foi atribuída as propriedades da membrana como o baixo ângulo de escorregamento, LEP, ângulo de contato e porosidade~\cite{Woo2021ElectrospunMD}. 
+O mesmo estudo mostrou que a hidrofobicidade restrita à superfície não basta em operações prolongadas. A membrana em que a sílica foi apenas aspergida sobre a superfície molhou após 91~h, com aumento abrupto da condutividade, enquanto a membrana com sílica distribuída em toda a estrutura permaneceu estável. Quando a superfície molha, as camadas internas super-hidrofóbicas ainda impedem o avanço do líquido~\cite{Su2017}.
 
-O impacto das caracteristicas em experimentos de longo prazo também pode ser observado em membranas de fibra oca, onde membranas de PVDF com LEP de 0,37 bar em um módulo de destilação por membrana a vácuo (VMD)  \abbrev{VMD}{Vacuum gap membrane} mantiveram 87~\% do fluxo inicial de 19,3~$Lm^{-2}h^{-1}$ após 330 horas, com condutividade do permeado inferior a 8~$\mu Scm^{-1}$~\cite{Suga2021VMD}.
+Ensaios mais longos confirmam a importância dessas propriedades. Uma membrana eletrofiada coaxial de poli(fluoreto de vinilideno-co-hexafluoropropileno) (PVDF-co-HFP)\abbrev{PVDF-co-HFP}{Poly(vinylidene fluoride-co-hexafluoropropylene)} com aerogel de sílica operou em DCMD por um mês com NaCl a 3,5~\% em massa, com fluxo de 14,5~$Lm^{-2}h^{-1}$ e rejeição de 99,99~\%. A estabilidade foi atribuída ao baixo ângulo de deslizamento, à LEP superior a 1,72~bar, ao ângulo de contato elevado e à porosidade da membrana~\cite{Woo2021ElectrospunMD}.
 
-Apesar do emprego em módulos e geometrias diferentes, os estudos comentados nos três parágrafos anterioes ressaltam a importância das propriedades da membrana para a estabilidade do processo, a qual não deve ser avaliada exclusivamente pelo fluxo inicial ou pela duração do experimento, de modo que é necessário considerar as condições de operação e os contaminantes presentes na água~\cite{Su2017,Woo2021ElectrospunMD,Suga2021VMD}. 
+Em membranas de fibra oca de PVDF operadas em VMD com NaCl a 3,5~\% em massa, a LEP foi o parâmetro mais importante para a estabilidade. Com LEP acima de 0,37~MPa, o módulo piloto manteve 87~\% do fluxo inicial de 19,3~$kgm^{-2}h^{-1}$ após 300~h, com condutividade do permeado sempre inferior a 8~$\mu Scm^{-1}$~\cite{Suga2021VMD}. De modo semelhante, nanocornos de carbono em membranas de PVDF aumentaram o fluxo de 14 a 27~\% em AGMD com NaCl a 0,5~M~\cite{Kujawa_PVDF_SWCNH}.
 
-Nesse sentido, estratégias de modificação superficial tem sido aplicadas em busca de aumentar a hidrofobicidade e reduzir a suscetibilidade ao molhamento, como o uso das nanopartículas e do aerogel de sílica por ~\cite{Su2017,Woo2021ElectrospunMD}. De modo semelhante, é possível realizar a incorporação de nanocornes de carbono à superfície da membrana, de modo a aumentar o ângulo de contato e o fluxo de permeado em 27~\% quando aplicado a uma membrana de PVDF em um módulo AGMD para o tratamento de uma salmoura com aproximadamente 29~$gL^{-1}$~\cite{Kujawa_PVDF_SWCNH}.
+Embora em módulos e geometrias diferentes, esses estudos indicam que a estabilidade não pode ser avaliada apenas pelo fluxo inicial ou pela duração do ensaio, pois depende da LEP, da distribuição da hidrofobicidade na estrutura e das condições de operação~\cite{Su2017,Woo2021ElectrospunMD,Suga2021VMD}. Todos, porém, usaram soluções de NaCl ou de sais marinhos, que não reproduzem a interação de orgânicos e sais com a membrana observada em alimentações reais.
 
-Entretanto, as modifcações superficiais como o aumento da hidrofobicidade não garantem por si só a ausência de molhamento em operações prolongadas. Ao comparar membranas onde apenas a superfície foi modificada com nanopartículas de sílica a membranas com toda a estrutura modificada, observou-se que as membranas modificadas apenas na superfície apresentam um pico de condutividade após 95~horas de experimento, o que indica a ocorrência de molhamento parcial~\cite{Su2017}.
+A forma de operação também afeta a qualidade do permeado. Em três módulos comerciais em espiral, um de PGMD e dois operados em AGMD e V-AGMD, a operação intermitente fez a condutividade do permeado começar alta em cada partida e cair até um patamar de 3 a 143~$\mu Scm^{-1}$ com água do mar. Os autores atribuíram o efeito à diluição de um vazamento mínimo por microfuros e descartaram o molhamento por cristalização~\cite{RuizAguirre2019PermeateQuality}.
 
-Além das propriedades da membrana, a operação do módulo também influencia na estabilidade do processo. Ao avaliar dois módulos comerciais distintos, um PGMD e outro com espaçamento de ar assistido por vácuo (V-AGMD)\abbrev{V-AGMD}{Vacuum air gap membrane distillation}, para o tratamento de salmouras com 35 a 140~$gL^{-1}$, observou-se picos de condutividade no permeado após interrupções e retomadas da operação, os quais foram atribuídos a ocorrência de molhamento. Entretanto, tais picos não foram observados quando os módulos permaneceram preenchidos com água deionizada durante os intervalos~\cite{RuizAguirre2019PermeateQuality}. Tal comportamento ilustra que, apesar da composição da alimentação ser a mesma, o procedimento de parada influencia na qualidade inicial do permeado.
+Nesses módulos, o patamar final não dependeu das condições de operação, apenas o tempo para atingi-lo, e o vazamento foi maior em V-AGMD. A qualidade do permeado foi recuperada após lavagem com água destilada, e o fator de rejeição de sal permaneceu acima de 99~\% em mais de 300~h de operação~\cite{RuizAguirre2019PermeateQuality}. Assim, picos de condutividade após paradas não indicam, por si só, molhamento da membrana, e a análise deve considerar o histórico de operação do módulo.
 
-A avaliação do processo difere quando a complexidade química da alimentação é aumentada. Ao avaliar o uso de uma membrana de PE\abbrev{PE}{Polyethylene} em um módulo DCMD para o tratamento de uma solução mimetizada do rejeito de uma planta de dessalinização térmica com concentrações de 25,2 a 75,5~$gL^{-1}$ observou-se resultados distintos daqueles obtidos ao tratar soluções de NaCl~\cite{Abdelrazeq2022DCMD,Woo2021ElectrospunMD,Suga2021VMD}.
+Também em escala piloto, módulos comerciais de V-AGMD foram avaliados com salmouras de 35 a 140~$gL^{-1}$, com alimentação a 80~$^\circ$C e resfriamento a 20~$^\circ$C. O fluxo caiu com o aumento da salinidade, e a diferença entre módulos de configuração interna distinta foi maior justamente nas salinidades mais altas~\cite{Requena2024Design}. Em módulos semelhantes, a combinação de alta salinidade e vácuo no espaçamento piorou a qualidade do permeado, o que foi atribuído ao molhamento parcial da membrana~\cite{Requena2023ML}.
 
-A exposição a solução que contém sódio, magnésio, cálcio, potássio, estrôncio, boro, cloreto, sulfatos, bicarbonato e brometo promoveu alterações na superfície da membrana. Após 100~horas de operação, a rugosidade da superfície apresentou um aumento de 438~\%, enquanto o ângulo de contato apresentou redução de 94~\%. Tais alterações promoveram a redução do fluxo de permeado e queda da rejeição de sal após 60 horas, o que indica a ocorrência de molhamento~\cite{Abdelrazeq2022DCMD}.
+Quando a alimentação é quimicamente mais complexa, o comportamento muda, mesmo com membranas comerciais e salinidades moderadas. Em um piloto de DCMD com membrana comercial de polietileno (PE)\abbrev{PE}{Polyethylene} e salmoura sintética que reproduz o rejeito de uma planta de dessalinização térmica, com sódio, magnésio, cálcio, potássio, estrôncio, boro, cloreto, sulfato, bicarbonato e brometo, a rejeição de sal foi de 98~\% a 25,2~$gL^{-1}$, mas caiu para 95,6~\% a 75,5~$gL^{-1}$~\cite{Abdelrazeq2022DCMD}.
 
-É observável que, para experimentos com soluções salinas simples, a estabilidade do processo perdura por centenas de horas~\cite{Woo2021ElectrospunMD,Suga2021VMD} enquanto para soluções com diferentes espécies há uma intensificação de efeitos como fouling e scaling, de modo a gerar alterações superficiais que afetam a estabilidade~\cite{Abdelrazeq2022DCMD}.
+Na salinidade mais alta, a rugosidade da membrana passou de 81,4 para 357,1~nm em 100~h, e o ângulo de contato caiu 94~\%, contra 37~\% na salinidade menor. Essas alterações foram atribuídas ao acúmulo de sais e ao \textit{fouling} da superfície~\cite{Abdelrazeq2022DCMD}. Com ácido húmico a 15, 25 e 45~$mgL^{-1}$, o fluxo caiu 21, 47 e 51~\%, e a lavagem com água recuperou 86, 94 e 95~\% dele, o que indica depósitos em grande parte removíveis~\cite{Abdelrazeq2022DCMD}.
 
-A natureza do contaminante também influencia na capacidade de recuperação do fluxo de permeado após a realização de um processo de limpeza. Em experimentos que contém ácido húmico em concentrações entre 15 e 45~$mgL^{-1}$, observou-se rejeição superior a 98,5~\%, apesar de uma redução no fluxo de 51~\%. Após o processo de limpeza com água corrente, observou-se uma recuperação do fluxo em 95~\%, o que indica que a queda de desempenho estava associada a depósitos de materiais removíveis~\cite{Abdelrazeq2022DCMD}.
+O pré-tratamento também se mostrou decisivo. Em salmoura de dessalinização térmica com cerca de 71~$gL^{-1}$ de sólidos dissolvidos totais (TDS)\abbrev{TDS}{Total Dissolved Solids}, pré-tratada com filtro de 1~$\mu m$ e carvão ativado granular, um piloto de VMD multiefeito manteve fluxo de 4,5~$Lm^{-2}h^{-1}$, com condutividade média de 2,5~$\mu Scm^{-1}$ nos três primeiros dias e estabilização em cerca de 10~$\mu Scm^{-1}$. O piloto de AGMD, por sua vez, produziu permeado de pior qualidade, com cerca de 2.530~$\mu Scm^{-1}$, e seu fluxo caiu de 4 para 2,5~$Lm^{-2}h^{-1}$, o que levou à interrupção após poucos dias~\cite{Adham2023}.
 
-A avaliação de pré-tratamentos expõe a diferença que a presença de contaminantes pode provocar na performance do processo. Ao avaliar o tratamento de rejeito de uma planta de dessalinização térmica com sólidos dissolvidos totais (TDS)\abbrev{TDS}{Total Dissolved Solids} de 71~$mgL^{-1}$, através de módulos VMD e AGMD com pré tratamento de microfiltração e filtro de carvão ativado, observou-se no módulo VMD fluxo de permeado próximo a 4,5~$Lm^{-2}h^{-1}$ e condutividade de 1~$\mu Scm^{-1}$ durante os dois primeiros dias e posteriormente de 10~$\mu Scm^{-1}$ nos oito dias seguintes, enquanto para o módulo AGMD o fluxo de permeado apresentou rápida redução, o que levou à interrupção do experimento~\cite{Adham2023}.
+Ensaios de gotejamento identificaram o antiespumante presente na salmoura como causa do molhamento, e o carvão ativado o removeu no pré-tratamento~\cite{Adham2023}. Esse caso mostra que aditivos de processo em baixa concentração podem determinar a falha da membrana, o que é relevante para a água de produção, que recebe inibidores de corrosão e de incrustação, desemulsificantes e biocidas ao longo da planta~\cite{Igunnu2014,Adham2023}.
 
-Ao avaliar o uso do módulo VMD sem pré-tratamentos, observou-se a redução do fluxo de permeado para 3,8~$Lm^{-2}h^{-1}$ ao longo de seis dias, com um aumento abrupto da condutividade a partir do quarto dia, atrelado a ocorrência de molhamento devido a presença de um agente antiespumante que era removido durante o pré-tratamento~\cite{Adham2023}.
+Efluentes oleosos salinos aproximam-se mais da água de produção, pois combinam sais, óleo e operação prolongada. Em membranas capilares de PP tratando efluente de uma instalação portuária de separação de óleo, com 6 a 11~$gL^{-1}$ de sal e menos de 40~$mgL^{-1}$ de óleo, o \textit{fouling} orgânico foi removido por enxágue com água, mas o carbonato de cálcio se acumulou em 1.500~h e reduziu o fluxo em mais de 40~\%. A lavagem com HCl a 5~\% recuperou o fluxo inicial~\cite{Gryta2020SalineOily}.
 
-A influência de diferentes contaminantes em alimentações complexas como apresentado nos parágrafos anteriores expõe as principais formas de interações dos contaminantes com a membrana, onde algumas espécies promovem incrustações que ocasionam a redução do fluxo de permeado enquanto outras reduzem a molhabilidade e induzem o molhamento dos poros~\cite{Adham2023,Abdelrazeq2022DCMD}.
-
-Desse modo, os estudos analisados apresentam indicios importantes quanto a capacidade do uso do processo de destilação por membrana para o tratamento de soluções com diferentes complexidades. Observa-se a capacidade de tratamento de soluções salinas durante períodos prolongados mediante a aplicação de membranas com elevada hidrofobicidade, onde observou-se fluxo estável e elevada rejeição de sal~\cite{Su2017,Woo2021ElectrospunMD,Suga2021VMD,Kujawa_PVDF_SWCNH}.
-
-Entretanto, a manutenção da performance do processo está atrelada as condições de operação e pelos procedimentos de interrupção e retomada~\cite{RuizAguirre2019PermeateQuality}. À medida que diferentes contaminantes são introduzidos, como diferentes sais e matéria orgânica, o processo passa a apresentar incrustação, redução da molhabilidade e molhamento, de modo que a composição da alimentação e os processos de pré-tratamento fatores determinantes na estabilidade do processo~\cite{Abdelrazeq2022DCMD,Adham2023,Gueccia2021HClRecovery}. Tal interação entre a composição da alimentação e as propriedades da membrana ao longo do tempo tornam particularmente relevante a realização de experimentos de longo prazo para matrizes mais complexas, como a água de produção.
-
+Em conjunto, os estudos com soluções salinas simples mostram estabilidade por centenas de horas com membranas de alta LEP e hidrofobicidade distribuída na estrutura~\cite{Su2017,Woo2021ElectrospunMD,Suga2021VMD}. À medida que a alimentação passa a conter diferentes sais, matéria orgânica e aditivos, surgem incrustação, perda de hidrofobicidade e molhamento, de modo que a composição da alimentação e o pré-tratamento se tornam determinantes~\cite{Abdelrazeq2022DCMD,Adham2023,Gryta2020SalineOily}. Isso torna necessários ensaios longos com matrizes reais, como a água de produção.
 
 \section{Tratamento de água de produção via destilação por membranas}
 
-% POLIDO
+A aplicação da destilação por membranas à água de produção é mais desafiadora do que o tratamento de soluções salinas convencionais. A água de produção combina alta salinidade com óleo disperso e emulsionado, orgânicos dissolvidos e voláteis, sólidos suspensos, espécies incrustantes e aditivos de processo, que interagem com a membrana por mecanismos distintos. Por isso, a estabilidade do processo depende da composição da água, das características da membrana e do pré-tratamento~\cite{Singh2011DCMD,Macedonio2014_MD_ProducedWater,Thakur2020SGMD,Hsieh2021Pretreatments,Nawaz2021FO_MD,Pawar2022AGMD}.
 
-O uso da destilação por membranas para o tratamento de água de produção apresenta desafios maiores daqueles apresentados durante o tratamento de soluções salinas convencionais. Tais desafios surgem em função da concentração e da variedade de espécies, as quais interagem com a superfície da membrana, de modo que a estabilidade do processo depende da composição da água de produção, das caracteristicas da membrana e das estratégias de pré-tratamento empregadas~\cite{Singh2011DCMD, Macedonio2014_MD_ProducedWater, Thakur2020SGMD, Hsieh2021Pretreatments, Nawaz2021FO_MD, Pawar2022AGMD}.
+Os primeiros estudos demonstraram a viabilidade do processo em ensaios curtos, em geral com soluções que simulam a água de produção ou com água real previamente tratada. Em DCMD, uma solução que simula a água de produção, com 0,045~$gL^{-1}$ de fenol, 0,045~$gL^{-1}$ de cresol, 0,01~$gL^{-1}$ de ácido naftênico e 3~$gL^{-1}$ de NaCl, produziu fluxo de 195~$Lm^{-2}h^{-1}$ com alimentação entre 100 e 128~$^\circ$C, sem aumento da condutividade do permeado em três horas~\cite{Singh2011DCMD}.
 
-Demonstrou-se a viabilidade do uso da destilação por membrana para o tratamento de água de produção através do uso de um módulo de contato direto para o tratamento de uma solução mimetizada que contém 0,045 ~$gL^{-1}$ de fenol, 0,045~$gL^{-1}$ de cresol, 0,01~$gL^{-1}$ de ácido naftênico e 3~$gL^{-1}$ de NaCl, apresentou um fluxo de permeado de 195~$Lm^{-2}h^{-1}$, com a temperatura de alimentação entre 100 e 128~$^\circ$C, sem aumento da condutividade no lado frio durante três horas de operação~\cite{Singh2011DCMD}.
+Com água de produção real pré-tratada por microfiltração e adsorção em carvão ativado, a DCMD alcançou rejeição superior a 99~\% em sete horas de operação~\cite{Macedonio2014_MD_ProducedWater}. Em DCMD com água de produção de gás não convencional de até 300~$gL^{-1}$ de TDS, membranas comerciais de PP e PTFE apresentaram os maiores fluxos e excelente rejeição de íons, inclusive de material radioativo de ocorrência natural~\cite{Lokare2017PW}.
 
-Em outro estudo, observou-se rejeição superior a 99~\% durante sete horas de operação ao tratar água de produção pré tratada com microfiltração e adsorção em carvão ativado~\cite{Macedonio2014_MD_ProducedWater}. Esses resultados demonstram a capacidade de produzir permeado com elevada rejeição a partir da aplicação de módulos DCMD~\cite{Singh2011DCMD, Macedonio2014_MD_ProducedWater}.
+No mesmo estudo, depósitos inorgânicos ricos em ferro formaram-se de modo irregular sobre a membrana, mas tiveram efeito desprezível sobre o desempenho ao longo do ensaio~\cite{Lokare2017PW}. Esses resultados mostram que a DCMD pode produzir permeado de alta qualidade a partir da água de produção. A curta duração da maior parte dos ensaios, porém, impede avaliar fenômenos que se desenvolvem progressivamente, como a adsorção de orgânicos, a incrustação e o molhamento~\cite{Singh2011DCMD,Macedonio2014_MD_ProducedWater}.
 
-Entretanto, a curta duração desses experimentos limita a avaliação de fenômenos que se desenvolvem progressivamente durante a operação. Em ensaios mais prolongados com água de produção real, foram observados redução do fluxo, adsorção de compostos orgânicos, formação de incrustações e molhamento da membrana~\cite{Thakur2020SGMD, Hsieh2021Pretreatments, Nawaz2021FO_MD, Pawar2022AGMD}.
+Ensaios mais longos com água de produção real revelam essa evolução. Em SGMD com água de produção da Bacia Permiana com 123~$gL^{-1}$, uma membrana de PTFE com poro médio de 0,18~$\mu m$ e porosidade de 80~\% teve o fluxo reduzido continuamente de 6,4 para 4,85~$Lm^{-2}h^{-1}$ em 125~h a 60~$^\circ$C~\cite{Thakur2020SGMD}. Esse comportamento mostra que a estabilidade observada em ensaios curtos não se mantém necessariamente em operações longas.
 
-Em módulos de destilação por membrana com gás de varredura (SGMD)\abbrev{SGMD}{Sweeping gas membrane distillation}, por exemplo, uma membrana de politetrafluoretileno (PTFE)\abbrev{PTFE}{Polytetrafluoroethylene} com diâmetro
-médio de poro de 0,18~µm, porosidade de 80~\%, espessura de 30~$\mu m$ e LEP de 130~$kPa$ apresentou redução contínua do fluxo de aproximadamente 6,4 para 4,85~$Lm^{-2}h^{-1}$ durante 125 horas de operação com água de produção proveniente da Bacia Permiana~\cite{Thakur2020SGMD}. Esse comportamento evidencia que a estabilidade observada em experimentos de curta duração não necessariamente acontece em períodos de longa duração.
+A composição da alimentação explica boa parte dessa perda de estabilidade. Em VMD com membrana de PTFE de 0,2~$\mu m$, a água de produção retirada sem tratamento da cabeça de um poço de óleo de xisto, com cerca de 1~\% de óleo carreado, molhou a membrana assim que a circulação começou. O molhamento foi atribuído ao \textit{fouling} pela matéria orgânica em suspensão~\cite{Hsieh2021Pretreatments}.
 
-A complexidade da alimentação exerce papel importante nessa perda de estabilidade. O tratamento de água de produção real coletada diretamente da cabeça de um poço de fraturamento hidráulico através de uma membrana de PTFE em um módulo VMD apresentou molhamento quase que imediato, o qual foi associado à concentração de hidrocarbonetos~\cite{Hsieh2021Pretreatments}.
+Com a água de produção já tratada em uma instalação de tratamento do campo, isto é, após a remoção da maior parte do óleo e dos sólidos, o fluxo caiu rapidamente nas primeiras três horas e depois permaneceu quase constante~\cite{Hsieh2021Pretreatments}. Com pré-tratamento adicional, a mesma água, com 120 a 160~$gL^{-1}$ de TDS, foi concentrada até 290~$gL^{-1}$, com recuperação superior a 50~\%. Sulfatos e carbonatos foram os principais incrustantes encontrados na membrana~\cite{Hsieh2021Pretreatments}.
 
-Mesmo após o tratamento empregado na plataforma , observou-se forte redução do fluxo nas primeiras três horas de operação, a qual foi atribuida à adsorção de compostos orgânicos sobre a superfície da membrana~\cite{Hsieh2021Pretreatments}.
+A influência da composição sobre o tipo de incrustação também foi estudada em um sistema híbrido de osmose direta e DCMD alimentado com correntes sintéticas que reproduzem efluentes de diferentes pontos de um campo de petróleo, como o dessalgador, o separador água-óleo e a osmose inversa. A corrente do separador, com 97~$gL^{-1}$, serviu de solução de arraste na osmose direta e de alimentação na DCMD~\cite{Nawaz2021FO_MD}.
 
-A influência da composição da água de produção também foi observada em sistemas híbridos de osmose direta e DCMD. Alimentações provenientes de diferentes etapas do processamento do petróleo e do tratamento de água apresentaram comportamentos distintos em função das concentrações de sais, metais, óleo e graxa~\cite{Nawaz2021FO_MD}.
+Os mecanismos de perda de desempenho foram diferentes em cada membrana do sistema. Na osmose direta, formou-se uma camada de silicato de cálcio sobre o suporte da membrana. Na DCMD, sulfato de cálcio e ácido húmico formaram uma camada que reduziu o fluxo em 6~\%, e o óleo emulsionado obstruiu parte dos poros, com queda adicional de 2~\%. O ácido etilenodiaminotetra-acético (EDTA)\abbrev{EDTA}{Ethylenediaminetetraacetic Acid} complexou parte do cálcio e recuperou integralmente o fluxo inicial da DCMD~\cite{Nawaz2021FO_MD}.
 
-A água proveniente do separador trifásico, cuja concentração de óleo e graxa era entre quatro e seis vezes superior à das demais alimentações, apresentou menor fluxo de permeado. Além disso, a formação de silicato de cálcio provocou bloqueio dos poros, enquanto a utilização de ácido etilenodiamino tetra-acético (EDTA)\abbrev{EDTA}{Ethylenediaminetetraacetic Acid} permitiu combater a incrustação e recuperar o fluxo inicial~\cite{Nawaz2021FO_MD}.
+Esses estudos indicam que orgânicos e espécies inorgânicas reduzem o desempenho por mecanismos distintos. Óleo e orgânicos favorecem a adsorção na superfície e a redução do fluxo, enquanto espécies inorgânicas precipitam e formam depósitos. Ambos podem favorecer o molhamento: em salmouras saturadas de NaCl, concentrações de óleo acima de 100~$mgL^{-1}$ levaram à penetração de óleo nos poros de membranas de PP~\cite{Hsieh2021Pretreatments,Nawaz2021FO_MD,Gryta2023}.
 
-Deste modo, compostos orgânicos e espécies inorgânicas podem contribuir para a perda de desempenho por mecanismos distintos. Concentrações elevadas de óleo e compostos orgânicos favorecem adsorção superficial e redução do fluxo, enquanto espécies inorgânicas podem precipitar e formar depósitos sobre a membrana. Esses fenômenos podem ainda contribuir para o molhamento dos poros e consequente perda da qualidade do permeado~\cite{Hsieh2021Pretreatments, Nawaz2021FO_MD}.
+Os compostos orgânicos voláteis (VOCs)\abbrev{VOCs}{Volatile Organic Compounds} afetam sobretudo a qualidade do permeado. Em VMD, 2-butoxietanol, ácido acético e isopropanol aumentaram o fluxo, e todos os voláteis testados, exceto o etilenoglicol, passaram para o permeado em concentração elevada~\cite{Yao2018}. Em DCMD com água de produção da Bacia Permiana, a condutividade do permeado aumentou com a recuperação, e a remoção parcial dos orgânicos por biodegradação, oxidação química ou carvão ativado não evitou essa piora. Nenhum dos orgânicos encontrados no permeado contribuiu para a condutividade~\cite{Pawar2022}.
 
-A presença de compostos orgânicos voláteis (VOCs)\abbrev{VOCs}{Volatile Organic Compounds} na água a ser tratada reduz a qualidade do permeado produzido, uma vez que podem atravesar a membrana via adsorção-desorção ou como vapor~\cite{Yao2018}.
+Esses mecanismos evidenciam a importância do pré-tratamento. Com água de produção real, a ultrafiltração e a coagulação foram as mais eficazes contra \textit{fouling} e \textit{scaling}, e a oxidação reduziu o ferro a menos de 5~ppm~\cite{Hsieh2021Pretreatments}. O abrandamento por precipitação reduziu partículas, orgânicos e incrustantes, e a filtração em casca de nozes removeu ao menos 95~\% dos BTEX, impedindo sua passagem para o permeado~\cite{Zhang2019PSWSF}.
 
-A ocorrência desses mecanismos evidencia a importância do pré-tratamento da água de produção. Processos de filtração, coagulação, flotação, oxidação, ultrafiltração e tratamentos químicos têm sido avaliados para reduzir a concentração de contaminantes antes da MD, onde observa-se redução de turbidez, sólidos suspensos totais e ferro com a utilização de ultrafiltração~\cite{Hsieh2021Pretreatments, Nawaz2021FO_MD}. Assim a seleção do pré-tratamento deve considerar a atuação dos contaminantes sobre os modos de falha do processo.
+Em escala piloto, a eletrocoagulação seguida de microfiltração tratou 3.600~$Ld^{-1}$ de água de produção real e reduziu o carbono orgânico total em 40~\%, de 310 para 197~$mgL^{-1}$, antes da destilação por membranas~\cite{Regmi2023ProducedWater}. Membranas modificadas também foram avaliadas: uma membrana de PVDF com nanotubos de carbono e fluorossilano recuperou 48,2~\% de um efluente real de gás de xisto, com retenção de 99~\% de sal após três ciclos~\cite{Wang2023ShaleGas}.
 
-A influência do pré-tratamento também foi demonstrada em experimentos realizados em escala piloto com AGMD. Em uma primeira condição operacional, a concentração progressiva da água de produção provocou redução gradual do fluxo e, após aproximadamente 27 horas, aumento abrupto da condutividade acompanhado por redução acentuada do fluxo.~\cite{Pawar2022AGMD}.
+O efeito do pré-tratamento foi demonstrado em um piloto de AGMD com água de produção da Bacia Permiana. Com apenas filtração em filtro de bolsa de 5~$\mu m$ e cartucho de 0,45~$\mu m$, a concentração progressiva reduziu o fluxo e, após cerca de 27~h, a pressão do lado da alimentação subiu e a condutividade do permeado aumentou abruptamente, o que indica incrustação severa acompanhada de molhamento~\cite{Pawar2022AGMD}.
 
-O aumento simultâneo da queda de pressão no lado quente indicou a formação de depósitos sobre a superfície da membrana. A precipitação observada foi predominantemente de NaCl a partir de aproximadamente 60~\% de recuperação, além de menores contribuições de sulfato de estrôncio e hidróxido de ferro~\cite{Pawar2022AGMD}.
+A modelagem do equilíbrio químico, considerando um fator de polarização de concentração de 1,4, mostrou precipitação acentuada de NaCl a partir de cerca de 60~\% de recuperação, com contribuições menores de sulfato de estrôncio e hidróxido de ferro, o que foi confirmado por microscopia e EDS dos sólidos~\cite{Pawar2022AGMD}. A associação entre incrustação, queda de fluxo e posterior aumento da condutividade foi observada também em outros estudos com água de produção~\cite{Pawar2022,Regmi2023ProducedWater,Gryta2023}.
 
-A associação entre formação de depósitos, redução do fluxo e posterior aumento da condutividade também foi observada em outros experimentos com água de produção, o que indica que a incrustação pode contribuir para aumentar a suscetibilidade da membrana ao molhamento~\cite{Pawar2022, Regmi2023ProducedWater, Gryta2023}.
+Quando a filtração foi complementada por ajuste do pH acima de 8 com NaOH, aeração e adição de cloreto de bário para precipitar o sulfato, o piloto operou de forma estável por cinco dias, concentrando a água de produção de 127 para 255~$gL^{-1}$, com recuperação próxima de 50~\% e rejeição de sais superior a 99,7~\%~\cite{Pawar2022AGMD}. A salinidade elevada, isoladamente, não determinou a perda de estabilidade, e sim a presença das espécies incrustantes.
 
-A utilização de pré-filtração de 5~$\mu m$, filtração em cartucho de 0,45~$\mu m$ e tratamento químico com aeração, cloreto de bário di-hidratado e hidróxido de sódio permitiu concentrar uma alimentação de água de produção com salinidade inicial de 127~$gL^{-1}$ até aproximadamente 255~$gL^{-1}$~\cite{Pawar2022AGMD}.
+Além do molhamento, a interpretação da condutividade do permeado deve considerar as espécies voláteis da água de produção. Nos ensaios com água da Bacia Permiana, o aumento da condutividade foi atribuído à passagem de amônia na forma de vapor, que é protonada no lado do permeado, e o pH do permeado chegou a cerca de 9,5~\cite{Pawar2022,Pawar2022AGMD}. Por isso, a condutividade do permeado nem sempre é um indicador confiável de molhamento e deve ser interpretada junto com o fluxo e a composição do permeado~\cite{Pawar2022}.
 
-Após atingir essa concentração, o módulo AGMD operou durante 120 horas com fluxo aproximadamente constante e redução da condutividade do permeado, de modo a identificar que os pré tratamentos aplicados foram suficientes para garantir uma operação estável e com boa qualidade do permeado~\cite{Pawar2022AGMD}.
-
-A comparação entre as diferentes condições demonstra que a elevada salinidade, isoladamente, não determina a perda de estabilidade do processo, uma vez que a remoção ou transformação das espécies responsáveis pela incrustação pode permitir a operação estável mesmo em concentrações elevadas~\cite{Pawar2022AGMD}. 
-
-Além do molhamento, a interpretação da condutividade do permeado deve considerar a presença de espécies voláteis na água de produção. O transporte de espécies voláteis, como as à base de amônio, promovem o aumento da condutividade e do pH do permeado, de modo que a alteração destas características não deve ser interpretada isoladamente como evidência de molhamento~\cite{Pawar2022, Pawar2022AGMD}.
-
-Em conjunto, os estudos demonstram uma diferença importante entre experimentos de curta e longa duração. Ensaios de poucas horas apresentaram elevada rejeição e estabilidade aparente~\cite{Singh2011DCMD,
-Macedonio2014_MD_ProducedWater}, enquanto experimentos prolongados com água de produção real evidenciaram redução progressiva do fluxo, adsorção de compostos orgânicos, incrustação, alteração da molhabilidade e molhamento~\cite{Thakur2020SGMD, Hsieh2021Pretreatments,
-Nawaz2021FO_MD, Pawar2022AGMD}.
-
-De maneira geral, a estabilidade da destilação por membranas aplicada à água de produção resulta da interação entre a composição da alimentação, as propriedades da membrana e as condições de operação. Compostos orgânicos e óleo podem favorecer adsorção superficial e molhamento~\cite{Hsieh2021Pretreatments, Nawaz2021FO_MD}, enquanto espécies inorgânicas podem precipitar e formar depósitos sobre a membrana~\cite{Nawaz2021FO_MD,Pawar2022AGMD}. 
-
-Paralelamente, compostos voláteis podem atravessar a membrana e alterar a condutividade do permeado sem necessariamente representar perda de sua barreira hidrofóbica~\cite{Pawar2022, Pawar2022AGMD}. A avaliação conjunta do fluxo de permeado, condutividade e alterações das propriedades da membrana torna-se, portanto, fundamental para distinguir os diferentes mecanismos responsáveis pela perda de desempenho durante operações prolongadas.
-
-Deste modo, experimentos de longa duração com água de produção real são particularmente relevantes para avaliar o impacto das propriedades da membrana na estabilidade e desempenho do processo.
+Em conjunto, os ensaios de poucas horas apresentaram rejeição elevada e estabilidade aparente~\cite{Singh2011DCMD,Macedonio2014_MD_ProducedWater}, enquanto os ensaios prolongados com água de produção real mostraram queda progressiva de fluxo, adsorção de orgânicos, incrustação, alteração da molhabilidade e molhamento~\cite{Thakur2020SGMD,Hsieh2021Pretreatments,Nawaz2021FO_MD,Pawar2022AGMD}. Distinguir esses mecanismos exige avaliar em conjunto o fluxo, a condutividade e as propriedades da membrana antes e depois da operação.
 
 \section{Lacunas na literatura}
 
-A revisão bibliográfica evidencia que a destilação por membranas apresenta potencial para o tratamento de água de produção, de modo a proporcionar elevada rejeição de sais mesmo em alimentações com alta salinidade~\cite{Macedonio2014_MD_ProducedWater,Pawar2022AGMD}.
+Para mapear o estado da arte do tratamento de água de produção por destilação por membranas, realizou-se em 19/01/2026 uma busca na base Scopus com a expressão \textit{Membrane AND Distillation AND "Produced Water"}. Aplicaram-se os filtros de período de publicação de 2015 a 2025, idioma inglês, áreas de engenharia e engenharia química, palavras-chave \textit{Distillation} e \textit{Produced water} e acesso aberto, o que resultou em 537 artigos.
 
-Para observar o estado da arte sobre tratamento de água de produção via destilação por membranas, realizou-se o levantamento de artigos através da plataforma \emph{Scopus}, no dia 19/01/2026, através da seguinte \textit{string} de busca: "Membrane AND Distillation AND Produced Water. Também foram aplicados os seguintes filtros: período de publicação (2015 a 2025), idioma inglês, sub áreas engenharia e engenharia química, palavras chaves "Distillation" e "Produced water" e com acesso livre.
+Os artigos foram triados pelo título e pelo resumo, e foram considerados pertinentes os que tratam dos fundamentos e configurações da destilação por membranas, do tratamento de água de produção e dos modos de falha do processo. A revisão foi complementada com trabalhos sobre temas fora da expressão de busca, como a composição e o tratamento convencional da água de produção, as técnicas de caracterização de membranas e a compatibilidade química entre materiais.
 
-Como resultado da pesquisa, foram obtidos 537 artigos, os quais foram avaliados com base em seus respectivos títulos e resumos, onde considerou-se pertinentes aqueles que abordam os fundamentos e configurações da destilação por membrana, o tratamento de água de produção e os modos de falha do processo.% de modo a reduzir para 100 artigos.
+A revisão mostra que a destilação por membranas pode produzir permeado com elevada rejeição de sais mesmo a partir de alimentações muito salinas, como a água de produção~\cite{Lokare2017PW,Pawar2022AGMD,Hsieh2021Pretreatments}. Também mostra que a estabilidade do processo depende da interação entre a alimentação, as propriedades da membrana e as condições de operação, e que o molhamento, o \textit{fouling} e o \textit{scaling} são os principais obstáculos em operações prolongadas~\cite{Nawaz2021FO_MD,Hsieh2021Pretreatments,Pawar2022AGMD}.
 
-Além dos artigos selecionados, também foram incorporados artigos sobre temas que não foram incluidos na \textit{string} de busca principal, de modo a complementar a revisão em aspectos gerais sobre o tratamento da água de produção, técnicas de caracterização e interação química entre materiais.
+A primeira lacuna é a duração dos ensaios. A maior parte dos estudos com água de produção dura de poucas horas a alguns dias~\cite{Singh2011DCMD,Macedonio2014_MD_ProducedWater,Thakur2020SGMD,Pawar2022AGMD}, enquanto a deposição progressiva, a alteração da superfície e o avanço da frente de molhamento podem se manifestar apenas após centenas de horas~\cite{Abdelrazeq2022DCMD,Joshi2025WettingFront,Gryta2020SalineOily}. Resultados de curta duração, portanto, não representam necessariamente o comportamento das membranas em operação contínua.
 
-Entretanto, os estudos analisados demonstram que a estabilidade do processo depende da interação entre as características da alimentação, as propriedades das membranas e as condições operacionais. Nesse contexto, a ocorrência de \textit{wetting}, \textit{fouling} e \textit{scaling} representa um dos principais desafios para a aplicação da tecnologia em operações prolongadas~\cite{Hsieh2021Pretreatments,Nawaz2021FO_MD,Pawar2022AGMD}.
+A segunda lacuna é a composição das alimentações. Soluções salinas simples e águas mimetizadas permitem isolar o efeito de contaminantes específicos, mas não reproduzem a diversidade de orgânicos, sais, aditivos e sólidos da água de produção real~\cite{w15234088,Rajbongshi2024ProducedWaterReview,Singh2011DCMD}. Compostos modelo e efluentes reais formam camadas de incrustação distintas~\cite{Habib2024MembraneDistillation}, e aditivos em baixa concentração podem causar molhamento~\cite{Adham2023}, o que dificulta a extrapolação dos resultados obtidos com águas mimetizadas.
 
-Embora diferentes estudos tenham demonstrado resultados satisfatórios em experimentos de curta duração~\cite{Singh2011DCMD,Macedonio2014_MD_ProducedWater}, é necessário a realização de experimentos de longa duração, uma vez que a exposição contínua aos contaminantes pode favorecer a formação progressiva de depósitos, alterações nas propriedades superficiais e molhamento dos poros, de modo que resultados obtidos em intervalos reduzidos não necessariamente representam o comportamento das membranas em operações de longa duração~\cite{Thakur2020SGMD,Hsieh2021Pretreatments,Abdelrazeq2022DCMD}.
+A terceira lacuna é a relação entre as propriedades das membranas e sua resistência aos mecanismos de falha. A influência da morfologia e da superfície sobre o desempenho é bem estabelecida com soluções de NaCl~\cite{Su2017,Woo2021ElectrospunMD,Suga2021VMD}, mas poucos estudos comparam membranas comerciais de diferentes materiais nas mesmas condições e com a mesma água de produção real, sobretudo em AGMD, configuração em que o permeado não entra em contato com a membrana~\cite{Lokare2017PW,Pawar2022AGMD}.
 
-Outra limitação está relacionada à composição das soluções empregadas nos experimentos. Embora soluções salinas simples e águas mimetizadas permitam avaliar a influência de contaminantes específicos, elas não reproduzem integralmente a diversidade de espécies orgânicas e inorgânicas presentes na água de produção real~\cite{Rajbongshi2024ProducedWaterReview,w15234088,Singh2011DCMD}. 
+Além disso, a condutividade do permeado, indicador mais usado para detectar o molhamento, pode aumentar pela passagem de amônia e de outros voláteis sem que a membrana tenha molhado~\cite{Pawar2022}, e pode também permanecer estável enquanto a frente de molhamento avança~\cite{Joshi2025WettingFront}. A avaliação conjunta das propriedades iniciais das membranas, dos indicadores operacionais e das alterações observadas após os ensaios é, portanto, necessária para identificar os mecanismos de perda de desempenho~\cite{Yao2020WettabilityMD,Hsieh2021Pretreatments,Abdelrazeq2022DCMD}.
 
-A interação entre os contaminantes presentes na água de produção real pode modificar os mecanismos de deposição e molhamento, o que dificulta a extrapolação dos resultados obtidos com água mimetizada~\cite{Abdelrazeq2022DCMD,Hsieh2021Pretreatments,Nawaz2021FO_MD}.
-
-Adicionalmente, apesar da influência das propriedades morfológicas e superficiais das membranas sobre o desempenho da destilação por membranas ser amplamente reconhecida~\cite{Su2017,Woo2021ElectrospunMD,Suga2021VMD}, permanece relevante investigar como essas características se relacionam com a resistência aos mecanismos de deterioração durante a exposição prolongada à água de produção. 
-
-A avaliação conjunta das propriedades iniciais das membranas, dos indicadores operacionais e das alterações observadas após os experimentos pode contribuir para compreender os mecanismos responsáveis pela perda de desempenho~\cite{Yao2020WettabilityMD,Abdelrazeq2022DCMD,Hsieh2021Pretreatments}.
-
-Diante dessas questões, torna-se pertinente a realização de estudos experimentais de longa duração com diferentes membranas comerciais, com o emprego de água de produção real e mimetizada, de modo a investigar a evolução do desempenho e da estabilidade operacional. A correlação entre características morfológicas e superficiais, qualidade do permeado e alterações observadas após a operação pode contribuir para identificar propriedades associadas à maior resistência ao molhamento e à formação de depósitos.
-
-
-
+Diante dessas lacunas, torna-se pertinente realizar ensaios experimentais de longa duração com diferentes membranas comerciais em AGMD, com água de produção real e mimetizada, para acompanhar a evolução do desempenho e da estabilidade operacional. A correlação entre as características morfológicas e superficiais das membranas, a qualidade do permeado e as alterações observadas após a operação pode identificar as propriedades associadas à maior resistência ao molhamento e à formação de depósitos.

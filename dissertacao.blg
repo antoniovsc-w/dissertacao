@@ -9,10 +9,15 @@ Reallocating 'name_of_file' (item size: 1) to 12 items.
 The style file: coppe-unsrt.bst
 Reallocating 'name_of_file' (item size: 1) to 24 items.
 Database file #1: Bibliography/references.bib
-You're missing a field name---line 2089 of file Bibliography/references.bib
+You're missing a field name---line 1985 of file Bibliography/references.bib
  :   year      = {2006},            
  :                                  % Se a sua edição for outra, ajuste ano/editora
 I'm skipping whatever remains of this entry
+Warning--I didn't find a database entry for "w15162980"
+Warning--I didn't find a database entry for "Ahmadun2009PWTechnologies"
+Warning--I didn't find a database entry for "Amakiri2022ProducedWaterReview"
+Warning--I didn't find a database entry for "Yan2021"
+Warning--I didn't find a database entry for "JUMO"
 Warning--empty address in Liang2018ProducedWater
 `address' is a missing field, not a string, for entry Devold2013
 while executing---line 1327 of file coppe-unsrt.bst
@@ -20,45 +25,45 @@ Warning--can't use both volume and number fields in Hoek2021
 `address' is a missing field, not a string, for entry Hoek2021
 while executing---line 1327 of file coppe-unsrt.bst
 Warning--empty publisher in Hoek2021
-You've used 98 entries,
+You've used 113 entries,
             2630 wiz_defined-function locations,
-            1339 strings with 31451 characters,
-and the built_in function-call counts, 43851 in all, are:
-= -- 3781
-> -- 2062
-< -- 77
-+ -- 877
-- -- 676
-* -- 4435
-:= -- 6880
-add.period$ -- 506
-call.type$ -- 98
-change.case$ -- 103
-chr.to.int$ -- 93
-cite$ -- 101
-duplicate$ -- 2348
-empty$ -- 4009
-format.name$ -- 800
-if$ -- 9162
-int.to.chr$ -- 6
-int.to.str$ -- 99
-missing$ -- 94
-newline$ -- 621
-num.names$ -- 296
-pop$ -- 650
+            1482 strings with 36116 characters,
+and the built_in function-call counts, 50668 in all, are:
+= -- 4352
+> -- 2364
+< -- 80
++ -- 1003
+- -- 775
+* -- 5191
+:= -- 7956
+add.period$ -- 567
+call.type$ -- 113
+change.case$ -- 118
+chr.to.int$ -- 111
+cite$ -- 116
+duplicate$ -- 2671
+empty$ -- 4691
+format.name$ -- 920
+if$ -- 10548
+int.to.chr$ -- 3
+int.to.str$ -- 114
+missing$ -- 110
+newline$ -- 698
+num.names$ -- 341
+pop$ -- 731
 preamble$ -- 1
-purify$ -- 98
+purify$ -- 113
 quote$ -- 0
-skip$ -- 1066
+skip$ -- 1169
 stack$ -- 0
-substring$ -- 1583
-swap$ -- 729
-text.length$ -- 43
+substring$ -- 2042
+swap$ -- 794
+text.length$ -- 41
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 665
+type$ -- 767
 warning$ -- 3
-while$ -- 297
+while$ -- 354
 width$ -- 0
-write$ -- 1592
+write$ -- 1811
 (There were 3 error messages)

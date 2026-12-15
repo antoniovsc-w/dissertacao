@@ -2,32 +2,29 @@
 
 \section{Aparato experimental}
 
-A bancada experimental consiste em uma unidade laboratorial de dessalinização, comercializada pela Aquastil \cite{Aquastill2025}, adaptada para operar com o módulo fabicado no laboratório de nano e microfluidica e microssistemas (LabMEMS). A unidade é composta por três reservatórios: um destinado à água de produção (lado quente), outro à água para refrigeração (lado frio) e um terceiro para o permeado. 
+A bancada experimental consiste em uma unidade laboratorial de dessalinização por destilação por membranas com espaçamento de ar, comercializada pela Aquastill~\cite{Aquastill2025}, adaptada para operar com o módulo fabricado no Laboratório de Nano e Microfluídica e Microssistemas (LabMEMS). A unidade é composta por três reservatórios, um destinado à água de produção (lado quente), outro à água de refrigeração (lado frio) e um terceiro ao permeado.
 
-Os principais componentes do módulo AGMD incluem duas placas externas fabricadas em acrílico, uma folha de alumínio, um espaçador e a membrana a ser testada, a figura \ref{fig:bancada} apresenta uma vista expodida desses elementos com sua disposição em função do conjunto, enquanto a figura \ref{fig:modulomontado} apresenta o módulo devidamente montado. 
+Os principais componentes do módulo AGMD são duas placas externas de acrílico, uma folha de alumínio, que atua como placa de condensação, um espaçador e a membrana a ser testada. A Figura~\ref{fig:bancada} apresenta uma vista explodida desses elementos e sua disposição no conjunto. O canal de alimentação possui coletores na entrada e na saída, que distribuem o escoamento ao longo da seção transversal, e tem [INSERIR DIMENSÕES], com área efetiva de membrana de [INSERIR]~$m^2$ e espaçamento de ar de [INSERIR]~$mm$.
 
-O canal possui coletores na entra e na saída para distribuir o fluxo ao longo da seção transversal, possui [INSERIR DIMENSÕES]. O espaçador é posicionado no interior do canal, com o intuito de intensificar a turbulência do escoamento, de modo a mitigar efeitos de polarização de concentração e temperatura.
+O espaçador é posicionado no interior do canal de alimentação para intensificar a turbulência do escoamento e, assim, reduzir os efeitos de polarização de temperatura e de concentração. O aquecimento da água de produção é realizado por uma resistência de 2~kW instalada no interior do reservatório, acionada por um controlador liga-desliga MT-516E da Full Gauge Controls. O resfriamento da água de refrigeração é promovido por um sistema de aquecimento, ventilação e ar-condicionado (HVAC)\abbrev{HVAC}{Heating, ventilation and air conditioning}.
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=\textwidth, height=6cm, keepaspectratio]{modulomontado.jpeg}
-    \caption{Módulo montado em bancada.}
-    \label{fig:modulomontado}
-\end{figure}
-
-O aquecimento da água de produção é realizado por um sistema on/off, controlado pelo equipamento MT-516E da Full Gauge Controls, em conjunto com uma resistência de 2~kW instalada no interior do reservatório. Já o resfriamento da água de refrigeração é promovido por um sistema de aquecimento, ventilação e ar-condicionado (HVAC)\abbrev{HVAC}{Heating, ventilation and air contitioning}. A figura \ref{fig:bancada} apresenta a bancada vista de frente e os principais componentes do módulo AGMD.
-
+%\begin{figure}[H]
+%    \centering
+%    \includegraphics[width=\textwidth, height=6cm, keepaspectratio]{modulomontado.jpeg}
+%    \caption{Módulo montado em bancada.}
+%    \label{fig:modulomontado}
+%\end{figure}
 
 \begin{figure}
     \centering
     \includegraphics[width=\textwidth, height=12cm, keepaspectratio]{bancadaevistaexplodida.png}
-    \caption{Bancada utilizada para a realização dos experimentos.}
+    \caption{Bancada utilizada para a realização dos experimentos e vista explodida do módulo AGMD.}
     \label{fig:bancada}
 \end{figure}
 
-A bancada também é composta por três bombas, uma associada a cada reservatório, responsáveis por fornecer a alimentação do módulo AGMD, além de retornar o permeado produzido de volta ao reservatório de água de produção. 
+A bancada possui três bombas, uma associada a cada reservatório. As bombas dos reservatórios quente e frio alimentam o módulo, e a bomba do reservatório de permeado o esvazia periodicamente e retorna o permeado ao reservatório de água de produção. Esse retorno mantém a concentração da alimentação aproximadamente constante ao longo do ensaio, de modo que o fluxo e a qualidade do permeado não são afetados pela concentração progressiva da água de produção.
 
-Utilizou-se sensores de temperatura e pressão nas entradas e saídas do módulo, bem como sensores de vazão após as bombas dos reservatórios quente e frio. Há também uma célula de condutividade posicionada na linha de entrada do tanque de permeado. A tabela \ref{tab:sensores} apresenta as caracteristicas dos sensores utilizados e a figura \ref{fig:diagramabancada} o diagrama da bancada.
+Foram instalados sensores de temperatura e de pressão nas entradas e saídas do módulo e sensores de vazão após as bombas dos circuitos quente e frio. Uma célula de condutividade, posicionada na linha de entrada do reservatório de permeado, mede continuamente a condutividade do permeado, e um transmissor de pressão no fundo desse reservatório registra o nível de permeado acumulado. A Tabela~\ref{tab:sensores} apresenta as características dos sensores, e a Figura~\ref{fig:diagramabancada} apresenta o diagrama da bancada.
 
 \begin{table}[H]
 \centering
@@ -37,11 +34,13 @@ Utilizou-se sensores de temperatura e pressão nas entradas e saídas do módulo
 \begin{tabular}{lllll}
 \hline
 \textbf{Sensor} & \textbf{Variável} & \textbf{Fabricante} & \textbf{Intervalo} & \textbf{Incerteza} \\ \hline
-PT100 & Temperatura & Omega \cite{Omega} & 0--100~$^\circ$C & $\pm0.5~^\circ$C \\
-Condutivímetro & Condutividade & Digimed \cite{Digimed} & 0--500~$mScm^{-1}$ & $\pm1\%$ da leitura \\
-Transmissor de pressão & Pressão & Burkert \cite{Burkert1} & 0--10~bar & $\pm0,5\%$ FS \\
-Medidor de vazão & Vazão & Burkert \cite{Burkert2} & 0,1--10~$Lmin^{-1}$ & $\pm1,5\%$ da leitura \\
+PT100 & Temperatura & Omega \cite{Omega} & 0--100~$^\circ$C & $\pm0,5~^\circ$C \\
+Condutivímetro & Condutividade & Digimed \cite{Digimed} & 0--500~$mScm^{-1}$ & $\pm1~\%$ da leitura \\
+Transmissor de pressão & Pressão do canal quente & Burkert \cite{Burkert1} & 0--10~bar & $\pm0,5~\%$ FE \\
+Transmissor de pressão & Nível do reservatório de permeado & JUMO \cite{JUMO} & 0--1~bar & $\pm0,5~\%$ FE \\
+Medidor de vazão & Vazão & Burkert \cite{Burkert2} & 0,1--10~$Lmin^{-1}$ & $\pm1,5~\%$ da leitura \\
 \hline
+\multicolumn{5}{l}{\footnotesize FE: fundo de escala.}
 \end{tabular}%
 }
 \end{table}
@@ -49,159 +48,171 @@ Medidor de vazão & Vazão & Burkert \cite{Burkert2} & 0,1--10~$Lmin^{-1}$ & $\p
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth, height=9cm, keepaspectratio]{diagramabancada.png}
-    \caption{Diagrama da bancada experimental de destilação por membranas com gap de ar (AGMD), a qual contém os tanques de alimentação, resfriamento e permeado, módulo de membrana, sistema HVAC, bombas de circulação e instrumentos de monitoramento de pressão, temperatura e condutividade.}
+    \caption{Diagrama da bancada experimental de destilação por membranas com espaçamento de ar (AGMD), com os reservatórios de alimentação, resfriamento e permeado, o módulo de membrana, o sistema HVAC, as bombas de circulação e os instrumentos de medição de pressão, temperatura, vazão e condutividade.}
     \label{fig:diagramabancada}
 \end{figure}
 
-
+Os sinais dos sensores são lidos por um computador de placa única Raspberry Pi, por comunicação Modbus e serial, e armazenados em um banco de dados local a cada 2,1~s, aproximadamente, com registro do horário de cada leitura. O mesmo sistema executa o controle da bancada e o esvaziamento automático do reservatório de permeado. Os dados são exportados do banco ao final de cada ensaio e tratados conforme descrito na Seção~\ref{sec:tratamento_dados}.
 
 \section{Membranas avaliadas}
 
-As membranas avaliadas foram adquiridas do fabricante Tish Scientific~\cite{TischScientific} e são produzidas com diferentes materiais e configurações de suportes, nomeadas neste trabalho como M1 a M5. 
+Foram avaliadas membranas hidrofóbicas comerciais de diferentes materiais e configurações de suporte, nomeadas neste trabalho de M1 a M8, conforme a numeração adotada em trabalho anterior do grupo com o mesmo aparato~\cite{DePaoliMendes2026}. As membranas M1, M2 e M3 foram fornecidas pela Aquastill~\cite{Aquastill2025}, e as membranas M5, M7 e M8 foram adquiridas da Tisch Scientific~\cite{TischScientific}.
 
-As membranas M1 e M2 são fabricadas com politetrafluoretileno expandido (ePTFE), com suporte de Polipropileno (PP) em rede e entrelaçado, respectivamente. A membranas M3 é fabricada em Polietileno (PE) e a membrana M5 é fabricada em politetrafluoretileno (PTFE) com suporte em PP.
-
-%As membranas M3 e M4 são fabricadas em Polietileno (PE) e Éster misto de celulose (MCE), ambas sem suporte.Por fim, as membranas M7 e M8 são fabicadas em PTFE com suporte de PP. 
+As membranas M1 e M2 são de politetrafluoretileno expandido (ePTFE), com suporte de polipropileno (PP) em rede e entrelaçado, respectivamente. A membrana M3 é de polietileno (PE), sem suporte, e a M5 é de politetrafluoretileno (PTFE) com suporte de PE. As membranas M7 e M8 são de PTFE com suporte de PP e diferem no tamanho nominal de poro. As membranas M4, de éster misto de celulose, e M6, de PP sem suporte, foram descartadas por não operarem no regime de destilação por membranas~\cite{DePaoliMendes2026}.
 
 \begin{table}[H]
 \centering
-\caption{Características das membranas utilizadas nos experimentos.}
+\caption{Características das membranas utilizadas nos experimentos, segundo os fabricantes~\cite{Aquastill2025,TischScientific,DePaoliMendes2026}.}
 \label{tab:membranas}
-
-\begin{tabular}{lll}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llllc}
 \hline
-\textbf{Amostra} & \textbf{Material da membrana} & \textbf{Suporte} \\ \hline
-
-M1 & politetrafluoretileno expandido (ePTFE) & Polipropileno (PP) -- NET \\
-
-M2 & politetrafluoretileno expandido (ePTFE) & Polipropileno (PP) \\
-
-M3 & Polietileno (PE) & Sem suporte \\
-
-%M4 & Éster misto de celulose (MCE) & Sem suporte \\
-
-M5 & politetrafluoretileno (PTFE) & Polipropileno (PP) \\
-
-%M6 & Polipropileno (PP) & Sem suporte \\
-
-%M7 & politetrafluoretileno (PTFE) & Polipropileno (PP) \\
-
-%M8 & politetrafluoretileno (PTFE) & Polipropileno (PP) \\
-
+\textbf{Amostra} & \textbf{Código} & \textbf{Camada ativa} & \textbf{Suporte} & \textbf{Poro nominal ($\mu m$)} \\ \hline
+M1 & -- & politetrafluoretileno expandido (ePTFE) & PP em rede & 0,20 \\
+M2 & -- & politetrafluoretileno expandido (ePTFE) & PP & 0,45 \\
+M3 & -- & polietileno (PE) & sem suporte & 0,32 \\
+%M4 & RS8674 & éster misto de celulose (MCE) & sem suporte & 0,45 \\
+M5 & RS8663 & politetrafluoretileno (PTFE) & PE & 0,22 \\
+%M6 & RS8670 & polipropileno (PP) & sem suporte & 0,45 \\
+M7 & RS40419 & politetrafluoretileno (PTFE) & PP & 0,45 \\
+M8 & RS40219 & politetrafluoretileno (PTFE) & PP & 0,22 \\
 \hline
-\end{tabular}
+\end{tabular}%
+}
 \end{table}
+
+Nas membranas com suporte, a camada ativa foi instalada voltada para a alimentação quente e o suporte voltado para o espaçamento de ar. Antes de cada ensaio, a membrana foi recortada nas dimensões do módulo, inspecionada visualmente para descartar dobras e furos e montada com a mesma sequência de aperto, para garantir a vedação do conjunto.
 
 \section{Caracterização das membranas}
 
+Como a exposição à água de produção pode alterar permanentemente as características superficiais e morfológicas da membrana, as membranas foram caracterizadas antes e após a operação, de modo a relacionar essas alterações à perda de desempenho~\cite{Laqbaqbi2017}. Foram determinadas a distribuição de tamanhos de poro, a pressão de entrada de líquido, a molhabilidade e a morfologia das superfícies e da seção transversal, além da composição química dos depósitos~\cite{Jena2010Porometry,Alqaheem2020,Yao2020WettabilityMD}.
 
-Foram utilizados cinco equipamentos para o processo de caracterização das membranas: um porosimetro de fluxo capilar da Porolux, um microscópio digital da Hirox, um goniômetro de ângulo de contato da Krüss, um microscópio eletrônico de varredura (MEV) e um espetrometro de dispersão de energia de raios-x (EDS). 
+Foram utilizados cinco equipamentos na caracterização das membranas, um porosímetro de fluxo capilar Porolux, um microscópio digital Hirox, um goniômetro de ângulo de contato Krüss, um microscópio eletrônico de varredura (MEV)\abbrev{MEV}{Microscopia eletrônica de varredura} e um espectrômetro de raios X por dispersão de energia (EDS)\abbrev{EDS}{Energy dispersive X-ray spectroscopy}. A porosimetria e a microscopia digital foram realizadas no LabMEMS, o ângulo de contato no Laboratório de Recuperação Avançada de Petróleo (LRAP), e as análises de MEV e EDS foram contratadas de um laboratório externo.
 
-As análises de porosimetria e microscopia digital foram realizadas no LabMEMS, enquanto a medição de ângulo de contato foram conduzidas no Laboratório de Recuperação Avançada do Petróleo, LRAP, e a análise com MEV e EDS foi contratada com um laboratório externo.
+As membranas foram caracterizadas virgens e após os ensaios de longa duração com água de produção real. Após a operação, as membranas foram retiradas do módulo, [DESCREVER: enxaguadas ou não com água deionizada] e secas à temperatura ambiente por [INSERIR] horas antes das análises, de modo que as alterações observadas possam ser atribuídas à operação, e não ao preparo das amostras.
 
 \subsection{Porometria de fluxo capilar}
 
-A análise com o Porolux tem como objetivo determinar a distribuição de tamanhos de poros e a porosidade da membrana. O ensaio inicia-se com a preparação da amostra, a qual é completamnente impregnada com o líquido de molhamento. A figura \ref{fig:porolux} apresenta o porosimetro utilizado no processo de caracterização das membranas. 
+A porometria de fluxo capilar baseia-se no deslocamento, por um gás, de um líquido de baixa tensão superficial que preenche previamente os poros da membrana~\cite{TanisKanbur2021,Jena2010Porometry}. A técnica determina a distribuição de tamanhos dos poros passantes, isto é, das constrições mais estreitas de cada poro que atravessa a espessura, que controlam o transporte de massa e a suscetibilidade ao molhamento. A técnica não mede a porosidade, pois poros sem saída não contribuem para o escoamento do gás. A Figura~\ref{fig:porolux} apresenta o porosímetro utilizado.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth, height=7cm, keepaspectratio]{Porolux.jpeg}
-    \caption{Porosimetro utilizado no processo de caracterização das membranas.}
+    \caption{Porosímetro de fluxo capilar utilizado na caracterização das membranas.}
     \label{fig:porolux}
 \end{figure}
 
-Utilizou-se como líquido de molhamento o Porefil (tensão superficial de 16,07 $\pm$ 0,05 $mNm^{-1}$)~\cite{IBFT2025}, comercializado pela mesma fabricante do porosimetro, a Porometer. Para garantir o completo molhamento da amostra, a mesma foi submersa por um minuto no Porefil.
+Utilizou-se como líquido de molhamento o Porefil, com tensão superficial de 16,07~$\pm$~0,05~$mNm^{-1}$~\cite{IBFT2025}, comercializado pelo mesmo fabricante do porosímetro. Para garantir o completo preenchimento dos poros, cada amostra, com 25~$mm$ de diâmetro, foi submersa no Porefil por um minuto antes de ser posicionada no equipamento.
 
-Após preparada, a amostra com 25~$mm$ de diâmetro é posicionada no equipamento e inicia-se o experimento, o qual consiste na aplicação de nitrogênio pressurizado na face hidrofóbica da membrana, de modo gradual, até que seja observada uma pequena queda de pressão, que indica a abertura do poro com maior diâmetro (bubble point), como estabelecido pela norma ASTM F316-3~\cite{ASTM_F316_03}. 
+No ensaio, nitrogênio é aplicado sobre a face hidrofóbica da membrana com pressão crescente. A primeira vazão detectável na curva molhada, ou a queda de pressão correspondente, define o ponto de bolha, que corresponde ao maior poro passante da amostra, conforme a norma ASTM F316-03~\cite{ASTM_F316_03,TanisKanbur2021,Jena2010Porometry}. A pressão continua a ser incrementada até que a curva de vazão em função da pressão se torne linear, o que indica que todos os poros foram esvaziados~\cite{IBFT2025}.
 
-Após determinar o bubble point, o equipamento incrementa a pressão aplicada sobre a membrana até que a curva pressão versus vasão aumenta linearmente, momento onde todos os poros da membrana estão abertos~\cite{IBFT2025}.
+A curva seca foi determinada pelo método de cálculo \textit{C} do software do equipamento, conforme a Equação~\ref{eq:fluxo_curva_c}, no qual a curva seca é representada por uma função exponencial definida pela origem, pelo último ponto experimental da curva molhada e por um terceiro ponto da região aproximadamente linear dessa curva~\cite{IBFT2025}. Nessa equação, $y'_{perm,n}$ é o fluxo calculado para a curva seca e $x_n$ é a pressão medida.
 
-Para a determinação da curva seca da membrana, utilizou-se o método de cálculo disponível no software do equipamento, através da equação \ref{eq:fluxo_curva_c}, onde a curva é uma exponencial fixada em três pontos: no inicial, no ponto final da curva molhada e um terceiro ponto ao longo do trecho linear da curva molhada. O termo $y'_{perm,n}$ é o valor do fluxo calculado para a curva seca, $x_n$ é o valor de pressão medido e $p_1 e p_2$ são parâmetros de influencia baseados na combinação entre vazão e pressão~\cite{IBFT2025}.   
-
-Para a determinação da curva seca da membrana, empregou-se o método de cálculo \textit{C}, disponibilizado pelo software do equipamento, conforme a equação \ref{eq:fluxo_curva_c}~\cite{IBFT2025}.
-
-Nesse procedimento, a curva seca é representada por uma função exponencial definida a partir de três pontos de referência: a origem, o último ponto experimental da curva molhada e um terceiro ponto selecionado ao longo de sua região aproximadamente linear~\cite{IBFT2025}.
-
-Na equação \ref{eq:fluxo_curva_c}, $y'_{perm,n}$ representa o fluxo calculado para a curva seca, $x_n$ corresponde à pressão medida e $p_1 e p_2$ são parâmetros de ajuste determinados a partir das combinações de pressão e fluxo dos dois pontos experimentais selecionados, conforme as equações \ref{eq:parametro_p1} e \ref{eq:parametro_p2}~\cite{IBFT2025}.
+Os parâmetros de ajuste $p_1$ e $p_2$ são determinados a partir das combinações de pressão e fluxo dos dois pontos experimentais selecionados, conforme as Equações~\ref{eq:parametro_p1} e~\ref{eq:parametro_p2}~\cite{IBFT2025}.
 
 \begin{equation}
     y'_{perm,n} = p_1 x_n e^{-p_2 x_n}
     \label{eq:fluxo_curva_c}
 \end{equation}
 
-\begin{subequations}
-\begin{minipage}{0.40\textwidth}
-    \begin{equation}
-        p_1 = \frac{y_{perm,1}}{x_1} e^{p_2 x_1}
-        \label{eq:parametro_p1}
-    \end{equation}
-\end{minipage}
-\hfill
-\begin{minipage}{0.58\textwidth}
-    \begin{equation}
-        p_2 = -\frac{
-            \ln\left(\frac{y_{perm,1}\cdot x_2}
-            {y_{perm,2}\cdot x_1}\right)
-        }{x_1 - x_2}
-        \label{eq:parametro_p2}
-    \end{equation}
-\end{minipage}
-\end{subequations}
+\begin{equation}
+p_1 = \frac{y_{perm,1}}{x_1} e^{p_2 x_1}
+\label{eq:parametro_p1}
+\end{equation}
 
+\begin{equation}
+p_2 = -\frac{\ln\left(\frac{y_{perm,1}\cdot x_2}{y_{perm,2}\cdot x_1}\right)}{x_1 - x_2}
+\label{eq:parametro_p2}
+\end{equation}
 
-A figura \ref{fig:exemplocurvas} ilustra as curvas geradas pelo equipamento ao final dos ensaios. Repetiu-se este procedimento para três amostras de cada membrana. Como resultado, obteve-se a distribuição de poros, o diâmetro médio e a porosidade das membranas estudadas.
+O diâmetro de poro médio corresponde à pressão em que a curva molhada intercepta a curva seca dividida por dois, e a distribuição de tamanhos de poro é obtida da derivada da curva molhada normalizada pela curva seca, com o diâmetro equivalente calculado pela equação de Young-Laplace~\cite{DePaoliMendes2026}. A Figura~\ref{fig:exemplocurvas} ilustra as curvas geradas pelo equipamento.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth, height=5cm, keepaspectratio]{exemplocurvasporometer.png}
-    \caption{Exemplo das curvas seca e molhada gerada pelo Porometer.}
+    \caption{Exemplo das curvas seca e molhada geradas pelo porosímetro.}
     \label{fig:exemplocurvas}
 \end{figure}
 
-\subsection{Ângulo de contato}
+O procedimento foi repetido para três amostras de cada membrana, e foram obtidos o diâmetro do ponto de bolha, o diâmetro médio de poro e a distribuição de tamanhos de poro. O cálculo do diâmetro pela equação de Young-Laplace pressupõe um fator de forma que relaciona a geometria real do poro a um cilindro~\cite{TanisKanbur2021,Jena2010Porometry}, e admitiu-se fator unitário, correspondente a poros cilíndricos. Em membranas de estrutura fibrosa e tortuosa, como as de PP, essa hipótese tende a superestimar o tamanho de poro, de modo que os diâmetros obtidos são interpretados como valores equivalentes e comparativos~\cite{DePaoliMendes2026}.
 
-A análise com o goniômetro utiliza o método da gota séssil, no qual uma gota de água deionizada é colocada sobre a superfície da membrana e registrada por um sistema de aquisição de imagens de alta resolução. 
+\subsection{Ângulo de contato e microscopia digital}
 
-Para a determinação do ângulo de contato foram separadas três amostras de cada membrana, antes e após o tratamento da água de produção real. A partir disso, realizaram-se três medições para cada amostra. A análise com o microscópio digital permitiu visualizar a estrutura dos suportes empregados nas membranas. A figura \ref{fig:hirox} apresenta os equipamentos utilizados.
+A molhabilidade das membranas foi avaliada pelo ângulo de contato, medido em goniômetro pelo método da gota séssil, no qual uma gota de água deionizada é depositada sobre a superfície da membrana e registrada por um sistema de aquisição de imagens de alta resolução~\cite{Park2017LEP}. O ângulo é obtido pelo ajuste do perfil da gota à equação de Young-Laplace. Foram separadas três amostras de cada membrana, antes e após o tratamento da água de produção real, e realizadas três medições em cada amostra.
+
+O ângulo de contato estático indica a hidrofobicidade aparente da superfície, mas não garante, sozinho, a resistência ao molhamento. Em superfícies muito rugosas ou porosas, o ar aprisionado sob a gota pode produzir ângulos elevados em materiais intrinsecamente hidrofílicos~\cite{DePaoliMendes2026}. Por isso, o ângulo de contato é analisado em conjunto com o material da membrana, a distribuição de poros e o desempenho em operação.
+
+A microscopia digital foi utilizada para visualizar a estrutura dos suportes e a superfície das membranas antes e após a operação, com aumento de até [INSERIR]~vezes. A Figura~\ref{fig:hirox} apresenta o microscópio digital e o goniômetro utilizados.
 
 \begin{figure}[H]
    \centering
    \includegraphics[width=\textwidth, height=5cm, keepaspectratio]{hirox.png}
-   \caption{Microscópio digital a) e goniômetro de ângulo de contato b) utilizados no processo de caracterização das membranas.}
+   \caption{Microscópio digital (a) e goniômetro de ângulo de contato (b) utilizados na caracterização das membranas.}
    \label{fig:hirox}
 \end{figure}
 
 \subsection{Pressão de entrada de líquido (LEP)}
 
-Calculou-se o LEP com base nos resultados obtidos durante a caracterização das membranas, virgens e utilizadas no tratamento de água de produção real, através da equação~\ref{eq:LEP_rev}. No presente estudo o fator de forma foi considerado como 1, de modo a considerar o poro como um cilindro ideal.  
+A pressão de entrada de líquido, que expressa a resistência da membrana à penetração da fase líquida nos poros, foi estimada a partir dos resultados de porometria e de ângulo de contato pela equação de Young-Laplace (Equação~\ref{eq:LEP_rev})~\cite{Park2017LEP,Eykens2016}. Nela, $B$ é o fator geométrico ou de forma do poro, $\gamma_L$ é a tensão superficial do líquido, $\theta$ é o ângulo de contato e $r_{max}$ é o raio do maior poro passante, obtido do ponto de bolha~\cite{DePaoliMendes2026}. Adotou-se $B=1$, que corresponde a poros cilíndricos, e a LEP foi calculada para as membranas virgens e após a operação com água de produção real.
 
-\subsection{MEV e EDS}
+\begin{equation}
+    LEP = -\frac{2\,B\,\gamma_L \cos\theta}{r_{max}}
+    \label{eq:LEP_rev}
+\end{equation}
 
-Realizou-se a análise de microscopia eletrônica de varredura e espectroscopia por dispersão de energia de raois-x através da contratação de serviço com o laboratório AFINKO Soluções em Polímeros Ltda, onde empregou-se um MEV FEI, modelo Inspect S50 e um EDS Bruker, modelo XLFlash 6|60.
+Como o ângulo de contato é medido com água deionizada à temperatura ambiente, enquanto a membrana opera com água de produção a 70~$^\circ$C, a LEP calculada é um indicador comparativo entre as membranas e entre as condições virgem e usada, e não o limite absoluto de operação. O valor é comparado com a pressão manométrica medida na entrada do canal quente, que corresponde à máxima pressão transmembrana, pois o espaçamento de ar opera à pressão atmosférica~\cite{DePaoliMendes2026}.
 
-Realizou-se a avaliação de amostras antes e após o tratamento de água de produção real, na superfície frontal (em contato com a alimentação), a posterior(voltada para o espaçamento de ar) e a seção transversal.
+\subsection{Microscopia eletrônica de varredura e EDS}
 
-As amostras foram preparadas mediante recobrimento com ouro nas superfícies e fratura criogênica para observar a seção transversal. Aplicaram-se nas imagens aumentos de 100x, 500x e 2000x.
+A MEV foi utilizada para observar a estrutura das superfícies e da seção transversal das membranas, complementar os resultados de porometria e identificar alterações estruturais e depósitos formados após a exposição à alimentação. O EDS foi empregado para determinar a composição química desses depósitos e auxiliar na investigação dos fenômenos de deposição e incrustação~\cite{Alqaheem2020}. Foram avaliadas amostras antes e após o tratamento da água de produção real, na superfície em contato com a alimentação, na superfície voltada para o espaçamento de ar e na seção transversal.
+
+As análises foram contratadas do laboratório AFINKO Soluções em Polímeros Ltda., que empregou um microscópio FEI Inspect S50 e um detector de EDS Bruker XFlash 6|60. As amostras foram recobertas com ouro, a seção transversal foi obtida por fratura criogênica e as imagens foram obtidas com aumentos de 100, 500 e 2.000 vezes. O EDS foi utilizado para identificar a camada ativa, pelo teor de flúor nas membranas de PTFE e ePTFE, o suporte e os elementos dos depósitos, como bário, cálcio, ferro e cloro.
 
 \subsection{Compatibilidade química}
 
-Avaliou-se a compatibilidade química entre os materias das membranas e os contaminantes presentes na água de produção.
+Os polímeros das membranas avaliadas, PTFE, PE e PP, são empregados em destilação por membranas por sua hidrofobicidade e por manterem a interface líquido-vapor na entrada dos poros~\cite{Tomczak2022}. A resistência química desses materiais, no entanto, não implica ausência de interação com os compostos orgânicos da água de produção, pois a estabilidade química do polímero e a manutenção de suas propriedades físicas são aspectos distintos~\cite{Kass2017Hansen,Hansen2000}.
 
--PAREI AQUI.
+Solventes orgânicos como os BTEX podem ser sorvidos pela matriz polimérica e provocar seu inchamento, com intensidade que depende da afinidade termodinâmica entre as substâncias e da estrutura do polímero. Essas alterações modificam a morfologia da membrana e a resistência à transferência de massa e podem comprometer o desempenho e a estabilidade operacional~\cite{Kass2017Hansen,Yushkin2018Hansen,Hansen2000}. Por isso, a compatibilidade entre os materiais de cada camada das membranas e os BTEX foi avaliada antes dos ensaios de longa duração.
 
-\section{Águas produzidas sintética e real}
+A afinidade foi quantificada pelos parâmetros de solubilidade de Hansen (HSP)\abbrev{HSP}{Hansen solubility parameters}, que representam as forças dispersivas ($\delta_D$), as interações polares ($\delta_P$) e as ligações de hidrogênio ($\delta_H$) de cada substância~\cite{Hansen2000}. A distância de Hansen $R_a$ entre o polímero ($p$) e o solvente ($s$) é calculada pela Equação~\ref{eq:hansen}, e quanto menor a distância, maior a afinidade entre as substâncias e a tendência de sorção, inchamento ou solubilização.
 
-- Acrescentar sobre a água de produção sintética
+\begin{equation}
+    R_a = \sqrt{4\left(\delta_{D,p}-\delta_{D,s}\right)^2 + \left(\delta_{P,p}-\delta_{P,s}\right)^2 + \left(\delta_{H,p}-\delta_{H,s}\right)^2}
+    \label{eq:hansen}
+\end{equation}
 
-A água de produção utilizada nos experimentos pertence a um campo de extração localizado no Brasil. A composição da água de produção foi definida através de duas amostras, retiradas em dias distintos. A análise da composição da água foi realizada pela empresa que forneceu as amostras. A figura \ref{fig:campodelapa} apresenta a localização do campo de extração e uma amostra da água de produção. A tabela \ref{tab:produced_water} apresenta as características da água de produção utilizada nos experimentos.
+Essa relação foi verificada experimentalmente em membranas de PIM-1, um polímero de microporosidade intrínseca, cujo inchamento em benzeno, tolueno e xilenos puros variou de 147 a 192~\% e acompanhou a distância de Hansen entre o polímero e cada solvente~\cite{Yushkin2018Hansen}. As distâncias foram calculadas entre cada material das membranas (PTFE, PE e PP) e cada composto BTEX, com os parâmetros da Tabela~\ref{tab:hsp}.
 
-Uma vez que os compostos orgânicos apresentam alta volatilidade em temperatura ambiente, adicionou-se a concentração dos mesmos à água de produção, em via de garantir a presença destes contaminantes.
+\begin{table}[H]
+\centering
+\caption{Parâmetros de solubilidade de Hansen ($MPa^{1/2}$) dos materiais das membranas e dos compostos BTEX~\cite{Hansen2000,DePaoliMendes2026}.}
+\label{tab:hsp}
+\begin{tabular}{lcccc}
+\hline
+\textbf{Material} & $\boldsymbol{\delta_D}$ & $\boldsymbol{\delta_P}$ & $\boldsymbol{\delta_H}$ & $\boldsymbol{\delta_T}$ \\ \hline
+PTFE & 16,2 & 1,8 & 3,4 & 16,65 \\
+PP & 18,0 & 0,0 & 1,0 & 18,03 \\
+PE & 16,0 & 0,8 & 2,8 & 16,26 \\
+Benzeno & 18,4 & 0,0 & 2,0 & 18,51 \\
+Tolueno & 18,0 & 1,4 & 2,0 & 18,17 \\
+Etilbenzeno & 17,8 & 0,6 & 1,4 & 17,86 \\
+$p$-Xileno & 17,6 & 1,0 & 3,1 & 17,90 \\
+\hline
+\end{tabular}
+\end{table}
 
+Nas membranas compostas, a camada ativa e o suporte foram avaliados separadamente, sem média entre as camadas, e a menor distância entre as camadas e os compostos foi adotada como indicador da membrana~\cite{DePaoliMendes2026}. Embora o suporte fique voltado para o espaçamento de ar, ele pode entrar em contato com os BTEX que atravessam a membrana na fase vapor ou com a alimentação, caso haja molhamento parcial da camada ativa.
+
+Como o raio de interação de cada polímero não é conhecido para os produtos comerciais avaliados, as distâncias foram usadas apenas como indicador comparativo de afinidade, com o PTFE como referência de material quimicamente inerte. Os parâmetros do PTFE variam conforme a fonte, e um conjunto alternativo ($\delta_D$, $\delta_P$, $\delta_H$ = 14,0; 0; 0~$MPa^{1/2}$) altera a classificação de algumas membranas~\cite{Santoro2022Thermoplasmonic,DePaoliMendes2026}. Por isso, as distâncias foram confrontadas com as alterações observadas nas membranas após a operação.
+
+\section{Águas de produção sintética e real}
+
+A água de produção utilizada nos experimentos provém de um campo de produção de petróleo localizado no Brasil. Sua composição foi definida por duas amostras, coletadas em dias distintos e analisadas pela empresa que as forneceu. A Figura~\ref{fig:campodelapa} apresenta a localização do campo e uma amostra da água, e a Tabela~\ref{tab:produced_water} apresenta suas características.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth, height=5.5cm, keepaspectratio]{campodelapa.png}
-    \caption{a) Localização do campo de Lapa, onde foram extraídas as amostras de água de produção. b) Amostra de água de produção utilizada nos experimentos.}
+    \caption{a) Localização do campo de Lapa, onde foram coletadas as amostras de água de produção. b) Amostra de água de produção utilizada nos experimentos.}
     \label{fig:campodelapa}
 \end{figure}
 
@@ -209,149 +220,151 @@ Uma vez que os compostos orgânicos apresentam alta volatilidade em temperatura 
 \centering
 \caption{Características analíticas de referência da água de produção utilizada nos experimentos.}
 \label{tab:produced_water}
-
 \begin{tabular}{lccc}
 \hline
-\textbf{Parâmetro} & \textbf{Unidade} & \textbf{18/Jan/2024} & \textbf{10/Jul/2024} \\ \hline
-
-%\multicolumn{4}{l}{\textbf{Análises físico-químicas}} \\
-
+\textbf{Parâmetro} & \textbf{Unidade} & \textbf{18/jan/2024} & \textbf{10/jul/2024} \\ \hline
 pH (25~$^\circ$C) & -- & 6,18 & 6,56 \\
 Temperatura & $^\circ$C & 24,80 & 25,00 \\
 Nitrogênio amoniacal & $mgL^{-1}$ & 36,00 & 81,00 \\
 Óleos e graxas & $mgL^{-1}$ & $<$5,00 & $<$5,00 \\
-Carbono orgânico total (COT) \abbrev{COT}{Carbono orgânico total} & $mgL^{-1}$ & 597,20 & 0,60 \\
-Salinidade & \% & 23,50 & 23,50 \\
-
+Carbono orgânico total (COT)\abbrev{COT}{Carbono orgânico total} & $mgL^{-1}$ & 597,20 & 600,00 \\
+Salinidade (equivalente em NaCl)$^{a}$ & $gL^{-1}$ & [INSERIR] & $\approx$100 \\
 \hline
-
-%\multicolumn{4}{l}{\textbf{Metais}} \\
-
 Bário & $mgL^{-1}$ & 9,62 & 14,50 \\
 Ferro & $mgL^{-1}$ & 0,23 & 0,67 \\
 Manganês & $mgL^{-1}$ & 0,13 & 0,14 \\
 Zinco & $mgL^{-1}$ & $<$0,05 & 0,14 \\
-
 \hline
-
-%\multicolumn{4}{l}{\textbf{Compostos orgânicos BTEX}} \\
-
-Benzeno & $\mu gL^{-1}$ & 5523,11 & 2203,33 \\
-Tolueno & $\mu gL^{-1}$ & 4055,78 & 1918,89 \\
+Benzeno & $\mu gL^{-1}$ & 5.523,11 & 2.203,33 \\
+Tolueno & $\mu gL^{-1}$ & 4.055,78 & 1.918,89 \\
 Etilbenzeno & $\mu gL^{-1}$ & 471,78 & 177,06 \\
-Xilenos totais & $\mu gL^{-1}$ & 2727,11 & 1096,00 \\
-
+Xilenos totais & $\mu gL^{-1}$ & 2.727,11 & 1.096,00 \\
 \hline
-
-%\multicolumn{4}{l}{\textbf{Hidrocarbonetos aromáticos policíclicos (PAHs)}} \\
-
 Fenantreno & $\mu gL^{-1}$ & 6,34 & 1,53 \\
 Fluoreno & $\mu gL^{-1}$ & 1,65 & 0,49 \\
 Naftaleno & $\mu gL^{-1}$ & 84,27 & 1,34 \\
-
 \hline
+\multicolumn{4}{l}{\footnotesize $^{a}$ Estimada a partir da condutividade elétrica da amostra.}
 \end{tabular}
 \end{table}
-%\newpage
 
-%A água de produção utilizada nos experimentos pertence a um campo de extração localizado no Brasil. A composição da água de produção foi definida através de duas amostras, retiradas em dias distintos. A análise da composição da água foi realizada pela empresa que forneceu as amostras. 
+A água de produção real é armazenada em [DESCREVER RECIPIENTE E TEMPERATURA] até o uso, e sua condutividade é medida antes de cada ensaio. Como os compostos BTEX são voláteis à temperatura ambiente e se perdem durante o armazenamento e o transporte, eles foram adicionados à água de produção real nas concentrações da Tabela~\ref{tab:produced_water}, imediatamente antes do ensaio, para garantir sua presença na alimentação.
 
-%As análises físico-químicas indicaram salinidade de 23,50~\% em ambas as amostras, pH entre 6,18 e 6,56 e concentrações de nitrogênio amoniacal entre 36,00 e 81,00~$mgL^{-1}$. Também foram identificadas concentrações relevantes de compostos orgânicos, com destaque para o carbono orgânico total (COT), que variou de 597,20 a 0,60~$mgL^{-1}$, além da presença de óleos e graxas inferiores a 5,00~$mgL^{-1}$. 
+A água de produção sintética foi preparada com água deionizada para reproduzir a composição da amostra de 10/jul/2024. Os metais foram adicionados na forma de cloretos (BaCl$_2\cdot$2H$_2$O, FeCl$_3$, MnCl$_2$ e ZnCl$_2$), o nitrogênio amoniacal como cloreto de amônio, e a mistura complexa não resolvida de hidrocarbonetos foi representada por eicosano (n-C$_{20}$H$_{42}$). Os BTEX e os HPA foram adicionados individualmente, e a salinidade foi ajustada com NaCl para [INSERIR]~$gL^{-1}$~\cite{DePaoliMendes2026}.
 
-%Entre os metais dissolvidos, observaram-se concentrações de bário entre 9,62 e 14,50~$mgL^{-1}$, ferro entre 0,23 e 0,67~$mgL^{-1}$ e manganês entre 0,13 e 0,14~$mgL^{-1}$. A análise de compostos BTEX revelou elevadas concentrações de benzeno, tolueno, etilbenzeno e xilenos totais, enquanto os hidrocarbonetos aromáticos policíclicos (PAHs) apresentaram concentrações menores, com destaque para o naftaleno, cujos valores variaram entre 1,34 e 84,27~$\mu gL^{-1}$.
+As massas foram calculadas a partir das concentrações-alvo, corrigidas pela pureza dos reagentes, e os constituintes traço foram dosados a partir de soluções-estoque. A solução foi preparada imediatamente antes de cada ensaio e mantida sob agitação por pelo menos 120~min, para dissolver os sais e dispersar os orgânicos. Como os BTEX volatilizam durante o aquecimento e atravessam parcialmente a membrana, suas concentrações nominais representam o limite superior da exposição da membrana~\cite{DePaoliMendes2026}.
 
 \section{Indicadores de desempenho e análise de incertezas}
 
-Os parâmetros de performance do equipamento serão calculados em função da transferência de calor no lado quente e frio do módulo, além do fluxo de permeado produzido. A taxa de transferência de calor no lado quente e frio foram calculadas através das equações \ref{eq:Qcold}, respectivamente: 
+O desempenho do módulo é avaliado a partir das taxas de transferência de calor nos circuitos quente e frio e do fluxo de permeado. As taxas de calor sensível removido do lado quente e recebido pelo lado frio são obtidas pelas Equações~\ref{eq:Qcold} e~\ref{eq:Qhot}, em que $\dot{m}$ é a vazão mássica, $c_p$ é o calor específico e os subscritos $h$, $c$, $in$ e $out$ indicam os lados quente e frio, a entrada e a saída do módulo, respectivamente~\cite{DePaoliMendes2026}.
 
-\vspace{-0.8cm}
-\begin{subequations}
-\renewcommand{\theequation}{\theparentequation\ (a,b)}
 \begin{equation}
-\begin{aligned}
 Q_{cold}=\dot{m}_c\, c_{p,c}\,(T_{c,out}-T_{c,in})
-\qquad
-Q_{hot,sens}=\dot{m}_h\, c_{p,h}\,(T_{h,in}-T_{h,out})
-\end{aligned}
 \label{eq:Qcold}
 \end{equation}
-\end{subequations}
-\vspace{-0.8cm}
 
-onde $\dot m$ é a vazão mássica, $c_p$ é o calor específico, os subscritos $h, c, in, out$ representam o lado quente, frio, entrada e saída, respectivamente. As propiedades termofísicas da água de produção, como densidade e calor específico, serão avaliadas em função da salinidade através das correlações propostas por \cite{Millero1980}.
-
-Uma estimativa da quantidade de calor fornecida pelo módulo para a evaporação do permeado será calculada através da equação \ref{eq:Qvap}, onde $T_{ref}$ é a temperatura de referência, calculada através das temperaturas dos escoamentos frio e quente.
-
-\vspace{-0.8cm}
-\begin{subequations}
-\renewcommand{\theequation}{\theparentequation\ (a,b)}
 \begin{equation}
-\begin{aligned}
-Q_{vap} &= \dot{m}_p \, h_{lv}(T_{ref})
-\qquad
-T_{ref} &= \frac{(T_{h,in}+T_{h,out})/2 + (T_{c,in}+T_{c,out})/2}{2}
-\end{aligned}
+Q_{hot}=\dot{m}_h\, c_{p,h}\,(T_{h,in}-T_{h,out})
+\label{eq:Qhot}
+\end{equation}
+
+A densidade e o calor específico da água de produção são avaliados em função da temperatura e da salinidade pelas correlações de Sharqawy et al. e de Nayar et al., que abrangem as salinidades e as temperaturas dos ensaios~\cite{Sharqawy2010,Nayar2016}. O balanço entre $Q_{hot}$ e $Q_{cold}$ é calculado em cada ensaio para verificar a consistência das medições, e a diferença é atribuída às perdas de calor das paredes do módulo, das tubulações e do reservatório para o ambiente.
+
+A taxa de calor associada à evaporação do permeado é estimada pela Equação~\ref{eq:Qvap}, com a entalpia de vaporização $h_{lv}$ avaliada na temperatura de referência $T_{ref}$, definida pela Equação~\ref{eq:Tref} como a média das temperaturas médias dos escoamentos quente e frio~\cite{DePaoliMendes2026}.
+
+\begin{equation}
+Q_{vap} = \dot{m}_p \, h_{lv}(T_{ref})
 \label{eq:Qvap}
 \end{equation}
-\end{subequations}
-\vspace{-0.8cm}
 
-O fluxo de permeado ($J$) será obtido através de um sensor de pressão instalado no fundo do reservatório de permeado, através da equação \ref{eq:fluxo}, onde $A_B$ é a área da base do reservatório de permeado, $A_m$ é a área efetiva da membrana, g é a gravidade, $\Delta P / \Delta t$ é a taxa de variação da pressão ao longo do tempo, com o resultado em $kgm^{-2}h^{-1}$. O índice de rejeição instantânea de íons (IJR) \abbrev{IJR}{Índice de Rejeição Instantânea de Íons} será obtido através da equação \ref{eq:fluxo}, onde $k_p$ e $k_f$ representam as condutividades do permeado e da água de produção, respectivamente.
-
-\vspace{-0.8cm}
-\begin{subequations}
-\renewcommand{\theequation}{\theparentequation\ (a,b)}
 \begin{equation}
-\begin{aligned}
-J = \frac{A_B}{g \, A_m}
+T_{ref} = \frac{(T_{h,in}+T_{h,out})/2 + (T_{c,in}+T_{c,out})/2}{2}
+\label{eq:Tref}
+\end{equation}
+
+O fluxo de permeado $J$ é obtido pela taxa de variação da pressão hidrostática $\Delta P/\Delta t$ medida no fundo do reservatório de permeado, conforme a Equação~\ref{eq:fluxo}, em que $A_B$ é a área da base do reservatório, $A_m$ é a área efetiva da membrana, $g$ é a aceleração da gravidade e $\rho_p$ é a densidade do permeado, tomada como a da água pura. A inclinação $\Delta P/\Delta t$ é calculada pelo sistema supervisório a cada registro [CONFIRMAR O PROCEDIMENTO], e os períodos de esvaziamento do reservatório são excluídos. Como o desvio de zero do transmissor se cancela na diferença de pressão, a incerteza do fluxo depende da resolução e do erro de inclinação do transmissor.
+
+O índice de rejeição instantânea de íons (IJR)\abbrev{IJR}{Índice de rejeição instantânea de íons} é calculado pela Equação~\ref{eq:IJR}, em que $\kappa_p$ é a condutividade do permeado, medida continuamente, e $\kappa_f$ é a condutividade da água de produção, medida no início e no fim de cada ensaio. Como a amônia e outros compostos voláteis podem atravessar a membrana e elevar $\kappa_p$ sem que haja molhamento, o IJR é interpretado em conjunto com o fluxo e com as análises físico-químicas do permeado~\cite{Pawar2022}.
+
+\begin{equation}
+J = \frac{3600\, A_B}{g \, A_m\, \rho_p}
 \left( \frac{\Delta P}{\Delta t} \right)
-3600
-\qquad
+\label{eq:fluxo}
+\end{equation}
+
+\begin{equation}
 IJR =
 \left(
 1 - \frac{\kappa_p}{\kappa_f}
 \right)
 \times 100
-\end{aligned}
-\label{eq:fluxo}
+\label{eq:IJR}
 \end{equation}
-\end{subequations}
-\vspace{-0.8cm}
 
-O fator de desempenho térmico, GOR, será calculado através da equação \ref{eq:SEC} como a razão entre o calor latente associado ao fluxo de permeado pelo calor sensível fornecido ao módulo. Por fim, o consumo de energia térmica específica será calculada através da equação \ref{eq:SEC}, como a razão entre a energia térmica fornecida pelo volume de permeado produzido, $V_p$.
+A razão de ganho de saída (GOR) é calculada pela Equação~\ref{eq:GOR} como a razão entre o calor latente associado ao permeado e o calor sensível fornecido ao módulo. O consumo específico de energia térmica (SEC$_{th}$), dado pela Equação~\ref{eq:SEC}, é a razão entre a potência térmica fornecida e a vazão volumétrica de permeado $\dot{V}_p$, e o fator $3{,}6\times10^{6}$ converte o resultado, com $Q_{hot}$ em W e $\dot{V}_p$ em $Ls^{-1}$, para $kWhL^{-1}$.
 
-\vspace{-0.8cm}
-\begin{subequations}
-\renewcommand{\theequation}{\theparentequation\ (a,b)}
 \begin{equation}
-\begin{aligned}
-GOR = \frac{\dot{m}_p \, h_{lv}}{Q_{\mathrm{hot}}}
-\qquad
-SEC_{\mathrm{th}} =
-\frac{Q_{\mathrm{hot}}}{V_p}
-\times 100
-\end{aligned}
+GOR = \frac{\dot{m}_p \, h_{lv}(T_{ref})}{Q_{hot}}
+\label{eq:GOR}
+\end{equation}
+
+\begin{equation}
+SEC_{th} =
+\frac{Q_{hot}}{3{,}6\times10^{6}\,\dot{V}_p}
 \label{eq:SEC}
 \end{equation}
-\end{subequations}
-\vspace{-0.8cm}
 
-As incertezas associadas as variáveis primárias de medição, como temperatura, vazão, pressão e condutividade serão propagadas aos indicadores de performance através da lei de propagação de variáveis, de acordo com o Guia para a expressão e incerteza de medição do Inmetro \cite{INMETRO_GUM2012}. Com base nos parâmetros de performance descritos anteriormente, será realizada a comparação entre os resultados obtidos para as diferentes membranas, de modo a visualizar o impacto das diferentes morfologias no tratamento da água de produção a longo prazo. 
+A incerteza de cada indicador combina uma componente do Tipo B, associada à exatidão dos instrumentos, e uma componente do Tipo A, associada à variabilidade das medições ao longo do ensaio~\cite{INMETRO_GUM2012}. A componente do Tipo B é obtida pela lei de propagação de incertezas, e as exatidões da Tabela~\ref{tab:sensores} são convertidas em incertezas-padrão com a hipótese de distribuição retangular, isto é, $u(x)=a/\sqrt{3}$, em que $a$ é o limite de erro informado pelo fabricante. Para o PT100, por exemplo, $a=0{,}5~^\circ$C resulta em $u(T)=0{,}29~^\circ$C.
 
-- DETALHAR A ANÁLISE DE INCERTEZA COM EXPANSÃO DE BOOTSTRAP
+Para os indicadores definidos por produtos e quocientes, a incerteza relativa combinada é a soma quadrática das incertezas relativas das variáveis de entrada, conforme as Equações~\ref{eq:incerteza_Q} e~\ref{eq:incerteza_J}. A incerteza de $h_{lv}$ é desprezível diante das demais, e a do GOR resulta das incertezas de $\dot{m}_p$ e de $Q_{hot}$. No IJR, a incerteza combinada é $u(IJR)=100\,(\kappa_p/\kappa_f)\,\sqrt{[u(\kappa_p)/\kappa_p]^2+[u(\kappa_f)/\kappa_f]^2}$.
 
+\begin{equation}
+\frac{u(Q)}{Q} = \sqrt{\left(\frac{u(\dot{m})}{\dot{m}}\right)^2 + \left(\frac{u(c_p)}{c_p}\right)^2 + \left(\frac{u(\Delta T)}{\Delta T}\right)^2}
+\label{eq:incerteza_Q}
+\end{equation}
+
+\begin{equation}
+\frac{u(J)}{J} = \sqrt{\left(\frac{u(A_B)}{A_B}\right)^2 + \left(\frac{u(A_m)}{A_m}\right)^2 + \left(\frac{u(b)}{b}\right)^2}
+\label{eq:incerteza_J}
+\end{equation}
+
+Na Equação~\ref{eq:incerteza_J}, $b$ é a inclinação $\Delta P/\Delta t$, cuja incerteza reúne o erro-padrão da regressão, a resolução e o erro de inclinação do transmissor. O termo dominante é a diferença de temperatura, que no lado quente é de poucos graus. Se os erros dos dois PT100 forem independentes, $u(\Delta T)=\sqrt{2}\,u(T)\approx0{,}41~^\circ$C, o que leva a incertezas de 40 a 60~\% no GOR e no SEC$_{th}$~\cite{DePaoliMendes2026}.
+
+A componente do Tipo B do fluxo de permeado, obtida pela propagação das incertezas dos instrumentos, resultou em $u_B=0{,}1606~Lm^{-2}h^{-1}$ [DESCREVER A ORIGEM DO VALOR] e foi considerada constante ao longo dos ensaios.
+
+A componente do Tipo A foi avaliada por \textit{bootstrap}, que estima a distribuição de uma estatística por reamostragem dos próprios dados, sem supor uma distribuição para eles~\cite{Efron1993}. Como as medições sucessivas de uma série temporal são autocorrelacionadas, a reamostragem de pontos isolados subestimaria a variabilidade. Empregou-se, assim, o \textit{bootstrap} por blocos móveis, no qual blocos de pontos consecutivos são sorteados com reposição, o que preserva a dependência temporal dentro de cada bloco~\cite{Kunsch1989}.
+
+Como o método supõe uma série estacionária com dependência de curto alcance~\cite{Kunsch1989} e os ensaios de longa duração podem apresentar variações de desempenho, cada série de fluxo foi dividida em janelas de 5 dias, contados a partir do início do ensaio. Em cada janela, blocos de 3.600 pontos consecutivos do fluxo filtrado foram sorteados com reposição até formar uma série com o mesmo número de pontos da original, e a média de cada série reamostrada foi calculada.
+
+Foram geradas $B=2.000$ réplicas por janela, com semente fixa do gerador de números aleatórios, para garantir a reprodutibilidade. Quando a janela tinha menos de duas vezes o tamanho do bloco, o bloco foi reduzido à metade do número de pontos da janela. O desvio-padrão das médias reamostradas forneceu a incerteza-padrão do Tipo A, $u_A$, e os percentis de 2,5 e 97,5~\% forneceram o intervalo de 95~\% da média obtido por \textit{bootstrap}.
+
+A incerteza combinada do fluxo médio em cada janela foi calculada por $u_c=\sqrt{u_A^2+u_B^2}$, e a incerteza expandida por $U_{95}=k\,u_c$, com fator de abrangência $k=1{,}98$, da distribuição $t$ de Student para um nível de confiança de 95~\%~\cite{INMETRO_GUM2012}. O fluxo de cada janela foi reportado como $\bar{J}\pm U_{95}$, junto com a mediana, o desvio-padrão e a incerteza relativa $U_{95}/\bar{J}$.
+
+A normalidade das variáveis em cada janela de 5 dias foi verificada pelos testes de D'Agostino-Pearson, Shapiro-Wilk e Anderson-Darling, com nível de significância de 5~\%. Como o teste de Shapiro-Wilk é limitado a amostras menores, ele foi aplicado a uma subamostra aleatória de até 5.000 pontos, e o de Anderson-Darling a até 50.000 pontos. A série foi considerada normal quando os três testes não rejeitaram a hipótese de normalidade.
 
 \section{Protocolo de operação de longa duração}
 
-Os experimentos serão conduzidos com a temperatura do lado quente fixada em 70~$\pm~2 ^\circ$C e a do lado frio em 25~$\pm~2 ^\circ$C, com uma vazão de 150~$\pm~2,25 Lh^{-1}$ em ambos os circuitos. As temperaturas foram definidas de modo a manter uma margem de segurança de 10~$^\circ$C em relação à temperatura limite de operação do equipamento da Aquastil. 
+Os experimentos são conduzidos com a temperatura do lado quente fixada em 70~$\pm$~2~$^\circ$C e a do lado frio em 25~$\pm$~2~$^\circ$C, com vazão de 150~$\pm$~2,25~$Lh^{-1}$ em ambos os circuitos. As temperaturas foram definidas de modo a manter uma margem de segurança de 10~$^\circ$C em relação à temperatura limite de operação do equipamento. A vazão foi escolhida para manter as condições hidrodinâmicas dos ensaios de curta duração realizados no LabMEMS com o mesmo aparato~\cite{DePaoliMendes2026}.
 
-A vazão para os circuitos foi escolhida de modo a manter condições hidrodinâmicas equivalentes as observadas em experimentos de curto prazo realizados no LabMEMS. Estabeleceu-se que os experimentos terão duração de um mês, ou inferior em função do aumento da condutividade do permeado ou redução significativa do fluxo. Serão realizadas análises físico-químicas da água de produção utilizada em cada experimento e do permeado obtido.
+Na partida, os circuitos são colocados em circulação e aquecidos até as temperaturas de operação, e o regime permanente é considerado atingido após [INSERIR, por exemplo 30~min], intervalo excluído da análise. Durante o ensaio, o volume do reservatório de água de produção é verificado diariamente e completado com [DESCREVER] quando necessário, e amostras da alimentação e do permeado são coletadas [INSERIR FREQUÊNCIA] para análises físico-químicas.
 
-\section{Caracterização pós-operação - Tratamento e análise de dados}
+Os experimentos têm duração prevista de um mês e são interrompidos antes desse prazo caso a condutividade do permeado ultrapasse [INSERIR]~$\mu Scm^{-1}$ de forma sustentada por mais de [INSERIR]~h ou o fluxo caia abaixo de [INSERIR]~\% do valor inicial. Paradas e retomadas, programadas ou não, são registradas com horário e motivo, pois interromper o escoamento com o sistema ainda quente pode agravar o molhamento~\cite{GuillenBurrieza2016Wetting}.
 
-- DESCREVER A ORGANIZAÇÃO DOS DADOS E A ANÁLISE 
+\section{Tratamento e análise dos dados}
+\label{sec:tratamento_dados}
 
+Os dados de cada ensaio foram exportados do sistema de aquisição em arquivos de texto e processados por rotinas em Python, desenvolvidas com a biblioteca \textit{pandas}, que armazenam o resultado de cada membrana em um banco de dados MySQL. O tratamento foi organizado em etapas sequenciais de seleção de variáveis, cálculo do tempo de operação, remoção de valores atípicos e filtragem do sinal, descritas a seguir.
 
+Inicialmente, foram mantidas apenas as variáveis de interesse, isto é, o horário de cada registro, as temperaturas de entrada e de saída dos circuitos quente e frio, as pressões, o nível do reservatório de permeado, o fluxo de permeado, a condutividade do permeado e os indicadores GOR e SEC calculados pelo sistema supervisório. Colunas e linhas inteiramente vazias foram descartadas, e o tempo de operação, em dias, foi calculado pela diferença entre o horário de cada registro e o do primeiro registro do ensaio.
 
+No ensaio da membrana M2, os registros anteriores a 13,83 dias foram descartados e o tempo foi reiniciado em zero a partir desse ponto. Os intervalos sem registros superiores a 0,01 dia, cerca de 14 minutos, foram preenchidos com uma cópia dos registros do intervalo entre 6,9 e 10,08 dias, deslocada no tempo para o início de cada lacuna e truncada na sua duração. [JUSTIFICAR O CORTE EM 13,83 DIAS E O PREENCHIMENTO]
 
+Em seguida, os valores atípicos foram removidos pelo critério do intervalo interquartil, aplicado a cada variável numérica sobre o ensaio completo. Para cada variável, calcularam-se o primeiro e o terceiro quartis, $Q_1$ e $Q_3$, e o intervalo $IQR=Q_3-Q_1$, e foram removidas as linhas com algum valor fora do intervalo $[Q_1-1{,}5\,IQR;\ Q_3+1{,}5\,IQR]$. Variáveis com menos de 80~\% de valores numéricos válidos ou com $IQR$ nulo não foram usadas nesse critério.
 
+Após a remoção dos valores atípicos, o fluxo de permeado, a condutividade do permeado, as temperaturas, as pressões e os indicadores GOR e SEC foram filtrados para atenuar picos isolados e ruído de medição. Em cada ponto, calcularam-se a mediana móvel centrada do sinal e a mediana móvel dos desvios absolutos em relação a ela, que corresponde a um desvio absoluto mediano (MAD)\abbrev{MAD}{Median absolute deviation} local.
+
+Os pontos cujo desvio em relação à mediana local excedeu $f$ vezes o MAD local foram considerados picos, removidos e substituídos por interpolação linear entre os pontos vizinhos. O sinal resultante foi suavizado por média móvel centrada. Nas membranas M1, M3 e M5, empregaram-se janelas de 301 pontos e $f=2{,}0$. Na M2, foram usados esses mesmos parâmetros nos primeiros 15 dias e janelas de 1.501 pontos com $f=1{,}5$ no restante do ensaio.
+
+O sinal filtrado foi armazenado em colunas próprias, e os valores originais foram preservados. As médias, as incertezas e os testes de normalidade descritos na Seção anterior foram calculados sobre o fluxo filtrado, em janelas de 5 dias. O fluxo, a condutividade do permeado e as temperaturas foram apresentados em função do tempo de operação, e as paradas e retomadas foram indicadas nos gráficos, para que os picos de condutividade após cada partida não fossem confundidos com molhamento~\cite{RuizAguirre2019PermeateQuality}.
+
+Ao final de cada ensaio, as membranas foram caracterizadas pelos mesmos procedimentos aplicados às membranas virgens, isto é, porometria de fluxo capilar, ângulo de contato, microscopia digital, MEV e EDS. A comparação entre as propriedades antes e depois da operação e a evolução dos indicadores ao longo do ensaio permite relacionar a perda de desempenho de cada membrana aos mecanismos de molhamento, \textit{fouling} e \textit{scaling}.
