@@ -1,39 +1,10 @@
-\begin{thebibliography}{121}
+\begin{thebibliography}{139}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
   \providecommand{\doi}[1]{doi: #1}\else
   \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
 \newcommand{\coppeenquote}[1]{``#1''}
-
-\bibitem[\MakeUppercase{{Aquastill}}(2025){Aquastill}]{Aquastill2025}
-\MakeUppercase{{Aquastill}}.
-\newblock \coppeenquote{{Aquastill} -- Membrane Distillation Technology}.
-  \url{https://www.aquastill.nl/}, 2025.
-\newblock Acesso em: 6 maio 2026.
-
-\bibitem[\MakeUppercase{{Tisch Scientific}}(2026){Tisch
-  Scientific}]{TischScientific}
-\MakeUppercase{{Tisch Scientific}}.
-\newblock \coppeenquote{Tisch Scientific}. 2026.
-\newblock Dispon{\' i}vel em:
-  \textless\url{https://www.tischscientific.com/}\textgreater .
-\newblock Acesso em: 09 abr. 2026.
-
-\bibitem[\MakeUppercase{de~Paoli~Mendes}\emph{ et~al.}(2026)de~Paoli~Mendes,
-  C{\'a}rdenas, Correa, e Naveira-Cotta]{DePaoliMendes2026}
-\MakeUppercase{de~Paoli~Mendes, R., C{\'a}rdenas, A.~O., Correa, A. V. d.~S.,
-  \MakeLowercase{et~al.}}
-\newblock \coppeenquote{A screening framework for membrane selection in
-  produced-water air gap membrane distillation}, \emph{Journal of Water Process
-  Engineering}, v.~94, \penalty0 pp.~111317, 2026.
-\newblock \doi{10.1016/j.jwpe.2026.111317}.
-
-\bibitem[\MakeUppercase{Hansen}(2000)Hansen]{Hansen2000}
-\MakeUppercase{Hansen, C.~M.}
-\newblock \emph{Hansen Solubility Parameters: A User's Handbook}.
-\newblock  Boca Raton, Florida, CRC Press, 2000.
-\newblock ISBN: 9780849315252.
 
 \bibitem[\MakeUppercase{Ibrahim}\emph{ et~al.}(2023)Ibrahim, Nawaz, Rout, Lim,
   Mainali, e Shahid]{Ibrahim2023}
@@ -335,7 +306,7 @@
 \bibitem[\MakeUppercase{Devold}(2013)Devold]{Devold2013}
 \MakeUppercase{Devold, H.}
 \newblock \emph{Oil and Gas Production Handbook}.
-\newblock ABB Oil and Gas, 2013.
+\newblock 3 ed. Oslo, ABB Oil and Gas, 2013.
 \newblock Dispon{\' i}vel em:
   \textless\url{https://library.e.abb.com/public/34d5b70e18f7d6c8c1257be500438ac3/Oil%20and%20gas%20production%20handbook%20ed3x0_web.pdf}\textgreater
   .
@@ -346,7 +317,7 @@
   \MakeLowercase{et~al.}}
 \newblock \emph{Oil \& Gas Produced Water Management}, v.~2, \emph{Synthesis
   Lectures on Sustainable Development}.
-\newblock 2021.
+\newblock  San Rafael, CA, Morgan \& Claypool, 2021.
 \newblock \doi{10.2200/S01003ED1V01Y202003SDE002}.
 
 \bibitem[\MakeUppercase{Alley}\emph{ et~al.}(2011)Alley, Beebe, Rodgers, e
@@ -512,6 +483,7 @@
 \MakeUppercase{Habert, A.~C., Borges, C.~P.}
 \newblock \emph{Processos de Separação por Membranas}.
 \newblock  Rio de Janeiro, E-papers, 2006.
+\newblock ISBN: 8576500838.
 
 \bibitem[\MakeUppercase{Park}\emph{ et~al.}(2017)Park, Shin, Lee, Lee, e
   Kim]{Park2017LEP}
@@ -951,6 +923,21 @@
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.1021/acsestwater.1c00496}\textgreater .
 
+\bibitem[\MakeUppercase{{Aquastill}}(2025){Aquastill}]{Aquastill2025}
+\MakeUppercase{{Aquastill}}.
+\newblock \coppeenquote{{Aquastill} -- Membrane Distillation Technology}.
+  \url{https://www.aquastill.nl/}, 2025.
+\newblock Acesso em: 6 maio 2026.
+
+\bibitem[\MakeUppercase{de~Paoli~Mendes}\emph{ et~al.}(2026)de~Paoli~Mendes,
+  C{\'a}rdenas, Correa, e Naveira-Cotta]{DePaoliMendes2026}
+\MakeUppercase{de~Paoli~Mendes, R., C{\'a}rdenas, A.~O., Correa, A. V. d.~S.,
+  \MakeLowercase{et~al.}}
+\newblock \coppeenquote{A screening framework for membrane selection in
+  produced-water air gap membrane distillation}, \emph{Journal of Water Process
+  Engineering}, v.~94, \penalty0 pp.~111317, 2026.
+\newblock \doi{10.1016/j.jwpe.2026.111317}.
+
 \bibitem[\MakeUppercase{{OMEGA Engineering}}(2025){OMEGA Engineering}]{Omega}
 \MakeUppercase{{OMEGA Engineering}}.
 \newblock \coppeenquote{Sensores pt-100}. 2025.
@@ -976,11 +963,12 @@
   \textless\url{https://www.burkert.com/en/type/8323}\textgreater .
 \newblock Acesso em: 09 abr. 2026.
 
-\bibitem[\MakeUppercase{{JUMO GmbH \& Co. KG}}(){JUMO GmbH \& Co. KG}]{JUMO}
+\bibitem[\MakeUppercase{{JUMO GmbH \& Co. KG}}(s.d.){JUMO GmbH \& Co.
+  KG}]{JUMO}
 \MakeUppercase{{JUMO GmbH \& Co. KG}}.
 \newblock \emph{{JUMO MIDAS S06} -- {OEM} pressure transmitter for low
   pressure: data sheet 401011}, v1.00 ed.
-\newblock JUMO GmbH \& Co. KG, Fulda, Germany.
+\newblock JUMO GmbH \& Co. KG, Fulda, Germany, s.d.
 \newblock Document 00554549.
 
 \bibitem[\MakeUppercase{{Bürkert Fluid Control
@@ -990,6 +978,14 @@
 \newblock Dispon{\' i}vel em:
   \textless\url{https://www.burkert.com/en/products/sensors-transmitters-and-controllers/flow}\textgreater
   .
+\newblock Acesso em: 09 abr. 2026.
+
+\bibitem[\MakeUppercase{{Tisch Scientific}}(2026){Tisch
+  Scientific}]{TischScientific}
+\MakeUppercase{{Tisch Scientific}}.
+\newblock \coppeenquote{Tisch Scientific}. 2026.
+\newblock Dispon{\' i}vel em:
+  \textless\url{https://www.tischscientific.com/}\textgreater .
 \newblock Acesso em: 09 abr. 2026.
 
 \bibitem[\MakeUppercase{Laqbaqbi}\emph{ et~al.}(2017)Laqbaqbi, Sanmartino,
@@ -1037,11 +1033,12 @@
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.1016/j.memsci.2020.118750}\textgreater .
 
-\bibitem[\MakeUppercase{{IB-FT GmbH}}(2025){IB-FT GmbH}]{IBFT2025}
+\bibitem[\MakeUppercase{{IB-FT GmbH}}(2025{\natexlab{a}}){IB-FT
+  GmbH}]{IBFT2025}
 \MakeUppercase{{IB-FT GmbH}}.
 \newblock \emph{{Operating Manual: Porometer POROLUX Revo -- PoreSmart
   Software}}, v4.2 en ed.
-\newblock {IB-FT GmbH}, Berlin, Germany, 2025.
+\newblock {IB-FT GmbH}, Berlin, Germany, 2025{\natexlab{a}}.
 \newblock Document No. V4.2EN. Last amendment: January 15, 2025. 175 p.
 
 \bibitem[\MakeUppercase{{ASTM International}}(2003){ASTM
@@ -1075,6 +1072,12 @@
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.4271/2017-01-0802}\textgreater .
 
+\bibitem[\MakeUppercase{Hansen}(2000)Hansen]{Hansen2000}
+\MakeUppercase{Hansen, C.~M.}
+\newblock \emph{Hansen Solubility Parameters: A User's Handbook}.
+\newblock  Boca Raton, Florida, CRC Press, 2000.
+\newblock ISBN: 9780849315252.
+
 \bibitem[\MakeUppercase{Yushkin}\emph{ et~al.}(2018)Yushkin, Anokhina,
   Bazhenov, Borisov, Budd, e Volkov]{Yushkin2018Hansen}
 \MakeUppercase{Yushkin, A.~A., Anokhina, T.~S., Bazhenov, S.~D.,
@@ -1096,6 +1099,99 @@
 \newblock Dispon{\' i}vel em:
   \textless\url{https://doi.org/10.1039/D0CS00097C}\textgreater .
 
+\bibitem[\MakeUppercase{{Associação Brasileira de Normas
+  Técnicas}}(2017){Associação Brasileira de Normas Técnicas}]{ISO17025}
+\MakeUppercase{{Associação Brasileira de Normas Técnicas}}.
+\newblock \coppeenquote{{ABNT NBR ISO/IEC 17025}: Requisitos gerais para a
+  competência de laboratórios de ensaio e calibração}. 2017.
+
+\bibitem[\MakeUppercase{{United States Environmental Protection
+  Agency}}(2018){United States Environmental Protection Agency}]{EPA8260D}
+\MakeUppercase{{United States Environmental Protection Agency}}.
+\newblock \coppeenquote{Method 8260D: Volatile Organic Compounds by Gas
+  Chromatography/Mass Spectrometry}. SW-846 Update VI, Revision 4, 2018.
+
+\bibitem[\MakeUppercase{{United States Environmental Protection
+  Agency}}(2007{\natexlab{a}}){United States Environmental Protection
+  Agency}]{EPA8270D}
+\MakeUppercase{{United States Environmental Protection Agency}}.
+\newblock \coppeenquote{Method 8270D: Semivolatile Organic Compounds by Gas
+  Chromatography/Mass Spectrometry}. SW-846, Revision 4, 2007{\natexlab{a}}.
+
+\bibitem[\MakeUppercase{{United States Environmental Protection
+  Agency}}(1996){United States Environmental Protection Agency}]{EPA3510C}
+\MakeUppercase{{United States Environmental Protection Agency}}.
+\newblock \coppeenquote{Method 3510C: Separatory Funnel Liquid-Liquid
+  Extraction}. SW-846, Revision 3, 1996.
+
+\bibitem[\MakeUppercase{{United States Environmental Protection
+  Agency}}(2003){United States Environmental Protection Agency}]{EPA8015D}
+\MakeUppercase{{United States Environmental Protection Agency}}.
+\newblock \coppeenquote{Method 8015D: Nonhalogenated Organics Using GC/FID}.
+  SW-846, Revision 4, 2003.
+
+\bibitem[\MakeUppercase{{United States Environmental Protection
+  Agency}}(2014){United States Environmental Protection Agency}]{EPA6020B}
+\MakeUppercase{{United States Environmental Protection Agency}}.
+\newblock \coppeenquote{Method 6020B: Inductively Coupled Plasma-Mass
+  Spectrometry}. SW-846 Update V, Revision 2, 2014.
+
+\bibitem[\MakeUppercase{Creed}\emph{ et~al.}(1994)Creed, Brockhoff, e
+  Martin]{EPA2008}
+\MakeUppercase{Creed, J.~T., Brockhoff, C.~A., Martin, T.~D.}
+\newblock \coppeenquote{Method 200.8: Determination of Trace Elements in Waters
+  and Wastes by Inductively Coupled Plasma-Mass Spectrometry}. Revision 5.4,
+  U.S. Environmental Protection Agency, 1994.
+
+\bibitem[\MakeUppercase{{United States Environmental Protection
+  Agency}}(2007{\natexlab{b}}){United States Environmental Protection
+  Agency}]{EPA3015A}
+\MakeUppercase{{United States Environmental Protection Agency}}.
+\newblock \coppeenquote{Method 3015A: Microwave Assisted Acid Digestion of
+  Aqueous Samples and Extracts}. SW-846, Revision 1, 2007{\natexlab{b}}.
+
+\bibitem[\MakeUppercase{{United States Environmental Protection
+  Agency}}(1992){United States Environmental Protection Agency}]{EPA3010A}
+\MakeUppercase{{United States Environmental Protection Agency}}.
+\newblock \coppeenquote{Method 3010A: Acid Digestion of Aqueous Samples and
+  Extracts for Total Metals for Analysis by FLAA or ICP Spectroscopy}. SW-846,
+  Revision 1, 1992.
+
+\bibitem[\MakeUppercase{{American Public Health Association}}\emph{
+  et~al.}(2023){American Public Health Association}, {American Water Works
+  Association}, e {Water Environment Federation}]{APHA2023}
+\MakeUppercase{{American Public Health Association}, {American Water Works
+  Association}, {Water Environment Federation}}.
+\newblock \emph{Standard Methods for the Examination of Water and Wastewater}.
+\newblock 24 ed. Washington, DC, APHA Press, 2023.
+
+\bibitem[\MakeUppercase{{United States Environmental Protection
+  Agency}}(2004){United States Environmental Protection Agency}]{EPA9060A}
+\MakeUppercase{{United States Environmental Protection Agency}}.
+\newblock \coppeenquote{Method 9060A: Total Organic Carbon}. SW-846, Revision
+  1, 2004.
+
+\bibitem[\MakeUppercase{{United States Environmental Protection
+  Agency}}(1983){United States Environmental Protection Agency}]{EPA3502}
+\MakeUppercase{{United States Environmental Protection Agency}}.
+\newblock \coppeenquote{Method 350.2: Nitrogen, Ammonia (Colorimetric,
+  Titrimetric, Potentiometric Distillation Procedure)}. Methods for Chemical
+  Analysis of Water and Wastes, EPA-600/4-79-020, 1983.
+
+\bibitem[\MakeUppercase{{United States Environmental Protection
+  Agency}}(1980){United States Environmental Protection Agency}]{EPA903}
+\MakeUppercase{{United States Environmental Protection Agency}}.
+\newblock \coppeenquote{Method 903.0: Alpha-Emitting Radium Isotopes in
+  Drinking Water}. Prescribed Procedures for Measurement of Radioactivity in
+  Drinking Water, EPA-600/4-80-032, 1980.
+
+\bibitem[\MakeUppercase{{Associação Brasileira de Normas
+  Técnicas}}(2020){Associação Brasileira de Normas Técnicas}]{ABNT15350}
+\MakeUppercase{{Associação Brasileira de Normas Técnicas}}.
+\newblock \coppeenquote{{ABNT NBR 15350}: Ecotoxicologia aquática --
+  Toxicidade crônica de curta duração -- Método de ensaio com
+  ouriço-do-mar (Echinodermata: Echinoidea)}. 2020.
+
 \bibitem[\MakeUppercase{Sharqawy}\emph{ et~al.}(2010)Sharqawy, Lienhard~V, e
   Zubair]{Sharqawy2010}
 \MakeUppercase{Sharqawy, M.~H., Lienhard~V, J.~H., Zubair, S.~M.}
@@ -1114,6 +1210,36 @@
   \emph{Industrial \& Engineering Chemistry Research}, v.~53, n.~6, \penalty0
   pp.~2498--2508, 2014.
 \newblock \doi{10.1021/ie4033999}.
+
+\bibitem[\MakeUppercase{Hampel}(1974)Hampel]{Hampel1974}
+\MakeUppercase{Hampel, F.~R.}
+\newblock \coppeenquote{The influence curve and its role in robust estimation},
+  \emph{Journal of the American Statistical Association}, v.~69, n. 346,
+  \penalty0 pp.~383--393, 1974.
+\newblock \doi{10.1080/01621459.1974.10482962}.
+
+\bibitem[\MakeUppercase{Pearson}\emph{ et~al.}(2016)Pearson, Neuvo, Astola, e
+  Gabbouj]{Pearson2016Hampel}
+\MakeUppercase{Pearson, R.~K., Neuvo, Y., Astola, J., \MakeLowercase{et~al.}}
+\newblock \coppeenquote{Generalized {Hampel} filters}, \emph{EURASIP Journal on
+  Advances in Signal Processing}, v.~2016, \penalty0 pp.~87, 2016.
+\newblock \doi{10.1186/s13634-016-0383-6}.
+
+\bibitem[\MakeUppercase{Andronov}(2020)Andronov]{Andronov2020}
+\MakeUppercase{Andronov, I.~L.}
+\newblock \coppeenquote{Advanced time series analysis of generally irregularly
+  spaced signals: beyond the oversimplified methods}. In: {\v{S}}koda, P.,
+  Adam, F. (Eds.), \emph{Knowledge Discovery in Big Data from Astronomy and
+  Earth Observation}, Elsevier, pp. 191--224, Amsterdam, 2020.
+\newblock ISBN: 978-0-12-819154-5.
+
+\bibitem[\MakeUppercase{Leys}\emph{ et~al.}(2013)Leys, Ley, Klein, Bernard, e
+  Licata]{Leys2013MAD}
+\MakeUppercase{Leys, C., Ley, C., Klein, O., \MakeLowercase{et~al.}}
+\newblock \coppeenquote{Detecting outliers: Do not use standard deviation
+  around the mean, use absolute deviation around the median}, \emph{Journal of
+  Experimental Social Psychology}, v.~49, n.~4, \penalty0 pp.~764--766, 2013.
+\newblock \doi{10.1016/j.jesp.2013.03.013}.
 
 \bibitem[\MakeUppercase{{INMETRO}}(2012){INMETRO}]{INMETRO_GUM2012}
 \MakeUppercase{{INMETRO}}.
@@ -1134,6 +1260,37 @@
 \newblock \emph{An Introduction to the Bootstrap}.
 \newblock  New York, Chapman \& Hall/CRC, 1993.
 \newblock \doi{10.1201/9780429246593}.
+
+\bibitem[\MakeUppercase{{IB-FT GmbH}}(2025{\natexlab{b}}){IB-FT
+  GmbH}]{PXRevoCert}
+\MakeUppercase{{IB-FT GmbH}}.
+\newblock \coppeenquote{{Components calibration certificate, Porolux Revo S/N
+  363}}. Certificados de calibração Bronkhorst BHT347/8653579, BHT505/8533161
+  e BHT507/8514184 e protocolos burster 8227-4500, 8227-5005 e 8227-5050,
+  2025{\natexlab{b}}.
+
+\bibitem[\MakeUppercase{Shapiro} e \MakeUppercase{Wilk}(1965)Shapiro e
+  Wilk]{ShapiroWilk1965}
+\MakeUppercase{Shapiro, S.~S., Wilk, M.~B.}
+\newblock \coppeenquote{An analysis of variance test for normality (complete
+  samples)}, \emph{Biometrika}, v.~52, n. 3--4, \penalty0 pp.~591--611, 1965.
+\newblock \doi{10.1093/biomet/52.3-4.591}.
+
+\bibitem[\MakeUppercase{D'Agostino} e \MakeUppercase{Pearson}(1973)D'Agostino e
+  Pearson]{DAgostinoPearson1973}
+\MakeUppercase{D'Agostino, R., Pearson, E.~S.}
+\newblock \coppeenquote{Tests for departure from normality. {Empirical} results
+  for the distributions of $b_2$ and $\sqrt{b_1}$}, \emph{Biometrika}, v.~60,
+  n.~3, \penalty0 pp.~613--622, 1973.
+\newblock \doi{10.1093/biomet/60.3.613}.
+
+\bibitem[\MakeUppercase{Anderson} e \MakeUppercase{Darling}(1954)Anderson e
+  Darling]{AndersonDarling1954}
+\MakeUppercase{Anderson, T.~W., Darling, D.~A.}
+\newblock \coppeenquote{A test of goodness of fit}, \emph{Journal of the
+  American Statistical Association}, v.~49, n. 268, \penalty0 pp.~765--769,
+  1954.
+\newblock \doi{10.1080/01621459.1954.10501232}.
 
 \bibitem[\MakeUppercase{K{\"u}nsch}(1989)K{\"u}nsch]{Kunsch1989}
 \MakeUppercase{K{\"u}nsch, H.~R.}
@@ -1157,35 +1314,5 @@
   the dependent bootstrap'' by {D}. {P}olitis and {H}. {W}hite},
   \emph{Econometric Reviews}, v.~28, n.~4, \penalty0 pp.~372--375, 2009.
 \newblock \doi{10.1080/07474930802459016}.
-
-\bibitem[\MakeUppercase{Andronov}(2020)Andronov]{Andronov2020}
-\MakeUppercase{Andronov, I.~L.}
-\newblock \coppeenquote{Advanced time series analysis of generally irregularly
-  spaced signals: beyond the oversimplified methods}. In: {\v{S}}koda, P.,
-  Adam, F. (Eds.), \emph{Knowledge Discovery in Big Data from Astronomy and
-  Earth Observation}, Elsevier, pp. 191--224, Amsterdam, 2020.
-\newblock ISBN: 978-0-12-819154-5.
-
-\bibitem[\MakeUppercase{Hampel}(1974)Hampel]{Hampel1974}
-\MakeUppercase{Hampel, F.~R.}
-\newblock \coppeenquote{The influence curve and its role in robust estimation},
-  \emph{Journal of the American Statistical Association}, v.~69, n. 346,
-  \penalty0 pp.~383--393, 1974.
-\newblock \doi{10.1080/01621459.1974.10482962}.
-
-\bibitem[\MakeUppercase{Pearson}\emph{ et~al.}(2016)Pearson, Neuvo, Astola, e
-  Gabbouj]{Pearson2016Hampel}
-\MakeUppercase{Pearson, R.~K., Neuvo, Y., Astola, J., \MakeLowercase{et~al.}}
-\newblock \coppeenquote{Generalized {Hampel} filters}, \emph{EURASIP Journal on
-  Advances in Signal Processing}, v.~2016, \penalty0 pp.~87, 2016.
-\newblock \doi{10.1186/s13634-016-0383-6}.
-
-\bibitem[\MakeUppercase{Leys}\emph{ et~al.}(2013)Leys, Ley, Klein, Bernard, e
-  Licata]{Leys2013MAD}
-\MakeUppercase{Leys, C., Ley, C., Klein, O., \MakeLowercase{et~al.}}
-\newblock \coppeenquote{Detecting outliers: Do not use standard deviation
-  around the mean, use absolute deviation around the median}, \emph{Journal of
-  Experimental Social Psychology}, v.~49, n.~4, \penalty0 pp.~764--766, 2013.
-\newblock \doi{10.1016/j.jesp.2013.03.013}.
 
 \end{thebibliography}

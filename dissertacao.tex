@@ -2,6 +2,13 @@
 \documentclass[msc,numbers]{coppe} %% Mestrado: "msc"; Doutorado: "dsc";
 
 % ============================================================
+% MARGENS
+% ============================================================
+% A classe coppe usa 3,0 cm nas margens esquerda e direita.
+% Margens laterais reduzidas a pedido do orientador.
+\geometry{left=2.5cm,right=2.0cm}
+
+% ============================================================
 % FONTE TIMES
 % ============================================================
 % Compilação com pdfLaTeX
@@ -21,7 +28,6 @@
 % ============================================================
 % DEMAIS PACOTES
 % ============================================================
-\usepackage[hidelinks]{hyperref}
 \usepackage{xcolor}
 \usepackage{float}
 \usepackage{indentfirst}
@@ -33,7 +39,17 @@
 \usepackage{booktabs}
 \usepackage{array}
 
+% ============================================================
+% LEGENDAS DE FIGURAS E TABELAS
+% ============================================================
+% Legendas centralizadas e espaço entre a legenda e a tabela
+\usepackage{caption}
+\captionsetup{justification=centering}
+\captionsetup[table]{position=top,skip=10pt}
+\captionsetup[figure]{skip=8pt}
 
+% hyperref deve ser carregado por último
+\usepackage[hidelinks]{hyperref}
 
 \makelosymbols
 \makeloabbreviations
@@ -87,6 +103,9 @@
   \printlosymbols
   \printloabbreviations
 
+  % Tabela de nomenclatura em página separada
+  \input{Chapters/000AcknowledgmentAndAbstract/02Nomenclatura}
+
   \mainmatter
 
   \input{Chapters/001Introduction/Introduction}
@@ -106,6 +125,8 @@
 
   \renewenvironment{thebibliography}[1]
      {\chapter*{\bibname}
+      \phantomsection
+      \addcontentsline{toc}{chapter}{\bibname}
       \list{\@biblabel{\@arabic\c@enumiv}}
            {
             \settowidth\labelwidth{\@biblabel{#1}}

@@ -2,29 +2,41 @@
 \begin{theglossary}
   \makeatletter
   \item [AGMD] Air gap membrane distillation, p. \hyperpage{2}
-  \item [COT] Carbono orgânico total, p. \hyperpage{34}
+  \item [CG-DIC] Cromatografia gasosa com detector de ionização em chama, p. 
+		\hyperpage{35}
+  \item [CG-EM] Cromatografia gasosa acoplada à espectrometria de massas, p. 
+		\hyperpage{34}
+  \item [COT] Carbono orgânico total, p. \hyperpage{32}
   \item [DCMD] Direct contact membrane distillation, p. \hyperpage{2}
-  \item [EDS] Energy dispersive X-ray spectroscopy, p. \hyperpage{28}
-  \item [EDTA] Ethylenediaminetetraacetic Acid, p. \hyperpage{19}
+  \item [EDS] Energy dispersive X-ray spectroscopy, p. \hyperpage{26}
+  \item [EDTA] Ethylenediaminetetraacetic Acid, p. \hyperpage{18}
   \item [GOR] Gain output ratio, p. \hyperpage{14}
-  \item [HSP] Hansen solubility parameters, p. \hyperpage{32}
+  \item [GUM] Guide to the expression of uncertainty in measurement, p. 
+		\hyperpage{39}
+  \item [HSP] Hansen solubility parameters, p. \hyperpage{30}
   \item [HVAC] Heating, ventilation and air conditioning, p. 
-		\hyperpage{25}
-  \item [IBC] Intermediate bulk container, p. \hyperpage{40}
+		\hyperpage{23}
+  \item [IBC] Intermediate bulk container, p. \hyperpage{38}
+  \item [IC95] Intervalo de confiança de 95~\%, p. \hyperpage{39}
+  \item [ICP-MS] Inductively coupled plasma mass spectrometry, p. 
+		\hyperpage{35}
   \item [IJR] Índice de rejeição instantânea de íons, p. 
-		\hyperpage{36}
+		\hyperpage{37}
+  \item [LQ] Limite de quantificação, p. \hyperpage{33}
   \item [LabMEMS] Laboratório de Nano e Microfluídica e Microssistemas, p. 
-		\hyperpage{43}
-  \item [MAD] Median absolute deviation, p. \hyperpage{41}
-  \item [MEV] Microscopia eletrônica de varredura, p. \hyperpage{28}
-  \item [PE] Polyethylene, p. \hyperpage{20}
+		\hyperpage{46}
+  \item [MAD] Median absolute deviation, p. \hyperpage{38}
+  \item [MEV] Microscopia eletrônica de varredura, p. \hyperpage{26}
+  \item [PE] Polyethylene, p. \hyperpage{19}
   \item [PGMD] Permeate gap membrane distillation, p. \hyperpage{10}
-  \item [PTFE] Polytetrafluoroethylene, p. \hyperpage{16}
+  \item [PTFE] Polytetrafluoroethylene, p. \hyperpage{15}
   \item [PVDF-co-HFP] Poly(vinylidene fluoride-co-hexafluoropropylene), p. 
-		\hyperpage{19}
-  \item [PVDF] Polyvinylidene Fluoride, p. \hyperpage{16}
+		\hyperpage{18}
+  \item [PVDF] Polyvinylidene Fluoride, p. \hyperpage{15}
   \item [SGMD] Sweeping gas membrane distillation, p. \hyperpage{10}
-  \item [TDS] Total Dissolved Solids, p. \hyperpage{20}
+  \item [SMEWW] Standard Methods for the Examination of Water and Wastewater, p. 
+		\hyperpage{35}
+  \item [TDS] Total Dissolved Solids, p. \hyperpage{19}
   \item [V-AGMD] Vacuum air gap membrane distillation, p. 
 		\hyperpage{10}
   \item [VMD] Vacuum membrane distillation, p. \hyperpage{10}

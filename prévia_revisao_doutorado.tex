@@ -1,0 +1,127 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+
+\title{Ultrassom aplicado à destilação por membranas: revisão crítica e protocolo sistemático}
+\author{}
+\date{16 de dezembro de 2026}
+
+\begin{document}
+\maketitle
+
+\section{Ultrassom aplicado à destilação por membranas}
+
+Como complemento ao levantamento sobre água de produção, foi realizada em 16/12/2026 uma busca temática exploratória na ScienceDirect, combinando \textit{ultrasound}, \textit{sonication} e \textit{membrane distillation}, e ampliada com \textit{ultrasonic vibration}, \textit{fouling}, \textit{scaling} e \textit{membrane distillation crystallization}. Crossref e OpenAlex foram consultados para descoberta de registros e conferência de metadados. Essa etapa não teve estratégia integralmente registrada, exportação e deduplicação de resultados ou triagem documentada; portanto, não constitui uma revisão sistemática concluída e seus resultados não são usados para calcular contagens de seleção. A seção seguinte estabelece um protocolo reproduzível para completar essa revisão. Até sua execução e documentação, o texto deve ser entendido como síntese crítica preliminar, sujeita a atualização. A literatura identificada investiga o ultrassom para intensificar transferência de calor e massa, reduzir depósitos e viabilizar configurações sem contato direto entre alimentação e membrana; esses estudos são pertinentes ao controle de polarização, \textit{fouling} e \textit{scaling}, mas não demonstram, por si sós, desempenho em água de produção real~\cite{Wang2024UltrasoundMembraneReview}.
+
+\subsection{Protocolo da revisão sistemática}
+
+\paragraph{Pergunta e objetivos.} A pergunta estruturada é: em processos de destilação por membranas (MD), que efeitos a aplicação de ultrassom, em comparação com operação equivalente sem ultrassom ou com uma condição de referência, exerce sobre produtividade, qualidade do permeado, polarização, incrustação, molhamento, integridade da membrana e consumo de energia? Serão também descritas as configurações de MD, as características da alimentação, os parâmetros acústicos e a duração dos ensaios. Não será pressuposta comparabilidade suficiente para meta-análise.
+
+\paragraph{Fontes e cobertura.} A busca principal deverá ser executada em Scopus e Web of Science, se houver acesso institucional, e complementada por Engineering Village/Compendex e ScienceDirect. OpenAlex e Crossref serão fontes suplementares de descoberta e verificação bibliográfica, não substitutos silenciosos das bases de indexação. A busca de citações para frente e para trás será feita nos estudos incluídos e nas revisões relevantes. Google Scholar poderá ser usado como busca complementar de literatura cinzenta, registrando-se a consulta e o limite de resultados examinados. A indisponibilidade de qualquer fonte será informada nominalmente; não se afirmará cobertura de uma base que não tenha sido efetivamente consultada.
+
+\paragraph{Estratégia de busca.} A consulta-base combina sinônimos da tecnologia e da intervenção, sem restringir por ano, idioma ou desfecho. A sintaxe será adaptada à plataforma, preservando-se a lógica abaixo nos campos de título, resumo e palavras-chave quando disponíveis:
+\begin{quote}\small\ttfamily\sloppy
+("membrane distillation" OR "membrane distillation crystallization" OR AGMD OR DCMD OR VMD OR "vacuum membrane distillation" OR "air gap membrane distillation" OR "direct contact membrane distillation" OR "non-contact membrane distillation")\\
+AND\\
+(ultrasound OR ultrasonic OR ultrasonication OR sonication OR "acoustic cavitation" OR "ultrasonic vibration")
+\end{quote}
+Serão executadas, adicionalmente, consultas de sensibilidade combinando cada termo de MD com \textit{fouling}, \textit{scaling}, \textit{cleaning}, \textit{crystallization}, \textit{wetting}, \textit{microbubble} e \textit{stripping}, além de variantes ortográficas e truncamentos aceitos por cada base. A estratégia final, exatamente como executada em cada plataforma, incluindo campos, filtros, data, total recuperado e formato de exportação, deverá ser preservada em um registro de busca antes da triagem. Não serão aplicados filtros de tipo de documento ou idioma na recuperação inicial.
+
+\paragraph{Elegibilidade.} Serão incluídos estudos primários experimentais ou de modelagem que: (a) avaliem MD, incluindo DCMD, AGMD, VMD, SGMD, configurações sem contato e MD com cristalização; (b) apliquem ultrassom/sonicação como intervenção durante a operação, limpeza ou pré-tratamento integrado; e (c) relatem ao menos um resultado de desempenho, separação, incrustação, molhamento, limpeza, energia ou integridade. Estudos híbridos (por exemplo, stripping ultrassônico seguido de MD) serão incluídos em uma categoria própria somente quando o desempenho da etapa de MD for reportado. Serão aceitos artigos completos revisados por pares, trabalhos completos de congresso e teses/dissertações com método e resultados verificáveis, sem restrição de idioma ou data; quando necessário, será registrada a tradução usada na triagem.
+
+Serão excluídos: revisões e editoriais da síntese de efeitos (mas poderão apoiar busca por citações); estudos de ultrassom em processos de membrana que não sejam MD; estudos de MD sem intervenção ultrassônica; resumos sem texto integral ou dados metodológicos suficientes; e ultrassom empregado exclusivamente como técnica diagnóstica/monitoramento (por exemplo, UTDR), sem intervenção de processo. A limpeza ultrassônica será elegível, mas analisada separadamente da sonicação durante a operação; estudos de MD-cristalização e sistemas híbridos também serão estratos separados, evitando comparações indevidas.
+
+\paragraph{Triagem e rastreabilidade.} Os registros serão exportados com título, autores, ano, DOI, resumo, fonte e identificador da base, e deduplicados primeiro por DOI normalizado e depois por título/autoria, com conferência manual dos casos ambíguos. Dois revisores deverão avaliar independentemente título/resumo e, em seguida, texto integral. Divergências serão resolvidas por consenso ou por terceiro avaliador. Se a execução for feita por um único revisor, isso será declarado como limitação e uma amostra será reavaliada após intervalo; não se descreverá triagem independente. Para cada exclusão em texto integral será anotado um motivo principal predefinido: tecnologia não MD; ausência de intervenção ultrassônica; desfecho MD não reportado; publicação secundária; texto integral/dados insuficientes; ou duplicata/publicação sobreposta. O fluxo será reportado conforme PRISMA 2020, com números obtidos do arquivo de triagem, sem estimativas retrospectivas.
+
+\paragraph{Extração e síntese.} Será preenchida uma planilha-padrão com referência/DOI, país, tipo de publicação, configuração de MD, membrana e módulo, composição e temperatura da alimentação, objetivo e modo de aplicação do ultrassom, frequência, potência/intensidade, amplitude, posição e acoplamento do transdutor, regime contínuo/pulsado, controles, duração, fluxo, rejeição/qualidade do permeado, evidência de fouling/scaling/molhamento, limpeza/recuperação, dano à membrana, energia acústica e incertezas. Valores medidos serão separados de previsões de modelo; comparações percentuais terão denominador explicitado. Quando faltarem dados, será registrado “não reportado”, sem imputação. A síntese será narrativa e estratificada por função do ultrassom (intensificação, mitigação durante operação, limpeza, pré-tratamento/híbrido), configuração e tipo de alimentação. A avaliação crítica considerará controles, replicação, caracterização acústica, duração, balanço energético, qualidade do permeado e verificação de integridade; será apresentada por domínio, sem converter uma lista ad hoc em escore validado.
+
+\paragraph{Estado e transparência.} Este protocolo ainda não foi registrado em repositório público e a busca/triagem sistemáticas não foram concluídas nesta versão. As consultas exploratórias realizadas anteriormente não fornecem totais reproduzíveis para o fluxograma. Antes de chamar o trabalho de revisão sistemática concluída, deverão ser anexados o log integral das buscas, o conjunto deduplicado, as decisões de triagem, os motivos de exclusão em texto integral, a planilha de extração e as contagens PRISMA. A ausência de acesso a bases comerciais e qualquer desvio do protocolo deverão ser explicitados.
+
+\subsection{Mecanismos de intensificação e controle de depósitos}
+
+O efeito do ultrassom depende da frequência, potência acústica, amplitude, posição do transdutor e meio de acoplamento. Em líquidos, a irradiação pode gerar escoamento acústico (\textit{acoustic streaming}), cavitação e microcorrentes associadas ao movimento ou colapso de bolhas. O escoamento acústico renova o fluido próximo à superfície, enquanto a cavitação pode produzir perturbações locais mais intensas. Em conjunto, esses efeitos podem reduzir a espessura da camada limite, atenuar a polarização de temperatura e concentração, elevar a transferência de massa e dificultar a adesão ou o crescimento de depósitos~\cite{Naji2021UltrasoundReview,Bamasag2021UltrasoundSVMd}.
+
+Esses mecanismos não devem ser tratados como equivalentes em qualquer equipamento. A ocorrência de cavitação depende de a pressão acústica superar um limiar que varia com as propriedades do líquido e com as condições de operação. Em AGMD, por exemplo, a aplicação direta de baixa potência pode produzir principalmente escoamento acústico, sem cavitação mensurável; em sistemas submersos de VMD, os resultados em função da frequência foram compatíveis com a cavitação como mecanismo dominante~\cite{Naji2020AGMD,Bamasag2021UltrasoundSVMd}. Assim, atribuir todo aumento de fluxo à cavitação sem caracterização do campo acústico pode levar a interpretações incorretas.
+
+\subsection{Evidências experimentais em diferentes configurações}
+
+Os primeiros trabalhos em AGMD e DCMD demonstraram que a irradiação pode aumentar o fluxo, embora o ganho dependa do arranjo do transdutor e das condições de operação. Em AGMD, Zhu~\textit{et al.} reportaram aumento de até 25~\% no fluxo de permeado e associaram o resultado à redução da polarização de temperatura. Em DCMD, Hou~\textit{et al.} avaliaram a integração do ultrassom ao módulo e relataram ganhos de fluxo que variaram com os parâmetros operacionais~\cite{Zhu1999UltrasoundAGMD,Hou2015UltrasoundDCMD}. Esses resultados iniciais sustentaram estudos posteriores que passaram a examinar também a incrustação e a energia requerida.
+
+Para AGMD, Naji~\textit{et al.} acoplaram transdutores de baixa potência aos espaçadores metálicos do módulo e trataram água subterrânea e rejeito de osmose reversa. Após 70~h de operação com redução de aproximadamente metade do fluxo, a aplicação de ultrassom removeu depósitos de sílica e cálcio; a limpeza e a intensificação de transferência de massa, em conjunto, chegaram a duplicar o fluxo em relação à condição de membrana incrustada. A rejeição permaneceu acima de 99~\% e as análises de superfície não indicaram dano nas condições testadas~\cite{Naji2020AGMD}. O resultado é particularmente relevante para AGMD por demonstrar acoplamento externo ao módulo, mas as alimentações ensaiadas não eram água de produção e a ausência de dano vale apenas para a faixa de potência e a duração avaliadas.
+
+Em DCMD, Janajreh~\textit{et al.} combinaram experimentos com modelagem para estudar a sonicação da alimentação. No ensaio experimental reportado, o fluxo aumentou de 4,25 para cerca de 8,1~$Lm^{-2}h^{-1}$, um ganho próximo de 90~\%, para intensidade de 0,452~$Wcm^{-2}$ e diferença de temperatura de 50~$^\circ$C. Os autores relacionaram o aumento à mistura induzida pelo ultrassom e à diminuição das camadas limite térmica e hidrodinâmica; as previsões numéricas devem ser distinguidas dos valores medidos experimentalmente~\cite{Janajreh2022SonicatedDCMD}. O ganho expressivo de fluxo, entretanto, não estabelece isoladamente a viabilidade energética: a potência do transdutor deve ser contabilizada junto à energia térmica, ao bombeamento e à produção de permeado.
+
+Em VMD submersa, Bamasag~\textit{et al.} observaram aumento de até 24~\% no fluxo com ultrassom de baixa potência, em relação à operação sem agitação acústica. Nos ensaios de curta duração, o efeito aumentou com a potência e com a concentração salina e foi mais pronunciado em frequência menor. Em testes de aproximadamente 15--16~h com solução sintética concentrada de NaCl, a operação intermitente limitou a queda de fluxo e a deposição de cristais em comparação ao controle, sem evidência de molhamento nas condições testadas. Os autores também calcularam melhora no consumo específico de energia para o sistema de bancada, mas ressaltaram a necessidade de avaliar alimentações com sólidos suspensos e incrustantes mais complexas~\cite{Bamasag2021UltrasoundSVMd}. Portanto, os resultados não equivalem a uma validação prolongada com água de produção.
+
+Uma abordagem distinta é a destilação por membranas sem contato (NCMD), na qual o ultrassom produz uma névoa fina e uma coluna de líquido no lado da alimentação, enquanto a separação física reduz o contato direto de contaminantes com a membrana. Em um estudo experimental, Myagmarsukh~\textit{et al.} obtiveram fluxo de até 6,3~$kgm^{-2}h^{-1}$ a 60~$^\circ$C, com corrente de 600~mA e vazão de alimentação de 1,0~$Lmin^{-1}$, 8,4 vezes o valor da condição sem ultrassom. Em operação total de 87~h com água do mar real, a rejeição permaneceu em 99,99~\% e o ângulo de contato da membrana variou pouco; contudo, o fluxo normalizado caiu entre 6 e 38~\% nos ensaios com salinidades iniciais crescentes~\cite{Myagmarsukh2024NCMD}. O trabalho mostra potencial para reduzir a exposição da membrana aos contaminantes, mas o alto consumo específico de energia informado para a unidade de bancada e a queda de fluxo impedem interpretar o aumento relativo como prova de viabilidade em escala industrial.
+
+Em estudo posterior de NCMD assistida por ultrassom e microbolhas, Myagmarsukh~\textit{et al.} reportaram fluxo máximo de 2,54~$kgm^{-2}h^{-1}$ com água do mar, cerca de 22~\% superior à condição de comparação sem geração de microbolhas, além de redução estimada da resistência à transferência de massa. A interpretação proposta é que as microbolhas e a névoa encurtam o percurso efetivo do vapor no espaçamento de ar. Os autores indicam como etapas futuras a visualização direta dos fenômenos e testes de longa duração para avaliar incrustação, molhamento e estabilidade~\cite{Myagmarsukh2026NCMD}. Como a comparação envolve a contribuição de microbolhas dentro de um processo já assistido por ultrassom, ela não deve ser apresentada como aumento de 22~\% devido exclusivamente ao ultrassom.
+
+\subsection{O que os estudos adicionais acrescentam}
+
+Uma linha de pesquisa procura transmitir vibração ao próprio espaçador do módulo, em vez de irradiar diretamente todo o volume de alimentação. Al-Juboori~\textit{et al.} combinaram modelagem e experimentação em AGMD com espaçadores vibrados ultrassonicamente, usando potência ultrassônica de 3,5--30~W e alimentações de água subterrânea e rejeito de osmose reversa. Após 35~h, o fluxo havia diminuído em cerca de 30~\% e 40~\%, respectivamente; uma aplicação de ultrassom por 15~min foi associada a melhorias de fluxo de até 400~\% e 250~\% nas duas alimentações. Esses percentuais devem ser lidos como recuperação relativa à condição incrustada reportada, e não como ganho líquido sobre uma condição limpa ou como eficiência energética do processo~\cite{Aljuboori2021UltrasonicSpacers}. Em termos de engenharia, a configuração torna explícita uma variável de projeto frequentemente subentendida: a potência elétrica consumida pelo transdutor deve ser relacionada ao ganho de produtividade, e não apenas à intensidade acústica nominal. Sua comparação com sistemas de sonicação direta exige informar a potência efetivamente transmitida, a área tratada e o consumo específico de energia.
+
+Também há trabalhos que isolam classes distintas de depósitos em DCMD. Hou~\textit{et al.} estudaram irradiação ultrassônica durante a formação de incrustação de sílica e, em outro trabalho, o controle de deposição de albumina sérica bovina (BSA), modelo de componente orgânico~\cite{Hou2016SilicaMD,Hou2017BsaMD}. Esses estudos complementam resultados de recuperação de membranas já incrustadas: sugerem que a avaliação deve separar prevenção/retardo da deposição, remoção de camada formada e intensificação instantânea de fluxo. São desfechos diferentes, e um aumento de fluxo durante a sonicação não demonstra, isoladamente, limpeza duradoura ou manutenção da rejeição.
+
+O ultrassom também foi associado à destilação por membranas com cristalização para recuperação conjunta de água e NaCl em soluções hipersalinas~\cite{Zhao2022UltrasoundMDC}. Essa aplicação é adjacente, mas não intercambiável com a dessalinização convencional: a formação e a retirada deliberada de cristais fazem parte do objetivo do processo e modificam os critérios de desempenho. Portanto, seus resultados podem informar a interação entre acústica, supersaturação e sólidos, mas não devem ser usados diretamente como evidência de controle de \textit{fouling} em AGMD de água de produção. A revisão crítica de Wang~\textit{et al.} reforça a amplitude das aplicações ultrassônicas em tecnologias de membrana, embora a evidência específica para MD permaneça concentrada em poucos arranjos e condições de bancada~\cite{Wang2024UltrasoundMembraneReview}.
+
+Em conjunto, a literatura ampliada sugere três funções que precisam ser avaliadas separadamente: (i) intensificação hidrodinâmica e redução de polarização durante a operação; (ii) mitigação ou remoção de depósitos, com a distinção entre incrustantes inorgânicos e matéria orgânica; e (iii) assistência a configurações especiais, como NCMD e cristalização. A comparação quantitativa entre artigos é limitada por diferenças de configuração, frequência, potência, modo contínuo ou pulsado, localização do transdutor, composição da alimentação e duração dos ensaios. Sem normalização energética e descrição do campo acústico, percentuais de aumento de fluxo entre estudos não representam uma classificação confiável de desempenho.
+
+\subsection{Limitações e pertinência para água de produção}
+
+Os estudos mostram que o ultrassom pode elevar o fluxo, retardar incrustações ou recuperar parcialmente o desempenho de membranas incrustadas, mas os ganhos dependem do acoplamento acústico e não crescem necessariamente de forma linear com a potência. Aumentar a intensidade pode ampliar o consumo elétrico, dissipar energia como calor e, em determinadas condições, provocar vibração excessiva, alteração dos poros ou perda de integridade da membrana. Por isso, fluxo, rejeição de sais, condutividade do permeado, morfologia, hidrofobicidade e consumo de energia devem ser avaliados em conjunto, tanto durante a aplicação contínua quanto após ciclos de limpeza~\cite{Naji2020AGMD,Bamasag2021UltrasoundSVMd,Naji2021UltrasoundReview}.
+
+Para a água de produção, a principal lacuna é a transferência dos resultados obtidos com NaCl, água do mar, água subterrânea e rejeito de osmose reversa para uma matriz que combina óleo, surfactantes, matéria orgânica, sólidos, metais e sais incrustantes. Em particular, o ultrassom pode desprender depósitos, mas isso não garante que o material removido seja levado para fora do módulo nem que o processo não aumente a emulsificação de óleo ou a exposição da membrana a agentes tensoativos. Também não se deve presumir que a redução de incrustação evite o molhamento provocado por compostos de baixa tensão superficial, já identificado como um risco para essa matriz.
+
+Assim, a literatura sustenta o ultrassom como estratégia potencial de intensificação e limpeza em MD, mas não permite concluir que ele resolva os modos de falha observados no tratamento de água de produção. Para AGMD, que é o foco desta dissertação, a evidência direta mais próxima é o uso de água salina desafiadora, e não de água de produção real. São necessários ensaios comparativos de longa duração em AGMD, com água real e mimetizada, diferentes condições acústicas e balanço energético completo, acompanhando simultaneamente o fluxo, a qualidade do permeado, o destino dos depósitos e as alterações da membrana.
+
+\bibliographystyle{plainnat}
+\begin{thebibliography}{99}
+\bibitem[Naji et~al.(2021)Naji, Al-juboori, and Ghaffour]{Naji2021UltrasoundReview}
+Naji, O., R. A. Al-juboori, and N. Ghaffour. Ultrasound-assisted membrane technologies for fouling control and performance improvement: A review. \emph{Journal of Water Process Engineering}, 43:102268, 2021. doi:10.1016/j.jwpe.2021.102268.
+
+\bibitem[Zhu et~al.(1999)Zhu et~al.]{Zhu1999UltrasoundAGMD}
+Zhu, C., G. L. Liu, C. S. Cheung, C. W. Leung, and Z. C. Zhu. Ultrasonic stimulation on enhancement of air gap membrane distillation. \emph{Journal of Membrane Science}, 161(1--2):85--93, 1999. doi:10.1016/S0376-7388(99)00105-2.
+
+\bibitem[Hou et~al.(2015)Hou et~al.]{Hou2015UltrasoundDCMD}
+Hou, D., G. Dai, H. Fan, H. Huang, and J. Wang. An ultrasonic assisted direct contact membrane distillation hybrid process for desalination. \emph{Journal of Membrane Science}, 476:59--67, 2015. doi:10.1016/j.memsci.2014.11.028.
+
+\bibitem[Naji et~al.(2020)Naji et~al.]{Naji2020AGMD}
+Naji, O., R. A. Al-juboori, L. Bowtell, A. Alpatova, and N. Ghaffour. Direct contact ultrasound for fouling control and flux enhancement in air-gap membrane distillation. \emph{Ultrasonics Sonochemistry}, 61:104816, 2020. doi:10.1016/j.ultsonch.2019.104816.
+
+\bibitem[Bamasag et~al.(2021)Bamasag et~al.]{Bamasag2021UltrasoundSVMd}
+Bamasag, A., H. Daghooghi-Mobarakeh, T. Alqahtani, and P. Phelan. Performance enhancement of a submerged vacuum membrane distillation (S-VMD) system using low-power ultrasound. \emph{Journal of Membrane Science}, 621:119004, 2021. doi:10.1016/j.memsci.2020.119004.
+
+\bibitem[Janajreh et~al.(2022)Janajreh et~al.]{Janajreh2022SonicatedDCMD}
+Janajreh, I., U. Ali, and M. Hawwa. Sonicated direct contact membrane distillation: Influence of sonication parameters. \emph{Desalination}, 533:115779, 2022. doi:10.1016/j.desal.2022.115779.
+
+\bibitem[Myagmarsukh et~al.(2024)Myagmarsukh et~al.]{Myagmarsukh2024NCMD}
+Myagmarsukh, Z., Y.-B. Kim, M.-G. Ham, H. Ji, and Y.-D. Kim. Development and performance investigation of a novel ultrasonic-assisted non-contact membrane distillation process to prevent membrane fouling. \emph{Desalination}, 592:118108, 2024. doi:10.1016/j.desal.2024.118108.
+
+\bibitem[Myagmarsukh et~al.(2026)Myagmarsukh et~al.]{Myagmarsukh2026NCMD}
+Myagmarsukh, Z., Y.-B. Kim, Y.-G. Lim, M.-G. Ham, K. Baghel, and Y.-D. Kim. Effect of microbubble-containing two-phase feed flow on the performance of an ultrasonic-assisted non-contact membrane distillation process. \emph{Separation and Purification Technology}, 412:139501, 2026. doi:10.1016/j.seppur.2026.139501.
+
+\bibitem[Al-Juboori et~al.(2021)Al-Juboori et~al.]{Aljuboori2021UltrasonicSpacers}
+Al-Juboori, R. A., O. Naji, L. Bowtell, A. Alpatova, S. Soukane, and N. Ghaffour. Power effect of ultrasonically vibrated spacers in air gap membrane distillation: Theoretical and experimental investigations. \emph{Separation and Purification Technology}, 262:118319, 2021. doi:10.1016/j.seppur.2021.118319.
+
+\bibitem[Hou et~al.(2016)Hou et~al.]{Hou2016SilicaMD}
+Hou, D., L. Zhang, C. Zhao, H. Fan, J. Wang, and H. Huang. Ultrasonic irradiation control of silica fouling during membrane distillation process. \emph{Desalination}, 386:48--57, 2016. doi:10.1016/j.desal.2016.02.032.
+
+\bibitem[Hou et~al.(2017)Hou et~al.]{Hou2017BsaMD}
+Hou, D., L. Lin, C. Zhao, J. Wang, and C. Fu. Control of protein (BSA) fouling by ultrasonic irradiation during membrane distillation process. \emph{Separation and Purification Technology}, 175:287--297, 2017. doi:10.1016/j.seppur.2016.11.047.
+
+\bibitem[Zhao et~al.(2022)Zhao et~al.]{Zhao2022UltrasoundMDC}
+Zhao, H., M. Lu, X. Hu, H. Chang, Z. Yan, Y. Liang, Y. Meng, and H. Liang. Evaluation of the performance of ultrasound-assisted membrane distillation crystallization process for water and sodium chloride recovery in hypersaline solution. \emph{Desalination}, 531:115727, 2022. doi:10.1016/j.desal.2022.115727.
+
+\bibitem[Wang et~al.(2024)Wang et~al.]{Wang2024UltrasoundMembraneReview}
+Wang, A., H. Xu, C. Chen, L. Chen, T. Lin, J. Ma, and M. Ding. Critical review on advances and perspectives of ultrasound assisted membrane technologies for water purification. \emph{Chemical Engineering Journal}, 482:148873, 2024. doi:10.1016/j.cej.2024.148873.
+\end{thebibliography}
+
+\end{document}

@@ -9,57 +9,48 @@ Reallocating 'name_of_file' (item size: 1) to 12 items.
 The style file: coppe-unsrt.bst
 Reallocating 'name_of_file' (item size: 1) to 24 items.
 Database file #1: Bibliography/references.bib
-You're missing a field name---line 1985 of file Bibliography/references.bib
- :   year      = {2006},            
- :                                  % Se a sua edição for outra, ajuste ano/editora
-I'm skipping whatever remains of this entry
+Warning--I didn't find a database entry for "Rajbongshi2024ProducedWater"
 Warning--empty address in Liang2018ProducedWater
-`address' is a missing field, not a string, for entry Devold2013
-while executing---line 1327 of file coppe-unsrt.bst
 Warning--can't use both volume and number fields in Hoek2021
-`address' is a missing field, not a string, for entry Hoek2021
-while executing---line 1327 of file coppe-unsrt.bst
-Warning--empty publisher in Hoek2021
-Warning--empty year in JUMO
-You've used 121 entries,
+You've used 139 entries,
             2630 wiz_defined-function locations,
-            1536 strings with 37835 characters,
-and the built_in function-call counts, 54222 in all, are:
-= -- 4668
-> -- 2497
-< -- 90
-+ -- 1062
-- -- 818
-* -- 5537
-:= -- 8483
-add.period$ -- 599
-call.type$ -- 121
-change.case$ -- 127
-chr.to.int$ -- 119
-cite$ -- 125
-duplicate$ -- 2874
-empty$ -- 5038
-format.name$ -- 973
-if$ -- 11300
-int.to.chr$ -- 3
-int.to.str$ -- 122
-missing$ -- 117
-newline$ -- 739
-num.names$ -- 367
-pop$ -- 789
+            1632 strings with 40620 characters,
+and the built_in function-call counts, 59922 in all, are:
+= -- 5158
+> -- 2663
+< -- 109
++ -- 1150
+- -- 868
+* -- 5964
+:= -- 9287
+add.period$ -- 657
+call.type$ -- 139
+change.case$ -- 146
+chr.to.int$ -- 135
+cite$ -- 141
+duplicate$ -- 3224
+empty$ -- 5698
+format.name$ -- 1047
+if$ -- 12562
+int.to.chr$ -- 5
+int.to.str$ -- 140
+missing$ -- 122
+newline$ -- 816
+num.names$ -- 421
+pop$ -- 982
 preamble$ -- 1
-purify$ -- 121
+purify$ -- 139
 quote$ -- 0
-skip$ -- 1260
+skip$ -- 1465
 stack$ -- 0
-substring$ -- 2228
-swap$ -- 859
-text.length$ -- 47
+substring$ -- 2356
+swap$ -- 963
+text.length$ -- 50
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 823
-warning$ -- 4
-while$ -- 385
+type$ -- 946
+warning$ -- 2
+while$ -- 427
 width$ -- 0
-write$ -- 1926
-(There were 3 error messages)
+write$ -- 2139
+(There were 3 warnings)

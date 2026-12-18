@@ -1,0 +1,104 @@
+% Tabela de nomenclatura em página separada
+% Incluir no dissertacao.tex com \input{Chapters/000AcknowledgmentAndAbstract/02Nomenclatura}
+% logo depois de \printloabbreviations
+
+\chapter*{Nomenclatura}
+\addcontentsline{toc}{chapter}{Nomenclatura}
+
+\begingroup
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{2.4cm}
+  >{\raggedright\arraybackslash}p{\dimexpr\textwidth-2.4cm-3.2cm-4\tabcolsep\relax}
+  >{\raggedright\arraybackslash}p{3.2cm}@{}}
+\hline
+\textbf{Símbolo} & \textbf{Descrição} & \textbf{Unidade} \\ \hline
+\endfirsthead
+\hline
+\textbf{Símbolo} & \textbf{Descrição} & \textbf{Unidade} \\ \hline
+\endhead
+\hline
+\endfoot
+\multicolumn{3}{@{}l}{\textbf{Letras latinas}} \\
+$A^2$ & Estatística do teste de Anderson-Darling & -- \\
+$A_B$ & Área da base do reservatório de permeado & $m^2$ \\
+$A_m$ & Área efetiva da membrana & $m^2$ \\
+$a$ & Limite de erro informado pelo fabricante & unidade da variável \\
+$a_i$ & Coeficientes do teste de Shapiro-Wilk & -- \\
+$B$ & Fator geométrico do poro na equação da LEP & -- \\
+$b$ & Inclinação $\Delta P/\Delta t$ do nível do reservatório de permeado & $Pa\,s^{-1}$ \\
+$b_1$, $b_2$ & Assimetria ao quadrado e curtose da amostra & -- \\
+$C_m$ & Coeficiente de permeabilidade da membrana & $kg\,m^{-2}s^{-1}Pa^{-1}$ \\
+$c_0$, $c_1$ & Coeficientes das curvas de calibração dos PT100 & $^\circ$C, -- \\
+$c_p$ & Calor específico & $J\,kg^{-1}K^{-1}$ \\
+$d$ & Diâmetro equivalente de poro & $\mu m$ \\
+$f$ & Fator multiplicador do MAD no filtro de picos & -- \\
+$g$ & Aceleração da gravidade & $m\,s^{-2}$ \\
+$GOR$ & Razão de ganho de saída & -- \\
+$h$ & Coeficiente de transferência de calor & $W\,m^{-2}K^{-1}$ \\
+$h_{lv}$, $\Delta H_v$ & Entalpia de vaporização & $J\,kg^{-1}$ \\
+$IJR$ & Índice de rejeição instantânea de íons & \% \\
+$IQR$ & Intervalo interquartil & unidade da variável \\
+$J$ & Fluxo de permeado & $L\,m^{-2}h^{-1}$ \\
+$K^2$ & Estatística do teste de D'Agostino-Pearson & -- \\
+$k$ & Fator de abrangência & -- \\
+$k_c$, $k_g$ & Condutividade térmica da placa e do ar & $W\,m^{-1}K^{-1}$ \\
+$LEP$ & Pressão de entrada de líquido & $bar$ \\
+$\dot{m}$ & Vazão mássica & $kg\,s^{-1}$ \\
+$N$ & Número de pontos de uma série temporal & -- \\
+$N_b$ & Número de réplicas \textit{bootstrap} & -- \\
+$n$ & Número de medições ou de valores de uma amostra & -- \\
+$P$ & Pressão & $Pa$ \\
+$p_1$, $p_2$ & Parâmetros de ajuste da curva seca da porometria & -- \\
+$\Delta p_i$ & Diferença de pressão parcial de vapor do componente $i$ & $Pa$ \\
+$Q$ & Taxa de transferência de calor & $W$ \\
+$Q_1$, $Q_3$ & Primeiro e terceiro quartis & unidade da variável \\
+$R_a$ & Distância de Hansen & $MPa^{1/2}$ \\
+$r_{max}$ & Raio do maior poro passante & $\mu m$ \\
+$SEC_{th}$ & Consumo específico de energia térmica & $kWh\,L^{-1}$ \\
+$s$ & Desvio-padrão amostral & unidade da variável \\
+$T$ & Temperatura & $^\circ$C \\
+$t$ & Tempo & $s$ \\
+$t_{0{,}975;\,\nu}$ & Quantil de 97,5~\% da distribuição $t$ de Student & -- \\
+$U_{95}$ & Incerteza expandida com nível de confiança de 95~\% & unidade da variável \\
+$u$ & Incerteza-padrão & unidade da variável \\
+$\dot{V}_p$ & Vazão volumétrica de permeado & $L\,s^{-1}$ \\
+$W$ & Estatística do teste de Shapiro-Wilk & -- \\
+$\bar{x}$ & Média amostral & unidade da variável \\
+$\tilde{x}$ & Mediana amostral & unidade da variável \\
+$x_n$ & Pressão medida na porometria & $bar$ \\
+$y'_{perm,n}$ & Fluxo de gás calculado para a curva seca & $L\,min^{-1}$ \\
+$z$ & Variável padronizada & -- \\
+\multicolumn{3}{@{}l}{\textbf{Letras gregas}} \\
+$\gamma$, $\gamma_L$ & Tensão superficial do líquido & $mN\,m^{-1}$ \\
+$\delta$ & Espessura do espaçamento de ar & $m$ \\
+$\delta_c$ & Espessura da placa de condensação & $m$ \\
+$\delta_D$, $\delta_P$, $\delta_H$ & Parâmetros de solubilidade de Hansen dispersivo, polar e de ligação de hidrogênio & $MPa^{1/2}$ \\
+$\delta_T$ & Parâmetro de solubilidade total & $MPa^{1/2}$ \\
+$\theta$ & Ângulo de contato & $^\circ$ \\
+$\kappa$ & Condutividade elétrica & $\mu S\,cm^{-1}$ \\
+$\nu_{ef}$ & Graus de liberdade efetivos & -- \\
+$\rho$ & Densidade & $kg\,m^{-3}$ \\
+$\Phi$ & Função de distribuição acumulada normal padrão & -- \\
+\multicolumn{3}{@{}l}{\textbf{Subscritos e sobrescritos}} \\
+$A$, $B$ & Componentes de incerteza dos Tipos A e B & \\
+$ag$, $cd$, $cp$, $cf$ & Espaçamento de ar, condensado, placa e fluido de resfriamento & \\
+$bf$ & Seio da alimentação & \\
+$c$, $cold$ & Lado frio & \\
+$c$ (em $u_c$) & Incerteza combinada & \\
+$corr$ & Valor corrigido pela calibração & \\
+$f$ & Alimentação & \\
+$fm$, $pm$ & Superfície da membrana do lado da alimentação e do espaçamento de ar & \\
+$h$, $hot$ & Lado quente & \\
+$in$, $out$ & Entrada e saída do módulo & \\
+$m$ & Membrana & \\
+$p$ & Permeado; polímero, na distância de Hansen & \\
+$p1$, $p2$ & Faces da placa de condensação & \\
+$ref$ & Temperatura de referência & \\
+$s$ & Solvente, na distância de Hansen & \\
+$vap$ & Evaporação & \\
+$^{*(b)}$ & Réplica \textit{bootstrap} de ordem $b$ & \\
+$_{(i)}$ & Valor de ordem $i$ na amostra ordenada & \\
+\end{longtable}
+\endgroup
